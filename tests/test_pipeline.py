@@ -125,11 +125,29 @@ def test_no_hardcoded_keys_in_repo():
         assert not [x for x in found if re.search(r"\d", x)], p
 
 
-def test_app_lookup():
+def test_app_page():
+    import json
     from streamlit.testing.v1 import AppTest
-    at = AppTest.from_file(str(REPO / "app" / "streamlit_app.py"), default_timeout=30).run()
-    assert not at.exception and "삼성전자" in at.subheader[0].value
-    at.text_input[0].set_value("현대").run()
-    assert not at.exception and len(at.selectbox) == 1
-    at.text_input[0].set_value("없는종목").run()
-    assert not at.exception and at.warning
+    for query, expected in [("028050", "028050"), ("</script>", "")]:      # 모르는 코드는 화면에 넣지 않는다
+        at = AppTest.from_file(str(REPO / "app" / "streamlit_app.py"), default_timeout=30)
+        at.query_params["code"] = query
+        at.run()
+        assert not at.exception
+        html = at.get("iframe")[0].proto.srcdoc
+        data = json.loads(re.search(r'id="data">(.*?)</script>', html, re.S).group(1))
+        assert data["code"] == expected
+    assert len(data["stocks"]) == len(data["index"]["stocks"]) >= 190
+    for s in data["stocks"]:
+        assert [f["key"] for f in s["factors"]] == list(data["index"]["factor_guide"])
+        assert (REPO / "app" / "static" / s["card"]).exists()              # 내려받기 버튼이 가리키는 파일
+
+
+def test_badge():
+    sys.path.insert(0, str(REPO / "factor_model"))
+    from publish import badge
+    inf, nan = float("inf"), float("nan")
+    assert badge("roe", 0.12, 0.1, True)[0] and not badge("roe", 0.12, 0.1, False)[0]
+    assert badge("ep", 0.10, 0.05, False)[:2] == (True, "섹터 대비 저평가")
+    assert badge("ep", -0.1, 0.05, False)[1] == "적자" and badge("ep", 0.1, -0.01, False) is None
+    assert badge("netdebt_ebitda", inf, 1, False)[1] == "영업적자" and badge("netdebt_ebitda", 2, 1, False) is None
+    assert badge("vol60", 0.03, 0.02, False) is None and badge("roe", nan, 0.1, False) is None

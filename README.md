@@ -10,7 +10,7 @@ GitHub Actions(평일 18:00 KST) → data/ 커밋 → Streamlit 앱이 data/publ
 | --- | --- |
 | `collect/` | 수집. `daily.py` 증분 수집, `sources.py` 자료원 접속, `store.py` Parquet 저장, `materialize.py` 계산용 CSV 변환, `check.py` 접속 점검, `migrate.py` 최초 변환(1회용), `collect_factor_data_2016.py` 기존 전체 수집기 |
 | `factor_model/` | 계산. `monthly.py` 월간 실행, `score_equal_weight.py` 1/8 점수, `shadow/` v3 그림자 기록, `publish.py`·`cards.py` JSON과 PNG, 나머지는 학습·평가 스크립트([설명](factor_model/README.md)) |
-| `app/` | Streamlit 앱. 커밋된 JSON과 PNG만 읽고 계산하지 않는다 |
+| `app/` | Streamlit 앱. 커밋된 JSON과 PNG만 읽고 계산하지 않는다. 화면은 `page.html`, `static`은 카드 내려받기용 `data/publish` 링크 |
 | `data/` | 연도별 Parquet, `state.json`(자료별 마지막 날짜), `shadow/`(그림자 기록), `publish/`(앱용 최신 자료) |
 
 운영 가중치는 8개 팩터 **1/8 고정**이다. v3 모델 가중치는 기록만 하고 쓰지 않는다.
