@@ -1,5 +1,11 @@
+[server]
+enableStaticServing = true
+
 [theme]
-primaryColor = "#257de0"
+primaryColor = "#ff4f00"
+
+[client]
+toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false

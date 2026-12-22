@@ -12,6 +12,8 @@
  "close_display": "114,600원",
  "mktcap_display": "3.5조원",
  "strength_text": "강점: 영업현금흐름/총자산, ROE, 외국인 순매수(20일)",
+ "n_sector": 17,
+ "n_factors": 8,
  "weakness_text": "약점: 60일 변동성, 영업이익 증가율",
  "factors": [
   {
@@ -20,7 +22,15 @@
    "score": 77,
    "value": 0.2980239348373099,
    "value_display": "29.8%",
-   "weight": 0.125
+   "weight": 0.125,
+   "median_display": "24.3%",
+   "best": false,
+   "badge": {
+    "good": true,
+    "text": "양호",
+    "hint": "15%↑"
+   },
+   "comment": "77점, 섹터 안에서 상위권이에요. 이 종목 29.8%, 섹터 중앙값 24.3%."
   },
   {
    "key": "op_growth",
@@ -28,7 +38,15 @@
    "score": 18,
    "value": 0.0457989181613714,
    "value_display": "전년 대비 +5%",
-   "weight": 0.125
+   "weight": 0.125,
+   "median_display": "+37%",
+   "best": false,
+   "badge": {
+    "good": false,
+    "text": "소폭 증가",
+    "hint": "+10%↑"
+   },
+   "comment": "18점, 섹터 안에서 하위권이에요. 이 종목 +5%, 섹터 중앙값 +37%."
   },
   {
    "key": "ep",
@@ -36,7 +54,15 @@
    "score": 47,
    "value": 0.0525544847131889,
    "value_display": "5.3%",
-   "weight": 0.125
+   "weight": 0.125,
+   "median_display": "6.7%",
+   "best": false,
+   "badge": {
+    "good": false,
+    "text": "섹터 대비 고평가",
+    "hint": "PER 19.0배"
+   },
+   "comment": "47점, 섹터 안에서 중간 정도예요. 이 종목 5.3%, 섹터 중앙값 6.7%."
   },
   {
    "key": "netdebt_ebitda",
@@ -44,15 +70,27 @@
    "score": 53,
    "value": -0.5783223242323502,
    "value_display": "순현금",
-   "weight": 0.125
+   "weight": 0.125,
+   "median_display": "순현금",
+   "best": false,
+   "badge": {
+    "good": true,
+    "text": "순현금",
+    "hint": ""
+   },
+   "comment": "53점, 섹터 안에서 중간 정도예요. 이 종목 순현금, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
    "label": "60일 변동성",
    "score": 12,
    "value": 0.0591487341146151,
-   "value_display": "하루 평균 5.9%",
-   "weight": 0.125
+   "value_display": "하루 5.9%",
+   "weight": 0.125,
+   "median_display": "4.0%",
+   "best": false,
+   "badge": null,
+   "comment": "12점, 섹터 안에서 하위권이에요. 이 종목 5.9%, 섹터 중앙값 4.0%."
   },
   {
    "key": "ret3m",
@@ -60,7 +98,11 @@
    "score": 59,
    "value": -0.434074074074074,
    "value_display": "-43.4%",
-   "weight": 0.125
+   "weight": 0.125,
+   "median_display": "-39.9%",
+   "best": false,
+   "badge": null,
+   "comment": "59점, 섹터 안에서 중간 정도예요. 이 종목 -43.4%, 섹터 중앙값 -39.9%."
   },
   {
    "key": "foreign20",
@@ -68,7 +110,15 @@
    "score": 71,
    "value": 0.0014629897904917,
    "value_display": "시총의 +0.15%",
-   "weight": 0.125
+   "weight": 0.125,
+   "median_display": "-0.03%",
+   "best": false,
+   "badge": {
+    "good": true,
+    "text": "순매수",
+    "hint": ""
+   },
+   "comment": "71점, 섹터 안에서 상위권이에요. 이 종목 +0.15%, 섹터 중앙값 -0.03%."
   },
   {
    "key": "ocf_assets",
@@ -76,8 +126,17 @@
    "score": 88,
    "value": 0.2042570120347192,
    "value_display": "20.4%",
-   "weight": 0.125
+   "weight": 0.125,
+   "median_display": "10.7%",
+   "best": true,
+   "badge": {
+    "good": true,
+    "text": "현금 유입",
+    "hint": ""
+   },
+   "comment": "88점, 섹터 안에서 상위권이에요. 이 종목 20.4%, 섹터 중앙값 10.7%."
   }
  ],
- "card": "cards/062040.png"
+ "card": "cards/062040.png",
+ "sector_mean": 52.9
 }
