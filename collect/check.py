@@ -22,6 +22,9 @@ def key_shape(name):
         return f"형식이 다름: {len(v)}자 (정상 {LENGTH[name]}자)"
     if name in LENGTH and not v.isalnum():
         return "형식이 다름: 영문·숫자가 아닌 글자가 섞임"
+    same = [k for k in sources.SECRET_NAMES if k != name and (os.getenv(k) or "").strip() == v]
+    if same:
+        return f"{same[0]}와 같은 값이 들어 있음"
     return "OK 등록됨"
 
 
