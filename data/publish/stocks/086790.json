@@ -17,7 +17,7 @@
   {
    "key": "roe",
    "label": "ROE",
-   "score": 50.0,
+   "score": 50,
    "value": 0.0935772307653859,
    "value_display": "9.4%",
    "weight": 0.125
@@ -25,7 +25,7 @@
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 61.9,
+   "score": 62,
    "value": 0.1035152471239563,
    "value_display": "전년 대비 +10%",
    "weight": 0.125
@@ -33,7 +33,7 @@
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 40.9,
+   "score": 41,
    "value": 0.1314093064863223,
    "value_display": "13.1%",
    "weight": 0.125
@@ -49,7 +49,7 @@
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 81.8,
+   "score": 82,
    "value": 0.0214075640340572,
    "value_display": "하루 평균 2.1%",
    "weight": 0.125
@@ -57,7 +57,7 @@
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 45.5,
+   "score": 46,
    "value": -0.1279411764705882,
    "value_display": "-12.8%",
    "weight": 0.125
@@ -65,7 +65,7 @@
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 40.9,
+   "score": 41,
    "value": -0.0024171655261913,
    "value_display": "시총의 -0.24%",
    "weight": 0.125

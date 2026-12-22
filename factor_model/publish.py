@@ -51,10 +51,11 @@ def stock_record(r, date_display, n_rank, n_sector, close):
         shown = "자료 없음" if pd.isna(raw) else (netdebt(raw) if fmt is None else fmt(raw))
         if pd.isna(raw) and r["sector"].endswith("금융") and key in ("netdebt_ebitda", "ocf_assets"):
             shown = "금융 섹터는 제외"
-        factors.append({"key": key, "label": label, "score": score, "value": none(raw), "value_display": shown, "weight": 0.125})
-    ranked = sorted([f for f in factors if f["score"] is not None], key=lambda f: -f["score"])
-    good = [f["label"] for f in ranked if f["score"] >= 70][:3]
-    bad = [f["label"] for f in reversed(ranked) if f["score"] <= 30][:3]
+        factors.append({"key": key, "label": label, "score": None if score is None else math.floor(score + 0.5), "value": none(raw), "value_display": shown, "weight": 0.125})
+    exact = {label: r[f"점수_{col}"] for col, label, _ in LABELS.values()}      # 상·하위 30% 판정은 반올림 전 점수로
+    ranked = sorted([k for k, v in exact.items() if pd.notna(v)], key=lambda k: -exact[k])
+    good = [k for k in ranked if exact[k] >= 70][:3]
+    bad = [k for k in reversed(ranked) if exact[k] <= 30][:3]
     score = none(r["score"])
     return {
         "code": r["code"], "name": r["name"], "sector": r["sector"].replace("코스피 200 ", ""), "date_display": date_display,

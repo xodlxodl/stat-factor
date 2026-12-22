@@ -47,9 +47,3 @@ jobs:
           KRX_PW: ${{ secrets.KRX_PW }}
           ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-      # 임시: 'API_KEY' 이름으로 등록된 값이 어느 기관 키인지 확인(값은 출력하지 않음). 확인 뒤 지운다.
-      - name: API_KEY 확인
-        if: always()
-        env:
-          API_KEY: ${{ secrets.API_KEY }}
-        run: python tests/tmp_identify_api_key.py

@@ -63,7 +63,7 @@ def stock_view(index):
         st.dataframe([{"팩터": f["label"], "점수": f["score"], "값": f["value_display"]} for f in d["factors"]],
                      hide_index=True, width="stretch",
                      column_config={"점수": st.column_config.ProgressColumn(min_value=0, max_value=100, format="%.0f")})
-        st.download_button("카드 이미지 내려받기 (PNG)", card.read_bytes(), file_name=f"{d['name']}_{d['code']}_{index['date']}.png",
+        st.download_button("카드 이미지 내려받기 (PNG)", card.read_bytes(), file_name=f"{d['code']}_{index['date']}.png",
                            mime="image/png", type="primary")
 
 
@@ -75,7 +75,7 @@ def sector_view(index):
     with right:
         st.dataframe([{"순위": s["rank"], "섹터": s["name"], "점수": s["score"], "종목 수": s["n"], "상위 3종목": s["top3"]}
                       for s in index["sectors"]], hide_index=True, width="stretch")
-        st.download_button("섹터 카드 내려받기 (PNG)", card.read_bytes(), file_name=f"섹터_{index['date']}.png", mime="image/png")
+        st.download_button("섹터 카드 내려받기 (PNG)", card.read_bytes(), file_name=f"sectors_{index['date']}.png", mime="image/png")
 
 
 def main():

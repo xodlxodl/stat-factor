@@ -17,7 +17,7 @@
   {
    "key": "roe",
    "label": "ROE",
-   "score": 84.0,
+   "score": 84,
    "value": 0.1283725572645266,
    "value_display": "12.8%",
    "weight": 0.125
@@ -25,7 +25,7 @@
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 28.0,
+   "score": 28,
    "value": -0.0295878629564626,
    "value_display": "전년 대비 -3%",
    "weight": 0.125
@@ -33,7 +33,7 @@
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 64.0,
+   "score": 64,
    "value": 0.1483410958244858,
    "value_display": "14.8%",
    "weight": 0.125
@@ -41,7 +41,7 @@
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 52.0,
+   "score": 52,
    "value": 1.0211835346671545,
    "value_display": "1.0배",
    "weight": 0.125
@@ -49,7 +49,7 @@
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 64.0,
+   "score": 64,
    "value": 0.0252325322611666,
    "value_display": "하루 평균 2.5%",
    "weight": 0.125
@@ -57,7 +57,7 @@
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 64.0,
+   "score": 64,
    "value": -0.2164449818621523,
    "value_display": "-21.6%",
    "weight": 0.125
@@ -65,7 +65,7 @@
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 16.0,
+   "score": 16,
    "value": -0.0105346371797424,
    "value_display": "시총의 -1.05%",
    "weight": 0.125
@@ -73,7 +73,7 @@
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 84.0,
+   "score": 84,
    "value": 0.1247495909977141,
    "value_display": "12.5%",
    "weight": 0.125
