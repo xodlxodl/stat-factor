@@ -1,0 +1,83 @@
+{
+ "code": "300720",
+ "name": "한일시멘트",
+ "sector": "건설",
+ "date_display": "2026.11.30",
+ "score": 53.75,
+ "score_display": "53.8",
+ "rank_all": 101,
+ "rank_sector": 6,
+ "rank_all_display": "전체 200종목 중 101위",
+ "rank_sector_display": "섹터 10종목 중 6위",
+ "close_display": "15,560원",
+ "mktcap_display": "1.1조원",
+ "strength_text": "강점: 60일 변동성, ROE, 이익수익률(E/P)",
+ "weakness_text": "약점: 3개월 수익률, 순차입금/영업이익, 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 70.0,
+   "value": 0.0696522726416268,
+   "value_display": "7.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 20.0,
+   "value": -0.4381333305309002,
+   "value_display": "전년 대비 -44%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 70.0,
+   "value": 0.1105955751298986,
+   "value_display": "11.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 20.0,
+   "value": 4.088341764376091,
+   "value_display": "4.1배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 100.0,
+   "value": 0.0184905855509184,
+   "value_display": "하루 평균 1.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 20.0,
+   "value": -0.0820058997050147,
+   "value_display": "-8.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 60.0,
+   "value": 0.0010871134365417,
+   "value_display": "시총의 +0.11%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 70.0,
+   "value": 0.0502724083936474,
+   "value_display": "5.0%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/300720.png"
+}

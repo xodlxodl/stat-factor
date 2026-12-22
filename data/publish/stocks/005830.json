@@ -1,0 +1,83 @@
+{
+ "code": "005830",
+ "name": "DB손해보험",
+ "sector": "금융",
+ "date_display": "2026.11.30",
+ "score": 69.58,
+ "score_display": "69.6",
+ "rank_all": 22,
+ "rank_sector": 3,
+ "rank_all_display": "전체 200종목 중 22위",
+ "rank_sector_display": "섹터 22종목 중 3위",
+ "close_display": "163,600원",
+ "mktcap_display": "10.7조원",
+ "strength_text": "강점: 외국인 순매수(20일), 영업이익 증가율, ROE",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 72.7,
+   "value": 0.1659336605933927,
+   "value_display": "16.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 85.7,
+   "value": 0.401128919323736,
+   "value_display": "전년 대비 +40%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 72.7,
+   "value": 0.1806741719786863,
+   "value_display": "18.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 59.1,
+   "value": 0.0259495616900783,
+   "value_display": "하루 평균 2.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 40.9,
+   "value": -0.1270010672358591,
+   "value_display": "-12.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 86.4,
+   "value": 0.0027305366744606,
+   "value_display": "시총의 +0.27%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/005830.png"
+}

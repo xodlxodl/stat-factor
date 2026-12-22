@@ -1,0 +1,83 @@
+{
+ "code": "251270",
+ "name": "넷마블",
+ "sector": "커뮤니케이션서비스",
+ "date_display": "2026.11.30",
+ "score": 53.75,
+ "score_display": "53.8",
+ "rank_all": 101,
+ "rank_sector": 7,
+ "rank_all_display": "전체 200종목 중 101위",
+ "rank_sector_display": "섹터 10종목 중 7위",
+ "close_display": "32,100원",
+ "mktcap_display": "2.6조원",
+ "strength_text": "강점: 이익수익률(E/P), 외국인 순매수(20일)",
+ "weakness_text": "약점: 영업이익 증가율, 영업현금흐름/총자산",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 60.0,
+   "value": 0.0693487123553331,
+   "value_display": "6.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 10.0,
+   "value": -0.4459833691153945,
+   "value_display": "전년 대비 -45%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 100.0,
+   "value": 0.145161640561328,
+   "value_display": "14.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 50.0,
+   "value": -0.624686772750129,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 60.0,
+   "value": 0.0244299619561352,
+   "value_display": "하루 평균 2.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 50.0,
+   "value": -0.1428571428571429,
+   "value_display": "-14.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 80.0,
+   "value": 0.0015802943644868,
+   "value_display": "시총의 +0.16%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 20.0,
+   "value": 0.0226235084999887,
+   "value_display": "2.3%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/251270.png"
+}

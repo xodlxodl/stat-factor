@@ -1,0 +1,83 @@
+{
+ "code": "015760",
+ "name": "한국전력",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 49.1,
+ "score_display": "49.1",
+ "rank_all": 120,
+ "rank_sector": 17,
+ "rank_all_display": "전체 200종목 중 120위",
+ "rank_sector_display": "섹터 28종목 중 17위",
+ "close_display": "26,650원",
+ "mktcap_display": "17.1조원",
+ "strength_text": "강점: 이익수익률(E/P), 3개월 수익률",
+ "weakness_text": "약점: 영업이익 증가율, 영업현금흐름/총자산, 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 67.9,
+   "value": 0.1013386820525333,
+   "value_display": "10.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 7.1,
+   "value": -0.7091018048405566,
+   "value_display": "전년 대비 -71%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 96.4,
+   "value": 0.2876402524829217,
+   "value_display": "28.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 57.1,
+   "value": -0.3826414427996743,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 28.6,
+   "value": 0.0254037622617685,
+   "value_display": "하루 평균 2.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 78.6,
+   "value": -0.1812596006144393,
+   "value_display": "-18.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 35.7,
+   "value": -0.0042075299322681,
+   "value_display": "시총의 -0.42%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 21.4,
+   "value": 0.0598338716279531,
+   "value_display": "6.0%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/015760.png"
+}

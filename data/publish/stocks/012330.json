@@ -1,0 +1,83 @@
+{
+ "code": "012330",
+ "name": "현대모비스",
+ "sector": "경기소비재",
+ "date_display": "2026.11.30",
+ "score": 49.5,
+ "score_display": "49.5",
+ "rank_all": 118,
+ "rank_sector": 12,
+ "rank_all_display": "전체 200종목 중 118위",
+ "rank_sector_display": "섹터 25종목 중 12위",
+ "close_display": "357,000원",
+ "mktcap_display": "32.1조원",
+ "strength_text": "강점: 순차입금/영업이익",
+ "weakness_text": "약점: 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 52.0,
+   "value": 0.067808604612182,
+   "value_display": "6.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 60.0,
+   "value": 0.1715086140056568,
+   "value_display": "전년 대비 +17%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 44.0,
+   "value": 0.1029402565305564,
+   "value_display": "10.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 80.0,
+   "value": -1.2602821825377435,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 24.0,
+   "value": 0.0358641361420533,
+   "value_display": "하루 평균 3.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 60.0,
+   "value": -0.2075471698113207,
+   "value_display": "-20.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 36.0,
+   "value": -0.0050016008734139,
+   "value_display": "시총의 -0.50%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 40.0,
+   "value": 0.0609347746257758,
+   "value_display": "6.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/012330.png"
+}

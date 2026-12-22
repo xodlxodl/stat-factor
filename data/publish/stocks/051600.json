@@ -1,0 +1,83 @@
+{
+ "code": "051600",
+ "name": "한전KPS",
+ "sector": "건설",
+ "date_display": "2026.11.30",
+ "score": 56.25,
+ "score_display": "56.2",
+ "rank_all": 83,
+ "rank_sector": 4,
+ "rank_all_display": "전체 200종목 중 83위",
+ "rank_sector_display": "섹터 10종목 중 4위",
+ "close_display": "35,000원",
+ "mktcap_display": "1.6조원",
+ "strength_text": "강점: 60일 변동성, 순차입금/영업이익, 영업현금흐름/총자산",
+ "weakness_text": "약점: 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 60.0,
+   "value": 0.0693740802331883,
+   "value_display": "6.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 10.0,
+   "value": -0.754248151705856,
+   "value_display": "전년 대비 -75%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 40.0,
+   "value": 0.058953106439365,
+   "value_display": "5.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 80.0,
+   "value": -1.7243849186672084,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 90.0,
+   "value": 0.0209923513590744,
+   "value_display": "하루 평균 2.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 50.0,
+   "value": -0.2561105207226355,
+   "value_display": "-25.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 40.0,
+   "value": -0.000855115079365,
+   "value_display": "시총의 -0.09%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 80.0,
+   "value": 0.0711907323124314,
+   "value_display": "7.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/051600.png"
+}

@@ -1,0 +1,12 @@
+# GitHub Actions(수집·월간 계산)용. 앱은 app/requirements.txt를 쓴다.
+pandas==2.3.3
+numpy==2.5.3
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+pillow==13.0.0
+requests==2.34.2
+beautifulsoup4
+pykrx==1.2.10
+pytest

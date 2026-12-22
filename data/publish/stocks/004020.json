@@ -1,0 +1,83 @@
+{
+ "code": "004020",
+ "name": "현대제철",
+ "sector": "철강/소재",
+ "date_display": "2026.11.30",
+ "score": 43.75,
+ "score_display": "43.8",
+ "rank_all": 150,
+ "rank_sector": 8,
+ "rank_all_display": "전체 200종목 중 150위",
+ "rank_sector_display": "섹터 10종목 중 8위",
+ "close_display": "27,450원",
+ "mktcap_display": "3.7조원",
+ "strength_text": "강점: 영업현금흐름/총자산",
+ "weakness_text": "약점: 3개월 수익률, 순차입금/영업이익, 이익수익률(E/P)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 30.0,
+   "value": 0.0026281976090787,
+   "value_display": "0.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 60.0,
+   "value": -0.0654272179990898,
+   "value_display": "전년 대비 -7%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 30.0,
+   "value": 0.013719704336247,
+   "value_display": "1.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 30.0,
+   "value": 27.87550049309019,
+   "value_display": "27.9배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 50.0,
+   "value": 0.0321113775618389,
+   "value_display": "하루 평균 3.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 30.0,
+   "value": -0.114516129032258,
+   "value_display": "-11.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 50.0,
+   "value": -0.0003060271396068,
+   "value_display": "시총의 -0.03%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 70.0,
+   "value": 0.0429235922080864,
+   "value_display": "4.3%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/004020.png"
+}

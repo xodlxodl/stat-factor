@@ -1,0 +1,83 @@
+{
+ "code": "241560",
+ "name": "두산밥캣",
+ "sector": "중공업",
+ "date_display": "2026.11.30",
+ "score": 42.64,
+ "score_display": "42.6",
+ "rank_all": 154,
+ "rank_sector": 12,
+ "rank_all_display": "전체 200종목 중 154위",
+ "rank_sector_display": "섹터 17종목 중 12위",
+ "close_display": "49,450원",
+ "mktcap_display": "4.7조원",
+ "strength_text": "강점: 60일 변동성, 순차입금/영업이익",
+ "weakness_text": "약점: 이익수익률(E/P), 3개월 수익률, ROE",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 23.5,
+   "value": 0.068937203305033,
+   "value_display": "6.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 41.2,
+   "value": 0.2202198612804409,
+   "value_display": "전년 대비 +22%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 17.6,
+   "value": 7.36468207705699e-05,
+   "value_display": "0.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 76.5,
+   "value": -1.038922843784339,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 94.1,
+   "value": 0.0215568282987715,
+   "value_display": "하루 평균 2.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 23.5,
+   "value": -0.216323296354992,
+   "value_display": "-21.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 29.4,
+   "value": -0.0065401160129206,
+   "value_display": "시총의 -0.65%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 35.3,
+   "value": 0.0724265650867801,
+   "value_display": "7.2%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/241560.png"
+}

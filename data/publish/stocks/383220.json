@@ -1,0 +1,83 @@
+{
+ "code": "383220",
+ "name": "F&F",
+ "sector": "경기소비재",
+ "date_display": "2026.11.30",
+ "score": 75.0,
+ "score_display": "75.0",
+ "rank_all": 9,
+ "rank_sector": 2,
+ "rank_all_display": "전체 200종목 중 9위",
+ "rank_sector_display": "섹터 25종목 중 2위",
+ "close_display": "60,500원",
+ "mktcap_display": "2.3조원",
+ "strength_text": "강점: ROE, 영업현금흐름/총자산, 이익수익률(E/P)",
+ "weakness_text": "약점: 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 100.0,
+   "value": 0.2556102596903722,
+   "value_display": "25.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 24.0,
+   "value": -0.1530071782827207,
+   "value_display": "전년 대비 -15%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 96.0,
+   "value": 0.2118483412220375,
+   "value_display": "21.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 72.0,
+   "value": -0.5623215985986817,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 84.0,
+   "value": 0.0206683539083463,
+   "value_display": "하루 평균 2.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 44.0,
+   "value": -0.0956651718983557,
+   "value_display": "-9.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 80.0,
+   "value": 0.0005646383762816,
+   "value_display": "시총의 +0.06%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 100.0,
+   "value": 0.1723434355753627,
+   "value_display": "17.2%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/383220.png"
+}

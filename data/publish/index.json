@@ -1,0 +1,1896 @@
+{
+ "date": "20261130",
+ "date_display": "2026.11.30",
+ "weights": "8개 팩터 1/8 동일 비중",
+ "sectors": [
+  {
+   "rank": 1,
+   "name": "정보기술",
+   "score": 71.0,
+   "n": 16,
+   "top3": "삼성전자, SK하이닉스, LG씨엔에스"
+  },
+  {
+   "rank": 2,
+   "name": "철강/소재",
+   "score": 57.59,
+   "n": 10,
+   "top3": "풍산, 동원시스템즈, 아세아"
+  },
+  {
+   "rank": 3,
+   "name": "헬스케어",
+   "score": 57.18,
+   "n": 14,
+   "top3": "종근당, 대웅, 대웅제약"
+  },
+  {
+   "rank": 4,
+   "name": "중공업",
+   "score": 55.53,
+   "n": 17,
+   "top3": "HD현대마린엔진, 한화엔진, HD현대중공업"
+  },
+  {
+   "rank": 5,
+   "name": "커뮤니케이션서비스",
+   "score": 54.83,
+   "n": 10,
+   "top3": "SK텔레콤, NC, 제일기획"
+  },
+  {
+   "rank": 6,
+   "name": "에너지/화학",
+   "score": 53.87,
+   "n": 28,
+   "top3": "한국카본, HD현대, S-Oil"
+  },
+  {
+   "rank": 7,
+   "name": "생활소비재",
+   "score": 53.6,
+   "n": 28,
+   "top3": "농심, 오리온홀딩스, 달바글로벌"
+  },
+  {
+   "rank": 8,
+   "name": "건설",
+   "score": 52.97,
+   "n": 10,
+   "top3": "DL이앤씨, KCC, 삼성E&A"
+  },
+  {
+   "rank": 9,
+   "name": "경기소비재",
+   "score": 52.23,
+   "n": 25,
+   "top3": "금호타이어, F&F, 기아"
+  },
+  {
+   "rank": 10,
+   "name": "산업재",
+   "score": 52.19,
+   "n": 20,
+   "top3": "HMM, 포스코인터내셔널, 현대글로비스"
+  },
+  {
+   "rank": 11,
+   "name": "금융",
+   "score": 48.43,
+   "n": 22,
+   "top3": "현대해상, 한화생명, DB손해보험"
+  }
+ ],
+ "sector_card": "cards/sectors.png",
+ "stocks": [
+  {
+   "code": "001450",
+   "name": "현대해상",
+   "sector": "금융",
+   "score": 84.68,
+   "score_display": "84.7",
+   "rank_all": 1,
+   "rank_sector": 1
+  },
+  {
+   "code": "071970",
+   "name": "HD현대마린엔진",
+   "sector": "중공업",
+   "score": 80.88,
+   "score_display": "80.9",
+   "rank_all": 2,
+   "rank_sector": 1
+  },
+  {
+   "code": "017960",
+   "name": "한국카본",
+   "sector": "에너지/화학",
+   "score": 80.52,
+   "score_display": "80.5",
+   "rank_all": 3,
+   "rank_sector": 1
+  },
+  {
+   "code": "267250",
+   "name": "HD현대",
+   "sector": "에너지/화학",
+   "score": 78.51,
+   "score_display": "78.5",
+   "rank_all": 4,
+   "rank_sector": 2
+  },
+  {
+   "code": "073240",
+   "name": "금호타이어",
+   "sector": "경기소비재",
+   "score": 77.5,
+   "score_display": "77.5",
+   "rank_all": 5,
+   "rank_sector": 1
+  },
+  {
+   "code": "005930",
+   "name": "삼성전자",
+   "sector": "정보기술",
+   "score": 77.36,
+   "score_display": "77.4",
+   "rank_all": 6,
+   "rank_sector": 1
+  },
+  {
+   "code": "103140",
+   "name": "풍산",
+   "sector": "철강/소재",
+   "score": 76.25,
+   "score_display": "76.2",
+   "rank_all": 7,
+   "rank_sector": 1
+  },
+  {
+   "code": "011200",
+   "name": "HMM",
+   "sector": "산업재",
+   "score": 75.62,
+   "score_display": "75.6",
+   "rank_all": 8,
+   "rank_sector": 1
+  },
+  {
+   "code": "383220",
+   "name": "F&F",
+   "sector": "경기소비재",
+   "score": 75.0,
+   "score_display": "75.0",
+   "rank_all": 9,
+   "rank_sector": 2
+  },
+  {
+   "code": "082740",
+   "name": "한화엔진",
+   "sector": "중공업",
+   "score": 74.99,
+   "score_display": "75.0",
+   "rank_all": 10,
+   "rank_sector": 2
+  },
+  {
+   "code": "004370",
+   "name": "농심",
+   "sector": "생활소비재",
+   "score": 74.56,
+   "score_display": "74.6",
+   "rank_all": 11,
+   "rank_sector": 1
+  },
+  {
+   "code": "088350",
+   "name": "한화생명",
+   "sector": "금융",
+   "score": 74.25,
+   "score_display": "74.2",
+   "rank_all": 12,
+   "rank_sector": 2
+  },
+  {
+   "code": "010950",
+   "name": "S-Oil",
+   "sector": "에너지/화학",
+   "score": 73.68,
+   "score_display": "73.7",
+   "rank_all": 13,
+   "rank_sector": 3
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "sector": "건설",
+   "score": 72.5,
+   "score_display": "72.5",
+   "rank_all": 14,
+   "rank_sector": 1
+  },
+  {
+   "code": "014820",
+   "name": "동원시스템즈",
+   "sector": "철강/소재",
+   "score": 72.5,
+   "score_display": "72.5",
+   "rank_all": 14,
+   "rank_sector": 2
+  },
+  {
+   "code": "078930",
+   "name": "GS",
+   "sector": "에너지/화학",
+   "score": 72.32,
+   "score_display": "72.3",
+   "rank_all": 16,
+   "rank_sector": 4
+  },
+  {
+   "code": "185750",
+   "name": "종근당",
+   "sector": "헬스케어",
+   "score": 71.71,
+   "score_display": "71.7",
+   "rank_all": 17,
+   "rank_sector": 1
+  },
+  {
+   "code": "001800",
+   "name": "오리온홀딩스",
+   "sector": "생활소비재",
+   "score": 70.54,
+   "score_display": "70.5",
+   "rank_all": 18,
+   "rank_sector": 2
+  },
+  {
+   "code": "000270",
+   "name": "기아",
+   "sector": "경기소비재",
+   "score": 70.0,
+   "score_display": "70.0",
+   "rank_all": 19,
+   "rank_sector": 3
+  },
+  {
+   "code": "004000",
+   "name": "롯데정밀화학",
+   "sector": "에너지/화학",
+   "score": 69.97,
+   "score_display": "70.0",
+   "rank_all": 20,
+   "rank_sector": 5
+  },
+  {
+   "code": "003090",
+   "name": "대웅",
+   "sector": "헬스케어",
+   "score": 69.97,
+   "score_display": "70.0",
+   "rank_all": 20,
+   "rank_sector": 2
+  },
+  {
+   "code": "005830",
+   "name": "DB손해보험",
+   "sector": "금융",
+   "score": 69.58,
+   "score_display": "69.6",
+   "rank_all": 22,
+   "rank_sector": 3
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "sector": "정보기술",
+   "score": 69.55,
+   "score_display": "69.5",
+   "rank_all": 23,
+   "rank_sector": 2
+  },
+  {
+   "code": "047050",
+   "name": "포스코인터내셔널",
+   "sector": "산업재",
+   "score": 69.38,
+   "score_display": "69.4",
+   "rank_all": 24,
+   "rank_sector": 2
+  },
+  {
+   "code": "069620",
+   "name": "대웅제약",
+   "sector": "헬스케어",
+   "score": 69.19,
+   "score_display": "69.2",
+   "rank_all": 25,
+   "rank_sector": 3
+  },
+  {
+   "code": "483650",
+   "name": "달바글로벌",
+   "sector": "생활소비재",
+   "score": 69.19,
+   "score_display": "69.2",
+   "rank_all": 25,
+   "rank_sector": 3
+  },
+  {
+   "code": "329180",
+   "name": "HD현대중공업",
+   "sector": "중공업",
+   "score": 69.12,
+   "score_display": "69.1",
+   "rank_all": 27,
+   "rank_sector": 3
+  },
+  {
+   "code": "086280",
+   "name": "현대글로비스",
+   "sector": "산업재",
+   "score": 68.75,
+   "score_display": "68.8",
+   "rank_all": 28,
+   "rank_sector": 3
+  },
+  {
+   "code": "036570",
+   "name": "NC",
+   "sector": "커뮤니케이션서비스",
+   "score": 68.75,
+   "score_display": "68.8",
+   "rank_all": 28,
+   "rank_sector": 1
+  },
+  {
+   "code": "017670",
+   "name": "SK텔레콤",
+   "sector": "커뮤니케이션서비스",
+   "score": 68.75,
+   "score_display": "68.8",
+   "rank_all": 28,
+   "rank_sector": 1
+  },
+  {
+   "code": "192080",
+   "name": "더블유게임즈",
+   "sector": "경기소비재",
+   "score": 67.0,
+   "score_display": "67.0",
+   "rank_all": 31,
+   "rank_sector": 4
+  },
+  {
+   "code": "042660",
+   "name": "한화오션",
+   "sector": "중공업",
+   "score": 66.92,
+   "score_display": "66.9",
+   "rank_all": 32,
+   "rank_sector": 4
+  },
+  {
+   "code": "009540",
+   "name": "HD한국조선해양",
+   "sector": "중공업",
+   "score": 66.9,
+   "score_display": "66.9",
+   "rank_all": 33,
+   "rank_sector": 5
+  },
+  {
+   "code": "443060",
+   "name": "HD현대마린솔루션",
+   "sector": "산업재",
+   "score": 66.88,
+   "score_display": "66.9",
+   "rank_all": 34,
+   "rank_sector": 4
+  },
+  {
+   "code": "028670",
+   "name": "팬오션",
+   "sector": "산업재",
+   "score": 66.88,
+   "score_display": "66.9",
+   "rank_all": 34,
+   "rank_sector": 4
+  },
+  {
+   "code": "326030",
+   "name": "SK바이오팜",
+   "sector": "헬스케어",
+   "score": 65.8,
+   "score_display": "65.8",
+   "rank_all": 36,
+   "rank_sector": 4
+  },
+  {
+   "code": "175330",
+   "name": "JB금융지주",
+   "sector": "금융",
+   "score": 65.55,
+   "score_display": "65.5",
+   "rank_all": 37,
+   "rank_sector": 4
+  },
+  {
+   "code": "002380",
+   "name": "KCC",
+   "sector": "건설",
+   "score": 65.0,
+   "score_display": "65.0",
+   "rank_all": 38,
+   "rank_sector": 2
+  },
+  {
+   "code": "030000",
+   "name": "제일기획",
+   "sector": "커뮤니케이션서비스",
+   "score": 65.0,
+   "score_display": "65.0",
+   "rank_all": 38,
+   "rank_sector": 3
+  },
+  {
+   "code": "278470",
+   "name": "에이피알",
+   "sector": "생활소비재",
+   "score": 64.74,
+   "score_display": "64.7",
+   "rank_all": 40,
+   "rank_sector": 4
+  },
+  {
+   "code": "009970",
+   "name": "영원무역홀딩스",
+   "sector": "경기소비재",
+   "score": 64.5,
+   "score_display": "64.5",
+   "rank_all": 41,
+   "rank_sector": 5
+  },
+  {
+   "code": "010120",
+   "name": "LS ELECTRIC",
+   "sector": "산업재",
+   "score": 64.38,
+   "score_display": "64.4",
+   "rank_all": 42,
+   "rank_sector": 6
+  },
+  {
+   "code": "268280",
+   "name": "미원에스씨",
+   "sector": "에너지/화학",
+   "score": 63.92,
+   "score_display": "63.9",
+   "rank_all": 43,
+   "rank_sector": 6
+  },
+  {
+   "code": "002030",
+   "name": "아세아",
+   "sector": "철강/소재",
+   "score": 63.75,
+   "score_display": "63.8",
+   "rank_all": 44,
+   "rank_sector": 3
+  },
+  {
+   "code": "271560",
+   "name": "오리온",
+   "sector": "생활소비재",
+   "score": 63.4,
+   "score_display": "63.4",
+   "rank_all": 45,
+   "rank_sector": 5
+  },
+  {
+   "code": "036460",
+   "name": "한국가스공사",
+   "sector": "생활소비재",
+   "score": 63.38,
+   "score_display": "63.4",
+   "rank_all": 46,
+   "rank_sector": 6
+  },
+  {
+   "code": "064350",
+   "name": "현대로템",
+   "sector": "중공업",
+   "score": 63.24,
+   "score_display": "63.2",
+   "rank_all": 47,
+   "rank_sector": 6
+  },
+  {
+   "code": "005850",
+   "name": "에스엘",
+   "sector": "경기소비재",
+   "score": 63.0,
+   "score_display": "63.0",
+   "rank_all": 48,
+   "rank_sector": 6
+  },
+  {
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "sector": "헬스케어",
+   "score": 62.72,
+   "score_display": "62.7",
+   "rank_all": 49,
+   "rank_sector": 5
+  },
+  {
+   "code": "007340",
+   "name": "DN오토모티브",
+   "sector": "경기소비재",
+   "score": 62.5,
+   "score_display": "62.5",
+   "rank_all": 50,
+   "rank_sector": 7
+  },
+  {
+   "code": "003490",
+   "name": "대한항공",
+   "sector": "산업재",
+   "score": 62.5,
+   "score_display": "62.5",
+   "rank_all": 50,
+   "rank_sector": 7
+  },
+  {
+   "code": "000100",
+   "name": "유한양행",
+   "sector": "헬스케어",
+   "score": 62.14,
+   "score_display": "62.1",
+   "rank_all": 52,
+   "rank_sector": 6
+  },
+  {
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "sector": "정보기술",
+   "score": 61.71,
+   "score_display": "61.7",
+   "rank_all": 53,
+   "rank_sector": 3
+  },
+  {
+   "code": "111770",
+   "name": "영원무역",
+   "sector": "경기소비재",
+   "score": 61.5,
+   "score_display": "61.5",
+   "rank_all": 54,
+   "rank_sector": 8
+  },
+  {
+   "code": "006280",
+   "name": "녹십자",
+   "sector": "헬스케어",
+   "score": 61.4,
+   "score_display": "61.4",
+   "rank_all": 55,
+   "rank_sector": 7
+  },
+  {
+   "code": "002840",
+   "name": "미원상사",
+   "sector": "에너지/화학",
+   "score": 61.39,
+   "score_display": "61.4",
+   "rank_all": 56,
+   "rank_sector": 7
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "sector": "커뮤니케이션서비스",
+   "score": 61.25,
+   "score_display": "61.2",
+   "rank_all": 57,
+   "rank_sector": 4
+  },
+  {
+   "code": "282330",
+   "name": "BGF리테일",
+   "sector": "생활소비재",
+   "score": 61.15,
+   "score_display": "61.1",
+   "rank_all": 58,
+   "rank_sector": 7
+  },
+  {
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "sector": "중공업",
+   "score": 61.04,
+   "score_display": "61.0",
+   "rank_all": 59,
+   "rank_sector": 7
+  },
+  {
+   "code": "042700",
+   "name": "한미반도체",
+   "sector": "정보기술",
+   "score": 60.94,
+   "score_display": "60.9",
+   "rank_all": 60,
+   "rank_sector": 4
+  },
+  {
+   "code": "000120",
+   "name": "CJ대한통운",
+   "sector": "산업재",
+   "score": 60.62,
+   "score_display": "60.6",
+   "rank_all": 61,
+   "rank_sector": 8
+  },
+  {
+   "code": "456040",
+   "name": "OCI",
+   "sector": "에너지/화학",
+   "score": 60.6,
+   "score_display": "60.6",
+   "rank_all": 62,
+   "rank_sector": 8
+  },
+  {
+   "code": "139130",
+   "name": "iM금융지주",
+   "sector": "금융",
+   "score": 60.27,
+   "score_display": "60.3",
+   "rank_all": 63,
+   "rank_sector": 5
+  },
+  {
+   "code": "028050",
+   "name": "삼성E&A",
+   "sector": "건설",
+   "score": 60.0,
+   "score_display": "60.0",
+   "rank_all": 64,
+   "rank_sector": 3
+  },
+  {
+   "code": "003230",
+   "name": "삼양식품",
+   "sector": "생활소비재",
+   "score": 59.38,
+   "score_display": "59.4",
+   "rank_all": 65,
+   "rank_sector": 8
+  },
+  {
+   "code": "402340",
+   "name": "SK스퀘어",
+   "sector": "정보기술",
+   "score": 59.38,
+   "score_display": "59.4",
+   "rank_all": 65,
+   "rank_sector": 5
+  },
+  {
+   "code": "120110",
+   "name": "코오롱인더",
+   "sector": "에너지/화학",
+   "score": 58.86,
+   "score_display": "58.9",
+   "rank_all": 67,
+   "rank_sector": 9
+  },
+  {
+   "code": "068270",
+   "name": "셀트리온",
+   "sector": "헬스케어",
+   "score": 58.8,
+   "score_display": "58.8",
+   "rank_all": 68,
+   "rank_sector": 8
+  },
+  {
+   "code": "005490",
+   "name": "POSCO홀딩스",
+   "sector": "철강/소재",
+   "score": 58.75,
+   "score_display": "58.8",
+   "rank_all": 69,
+   "rank_sector": 4
+  },
+  {
+   "code": "010130",
+   "name": "고려아연",
+   "sector": "철강/소재",
+   "score": 58.75,
+   "score_display": "58.8",
+   "rank_all": 69,
+   "rank_sector": 4
+  },
+  {
+   "code": "285130",
+   "name": "SK케미칼",
+   "sector": "에너지/화학",
+   "score": 58.44,
+   "score_display": "58.4",
+   "rank_all": 71,
+   "rank_sector": 10
+  },
+  {
+   "code": "006260",
+   "name": "LS",
+   "sector": "산업재",
+   "score": 58.12,
+   "score_display": "58.1",
+   "rank_all": 72,
+   "rank_sector": 9
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "sector": "커뮤니케이션서비스",
+   "score": 57.5,
+   "score_display": "57.5",
+   "rank_all": 73,
+   "rank_sector": 5
+  },
+  {
+   "code": "010140",
+   "name": "삼성중공업",
+   "sector": "중공업",
+   "score": 57.35,
+   "score_display": "57.4",
+   "rank_all": 74,
+   "rank_sector": 8
+  },
+  {
+   "code": "081660",
+   "name": "미스토홀딩스",
+   "sector": "경기소비재",
+   "score": 57.0,
+   "score_display": "57.0",
+   "rank_all": 75,
+   "rank_sector": 9
+  },
+  {
+   "code": "012750",
+   "name": "에스원",
+   "sector": "산업재",
+   "score": 56.88,
+   "score_display": "56.9",
+   "rank_all": 76,
+   "rank_sector": 10
+  },
+  {
+   "code": "000880",
+   "name": "한화",
+   "sector": "에너지/화학",
+   "score": 56.82,
+   "score_display": "56.8",
+   "rank_all": 77,
+   "rank_sector": 11
+  },
+  {
+   "code": "280360",
+   "name": "롯데웰푸드",
+   "sector": "생활소비재",
+   "score": 56.7,
+   "score_display": "56.7",
+   "rank_all": 78,
+   "rank_sector": 9
+  },
+  {
+   "code": "007070",
+   "name": "GS리테일",
+   "sector": "생활소비재",
+   "score": 56.69,
+   "score_display": "56.7",
+   "rank_all": 79,
+   "rank_sector": 10
+  },
+  {
+   "code": "298050",
+   "name": "HS효성첨단소재",
+   "sector": "에너지/화학",
+   "score": 56.36,
+   "score_display": "56.4",
+   "rank_all": 80,
+   "rank_sector": 12
+  },
+  {
+   "code": "055550",
+   "name": "신한지주",
+   "sector": "금융",
+   "score": 56.3,
+   "score_display": "56.3",
+   "rank_all": 81,
+   "rank_sector": 6
+  },
+  {
+   "code": "006040",
+   "name": "동원산업",
+   "sector": "생활소비재",
+   "score": 56.26,
+   "score_display": "56.3",
+   "rank_all": 82,
+   "rank_sector": 11
+  },
+  {
+   "code": "032640",
+   "name": "LG유플러스",
+   "sector": "커뮤니케이션서비스",
+   "score": 56.25,
+   "score_display": "56.2",
+   "rank_all": 83,
+   "rank_sector": 6
+  },
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "sector": "건설",
+   "score": 56.25,
+   "score_display": "56.2",
+   "rank_all": 83,
+   "rank_sector": 4
+  },
+  {
+   "code": "096770",
+   "name": "SK이노베이션",
+   "sector": "에너지/화학",
+   "score": 55.99,
+   "score_display": "56.0",
+   "rank_all": 85,
+   "rank_sector": 13
+  },
+  {
+   "code": "051900",
+   "name": "LG생활건강",
+   "sector": "생활소비재",
+   "score": 55.82,
+   "score_display": "55.8",
+   "rank_all": 86,
+   "rank_sector": 12
+  },
+  {
+   "code": "026960",
+   "name": "동서",
+   "sector": "생활소비재",
+   "score": 55.81,
+   "score_display": "55.8",
+   "rank_all": 87,
+   "rank_sector": 13
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "sector": "정보기술",
+   "score": 55.49,
+   "score_display": "55.5",
+   "rank_all": 88,
+   "rank_sector": 6
+  },
+  {
+   "code": "034730",
+   "name": "SK",
+   "sector": "에너지/화학",
+   "score": 55.39,
+   "score_display": "55.4",
+   "rank_all": 89,
+   "rank_sector": 14
+  },
+  {
+   "code": "000670",
+   "name": "영풍",
+   "sector": "철강/소재",
+   "score": 55.0,
+   "score_display": "55.0",
+   "rank_all": 90,
+   "rank_sector": 6
+  },
+  {
+   "code": "000210",
+   "name": "DL",
+   "sector": "건설",
+   "score": 55.0,
+   "score_display": "55.0",
+   "rank_all": 90,
+   "rank_sector": 5
+  },
+  {
+   "code": "033780",
+   "name": "KT&G",
+   "sector": "생활소비재",
+   "score": 54.9,
+   "score_display": "54.9",
+   "rank_all": 92,
+   "rank_sector": 14
+  },
+  {
+   "code": "014680",
+   "name": "한솔케미칼",
+   "sector": "에너지/화학",
+   "score": 54.72,
+   "score_display": "54.7",
+   "rank_all": 93,
+   "rank_sector": 15
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "sector": "정보기술",
+   "score": 54.7,
+   "score_display": "54.7",
+   "rank_all": 94,
+   "rank_sector": 7
+  },
+  {
+   "code": "011780",
+   "name": "금호석유화학",
+   "sector": "에너지/화학",
+   "score": 54.64,
+   "score_display": "54.6",
+   "rank_all": 95,
+   "rank_sector": 16
+  },
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "sector": "산업재",
+   "score": 54.38,
+   "score_display": "54.4",
+   "rank_all": 96,
+   "rank_sector": 11
+  },
+  {
+   "code": "071320",
+   "name": "지역난방공사",
+   "sector": "생활소비재",
+   "score": 54.02,
+   "score_display": "54.0",
+   "rank_all": 97,
+   "rank_sector": 15
+  },
+  {
+   "code": "011070",
+   "name": "LG이노텍",
+   "sector": "정보기술",
+   "score": 53.9,
+   "score_display": "53.9",
+   "rank_all": 98,
+   "rank_sector": 8
+  },
+  {
+   "code": "006800",
+   "name": "미래에셋증권",
+   "sector": "금융",
+   "score": 53.83,
+   "score_display": "53.8",
+   "rank_all": 99,
+   "rank_sector": 7
+  },
+  {
+   "code": "069260",
+   "name": "TKG휴켐스",
+   "sector": "에너지/화학",
+   "score": 53.78,
+   "score_display": "53.8",
+   "rank_all": 100,
+   "rank_sector": 17
+  },
+  {
+   "code": "300720",
+   "name": "한일시멘트",
+   "sector": "건설",
+   "score": 53.75,
+   "score_display": "53.8",
+   "rank_all": 101,
+   "rank_sector": 6
+  },
+  {
+   "code": "251270",
+   "name": "넷마블",
+   "sector": "커뮤니케이션서비스",
+   "score": 53.75,
+   "score_display": "53.8",
+   "rank_all": 101,
+   "rank_sector": 7
+  },
+  {
+   "code": "086790",
+   "name": "하나금융지주",
+   "sector": "금융",
+   "score": 53.5,
+   "score_display": "53.5",
+   "rank_all": 103,
+   "rank_sector": 8
+  },
+  {
+   "code": "298020",
+   "name": "효성티앤씨",
+   "sector": "에너지/화학",
+   "score": 53.49,
+   "score_display": "53.5",
+   "rank_all": 104,
+   "rank_sector": 18
+  },
+  {
+   "code": "062040",
+   "name": "산일전기",
+   "sector": "중공업",
+   "score": 52.94,
+   "score_display": "52.9",
+   "rank_all": 105,
+   "rank_sector": 9
+  },
+  {
+   "code": "008770",
+   "name": "호텔신라",
+   "sector": "경기소비재",
+   "score": 52.5,
+   "score_display": "52.5",
+   "rank_all": 106,
+   "rank_sector": 10
+  },
+  {
+   "code": "005940",
+   "name": "NH투자증권",
+   "sector": "금융",
+   "score": 52.13,
+   "score_display": "52.1",
+   "rank_all": 107,
+   "rank_sector": 9
+  },
+  {
+   "code": "016360",
+   "name": "삼성증권",
+   "sector": "금융",
+   "score": 52.03,
+   "score_display": "52.0",
+   "rank_all": 108,
+   "rank_sector": 10
+  },
+  {
+   "code": "002790",
+   "name": "아모레퍼시픽홀딩스",
+   "sector": "생활소비재",
+   "score": 51.79,
+   "score_display": "51.8",
+   "rank_all": 109,
+   "rank_sector": 16
+  },
+  {
+   "code": "000240",
+   "name": "한국앤컴퍼니",
+   "sector": "경기소비재",
+   "score": 51.5,
+   "score_display": "51.5",
+   "rank_all": 110,
+   "rank_sector": 11
+  },
+  {
+   "code": "000720",
+   "name": "현대건설",
+   "sector": "건설",
+   "score": 51.25,
+   "score_display": "51.2",
+   "rank_all": 111,
+   "rank_sector": 7
+  },
+  {
+   "code": "028260",
+   "name": "삼성물산",
+   "sector": "건설",
+   "score": 51.25,
+   "score_display": "51.2",
+   "rank_all": 111,
+   "rank_sector": 7
+  },
+  {
+   "code": "105560",
+   "name": "KB금융",
+   "sector": "금융",
+   "score": 51.12,
+   "score_display": "51.1",
+   "rank_all": 113,
+   "rank_sector": 11
+  },
+  {
+   "code": "298040",
+   "name": "효성중공업",
+   "sector": "중공업",
+   "score": 50.74,
+   "score_display": "50.7",
+   "rank_all": 114,
+   "rank_sector": 10
+  },
+  {
+   "code": "024110",
+   "name": "기업은행",
+   "sector": "금융",
+   "score": 50.3,
+   "score_display": "50.3",
+   "rank_all": 115,
+   "rank_sector": 12
+  },
+  {
+   "code": "035720",
+   "name": "카카오",
+   "sector": "커뮤니케이션서비스",
+   "score": 50.0,
+   "score_display": "50.0",
+   "rank_all": 116,
+   "rank_sector": 8
+  },
+  {
+   "code": "079550",
+   "name": "LIG디펜스앤에어로스페이스",
+   "sector": "산업재",
+   "score": 50.0,
+   "score_display": "50.0",
+   "rank_all": 116,
+   "rank_sector": 12
+  },
+  {
+   "code": "012330",
+   "name": "현대모비스",
+   "sector": "경기소비재",
+   "score": 49.5,
+   "score_display": "49.5",
+   "rank_all": 118,
+   "rank_sector": 12
+  },
+  {
+   "code": "272210",
+   "name": "한화시스템",
+   "sector": "산업재",
+   "score": 49.38,
+   "score_display": "49.4",
+   "rank_all": 119,
+   "rank_sector": 13
+  },
+  {
+   "code": "161890",
+   "name": "한국콜마",
+   "sector": "생활소비재",
+   "score": 49.1,
+   "score_display": "49.1",
+   "rank_all": 120,
+   "rank_sector": 17
+  },
+  {
+   "code": "015760",
+   "name": "한국전력",
+   "sector": "생활소비재",
+   "score": 49.1,
+   "score_display": "49.1",
+   "rank_all": 120,
+   "rank_sector": 17
+  },
+  {
+   "code": "023530",
+   "name": "롯데쇼핑",
+   "sector": "경기소비재",
+   "score": 48.5,
+   "score_display": "48.5",
+   "rank_all": 122,
+   "rank_sector": 13
+  },
+  {
+   "code": "034220",
+   "name": "LG디스플레이",
+   "sector": "정보기술",
+   "score": 48.41,
+   "score_display": "48.4",
+   "rank_all": 123,
+   "rank_sector": 9
+  },
+  {
+   "code": "090430",
+   "name": "아모레퍼시픽",
+   "sector": "생활소비재",
+   "score": 48.2,
+   "score_display": "48.2",
+   "rank_all": 124,
+   "rank_sector": 19
+  },
+  {
+   "code": "267270",
+   "name": "HD건설기계",
+   "sector": "중공업",
+   "score": 47.8,
+   "score_display": "47.8",
+   "rank_all": 125,
+   "rank_sector": 11
+  },
+  {
+   "code": "377300",
+   "name": "카카오페이",
+   "sector": "금융",
+   "score": 47.68,
+   "score_display": "47.7",
+   "rank_all": 126,
+   "rank_sector": 13
+  },
+  {
+   "code": "316140",
+   "name": "우리금융지주",
+   "sector": "금융",
+   "score": 47.67,
+   "score_display": "47.7",
+   "rank_all": 127,
+   "rank_sector": 14
+  },
+  {
+   "code": "003550",
+   "name": "LG",
+   "sector": "정보기술",
+   "score": 47.66,
+   "score_display": "47.7",
+   "rank_all": 128,
+   "rank_sector": 10
+  },
+  {
+   "code": "161390",
+   "name": "한국타이어앤테크놀로지",
+   "sector": "경기소비재",
+   "score": 47.5,
+   "score_display": "47.5",
+   "rank_all": 129,
+   "rank_sector": 14
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "sector": "금융",
+   "score": 47.32,
+   "score_display": "47.3",
+   "rank_all": 130,
+   "rank_sector": 15
+  },
+  {
+   "code": "007660",
+   "name": "이수페타시스",
+   "sector": "정보기술",
+   "score": 46.86,
+   "score_display": "46.9",
+   "rank_all": 131,
+   "rank_sector": 11
+  },
+  {
+   "code": "005380",
+   "name": "현대차",
+   "sector": "경기소비재",
+   "score": 46.5,
+   "score_display": "46.5",
+   "rank_all": 132,
+   "rank_sector": 15
+  },
+  {
+   "code": "035250",
+   "name": "강원랜드",
+   "sector": "경기소비재",
+   "score": 46.5,
+   "score_display": "46.5",
+   "rank_all": 132,
+   "rank_sector": 15
+  },
+  {
+   "code": "323410",
+   "name": "카카오뱅크",
+   "sector": "금융",
+   "score": 46.38,
+   "score_display": "46.4",
+   "rank_all": 134,
+   "rank_sector": 16
+  },
+  {
+   "code": "000990",
+   "name": "DB하이텍",
+   "sector": "정보기술",
+   "score": 46.09,
+   "score_display": "46.1",
+   "rank_all": 135,
+   "rank_sector": 12
+  },
+  {
+   "code": "000080",
+   "name": "하이트진로",
+   "sector": "생활소비재",
+   "score": 45.99,
+   "score_display": "46.0",
+   "rank_all": 136,
+   "rank_sector": 20
+  },
+  {
+   "code": "128940",
+   "name": "한미약품",
+   "sector": "헬스케어",
+   "score": 45.68,
+   "score_display": "45.7",
+   "rank_all": 137,
+   "rank_sector": 9
+  },
+  {
+   "code": "093370",
+   "name": "후성",
+   "sector": "에너지/화학",
+   "score": 45.61,
+   "score_display": "45.6",
+   "rank_all": 138,
+   "rank_sector": 19
+  },
+  {
+   "code": "066570",
+   "name": "LG전자",
+   "sector": "정보기술",
+   "score": 45.3,
+   "score_display": "45.3",
+   "rank_all": 139,
+   "rank_sector": 13
+  },
+  {
+   "code": "001430",
+   "name": "세아베스틸지주",
+   "sector": "철강/소재",
+   "score": 45.0,
+   "score_display": "45.0",
+   "rank_all": 140,
+   "rank_sector": 7
+  },
+  {
+   "code": "071050",
+   "name": "한국금융지주",
+   "sector": "금융",
+   "score": 44.75,
+   "score_display": "44.8",
+   "rank_all": 141,
+   "rank_sector": 17
+  },
+  {
+   "code": "006650",
+   "name": "대한유화",
+   "sector": "에너지/화학",
+   "score": 44.69,
+   "score_display": "44.7",
+   "rank_all": 142,
+   "rank_sector": 20
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "sector": "에너지/화학",
+   "score": 44.65,
+   "score_display": "44.6",
+   "rank_all": 143,
+   "rank_sector": 21
+  },
+  {
+   "code": "192820",
+   "name": "코스맥스",
+   "sector": "생활소비재",
+   "score": 44.64,
+   "score_display": "44.6",
+   "rank_all": 144,
+   "rank_sector": 21
+  },
+  {
+   "code": "029780",
+   "name": "삼성카드",
+   "sector": "금융",
+   "score": 44.17,
+   "score_display": "44.2",
+   "rank_all": 145,
+   "rank_sector": 18
+  },
+  {
+   "code": "204320",
+   "name": "HL만도",
+   "sector": "경기소비재",
+   "score": 44.0,
+   "score_display": "44.0",
+   "rank_all": 146,
+   "rank_sector": 17
+  },
+  {
+   "code": "004170",
+   "name": "신세계",
+   "sector": "경기소비재",
+   "score": 44.0,
+   "score_display": "44.0",
+   "rank_all": 146,
+   "rank_sector": 17
+  },
+  {
+   "code": "022100",
+   "name": "포스코DX",
+   "sector": "정보기술",
+   "score": 43.76,
+   "score_display": "43.8",
+   "rank_all": 148,
+   "rank_sector": 14
+  },
+  {
+   "code": "007310",
+   "name": "오뚜기",
+   "sector": "생활소비재",
+   "score": 43.76,
+   "score_display": "43.8",
+   "rank_all": 148,
+   "rank_sector": 22
+  },
+  {
+   "code": "004020",
+   "name": "현대제철",
+   "sector": "철강/소재",
+   "score": 43.75,
+   "score_display": "43.8",
+   "rank_all": 150,
+   "rank_sector": 8
+  },
+  {
+   "code": "047040",
+   "name": "대우건설",
+   "sector": "건설",
+   "score": 43.75,
+   "score_display": "43.8",
+   "rank_all": 150,
+   "rank_sector": 9
+  },
+  {
+   "code": "307950",
+   "name": "현대오토에버",
+   "sector": "정보기술",
+   "score": 42.96,
+   "score_display": "43.0",
+   "rank_all": 152,
+   "rank_sector": 15
+  },
+  {
+   "code": "008930",
+   "name": "한미사이언스",
+   "sector": "헬스케어",
+   "score": 42.91,
+   "score_display": "42.9",
+   "rank_all": 153,
+   "rank_sector": 10
+  },
+  {
+   "code": "241560",
+   "name": "두산밥캣",
+   "sector": "중공업",
+   "score": 42.64,
+   "score_display": "42.6",
+   "rank_all": 154,
+   "rank_sector": 12
+  },
+  {
+   "code": "180640",
+   "name": "한진칼",
+   "sector": "경기소비재",
+   "score": 42.0,
+   "score_display": "42.0",
+   "rank_all": 155,
+   "rank_sector": 19
+  },
+  {
+   "code": "034020",
+   "name": "두산에너빌리티",
+   "sector": "중공업",
+   "score": 41.92,
+   "score_display": "41.9",
+   "rank_all": 156,
+   "rank_sector": 13
+  },
+  {
+   "code": "011210",
+   "name": "현대위아",
+   "sector": "경기소비재",
+   "score": 41.5,
+   "score_display": "41.5",
+   "rank_all": 157,
+   "rank_sector": 20
+  },
+  {
+   "code": "052690",
+   "name": "한전기술",
+   "sector": "건설",
+   "score": 41.25,
+   "score_display": "41.2",
+   "rank_all": 158,
+   "rank_sector": 10
+  },
+  {
+   "code": "003030",
+   "name": "세아제강지주",
+   "sector": "철강/소재",
+   "score": 41.25,
+   "score_display": "41.2",
+   "rank_all": 158,
+   "rank_sector": 9
+  },
+  {
+   "code": "005420",
+   "name": "코스모화학",
+   "sector": "에너지/화학",
+   "score": 40.93,
+   "score_display": "40.9",
+   "rank_all": 160,
+   "rank_sector": 22
+  },
+  {
+   "code": "302440",
+   "name": "SK바이오사이언스",
+   "sector": "헬스케어",
+   "score": 40.66,
+   "score_display": "40.7",
+   "rank_all": 161,
+   "rank_sector": 11
+  },
+  {
+   "code": "005300",
+   "name": "롯데칠성",
+   "sector": "생활소비재",
+   "score": 40.64,
+   "score_display": "40.6",
+   "rank_all": 162,
+   "rank_sector": 23
+  },
+  {
+   "code": "047810",
+   "name": "한국항공우주",
+   "sector": "산업재",
+   "score": 40.62,
+   "score_display": "40.6",
+   "rank_all": 163,
+   "rank_sector": 14
+  },
+  {
+   "code": "001040",
+   "name": "CJ",
+   "sector": "생활소비재",
+   "score": 40.62,
+   "score_display": "40.6",
+   "rank_all": 163,
+   "rank_sector": 24
+  },
+  {
+   "code": "097950",
+   "name": "CJ제일제당",
+   "sector": "생활소비재",
+   "score": 40.6,
+   "score_display": "40.6",
+   "rank_all": 165,
+   "rank_sector": 25
+  },
+  {
+   "code": "018880",
+   "name": "한온시스템",
+   "sector": "경기소비재",
+   "score": 40.5,
+   "score_display": "40.5",
+   "rank_all": 166,
+   "rank_sector": 21
+  },
+  {
+   "code": "001440",
+   "name": "대한전선",
+   "sector": "산업재",
+   "score": 40.0,
+   "score_display": "40.0",
+   "rank_all": 167,
+   "rank_sector": 15
+  },
+  {
+   "code": "021240",
+   "name": "코웨이",
+   "sector": "경기소비재",
+   "score": 39.5,
+   "score_display": "39.5",
+   "rank_all": 168,
+   "rank_sector": 22
+  },
+  {
+   "code": "000150",
+   "name": "두산",
+   "sector": "중공업",
+   "score": 38.95,
+   "score_display": "39.0",
+   "rank_all": 169,
+   "rank_sector": 14
+  },
+  {
+   "code": "003670",
+   "name": "포스코퓨처엠",
+   "sector": "산업재",
+   "score": 38.75,
+   "score_display": "38.8",
+   "rank_all": 170,
+   "rank_sector": 16
+  },
+  {
+   "code": "373220",
+   "name": "LG에너지솔루션",
+   "sector": "산업재",
+   "score": 38.75,
+   "score_display": "38.8",
+   "rank_all": 170,
+   "rank_sector": 16
+  },
+  {
+   "code": "259960",
+   "name": "크래프톤",
+   "sector": "커뮤니케이션서비스",
+   "score": 38.75,
+   "score_display": "38.8",
+   "rank_all": 170,
+   "rank_sector": 9
+  },
+  {
+   "code": "138040",
+   "name": "메리츠금융지주",
+   "sector": "금융",
+   "score": 38.73,
+   "score_display": "38.7",
+   "rank_all": 173,
+   "rank_sector": 19
+  },
+  {
+   "code": "009240",
+   "name": "한샘",
+   "sector": "경기소비재",
+   "score": 37.5,
+   "score_display": "37.5",
+   "rank_all": 174,
+   "rank_sector": 23
+  },
+  {
+   "code": "069960",
+   "name": "현대백화점",
+   "sector": "경기소비재",
+   "score": 37.5,
+   "score_display": "37.5",
+   "rank_all": 174,
+   "rank_sector": 23
+  },
+  {
+   "code": "000810",
+   "name": "삼성화재",
+   "sector": "금융",
+   "score": 36.55,
+   "score_display": "36.5",
+   "rank_all": 176,
+   "rank_sector": 20
+  },
+  {
+   "code": "138930",
+   "name": "BNK금융지주",
+   "sector": "금융",
+   "score": 36.48,
+   "score_display": "36.5",
+   "rank_all": 177,
+   "rank_sector": 21
+  },
+  {
+   "code": "032830",
+   "name": "삼성생명",
+   "sector": "금융",
+   "score": 36.12,
+   "score_display": "36.1",
+   "rank_all": 178,
+   "rank_sector": 22
+  },
+  {
+   "code": "017800",
+   "name": "현대엘리베이터",
+   "sector": "중공업",
+   "score": 36.04,
+   "score_display": "36.0",
+   "rank_all": 179,
+   "rank_sector": 15
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "sector": "정보기술",
+   "score": 35.92,
+   "score_display": "35.9",
+   "rank_all": 180,
+   "rank_sector": 16
+  },
+  {
+   "code": "009420",
+   "name": "한올바이오파마",
+   "sector": "헬스케어",
+   "score": 35.7,
+   "score_display": "35.7",
+   "rank_all": 181,
+   "rank_sector": 12
+  },
+  {
+   "code": "137310",
+   "name": "에스디바이오센서",
+   "sector": "헬스케어",
+   "score": 35.64,
+   "score_display": "35.6",
+   "rank_all": 182,
+   "rank_sector": 13
+  },
+  {
+   "code": "008730",
+   "name": "율촌화학",
+   "sector": "철강/소재",
+   "score": 35.0,
+   "score_display": "35.0",
+   "rank_all": 183,
+   "rank_sector": 10
+  },
+  {
+   "code": "003240",
+   "name": "태광산업",
+   "sector": "에너지/화학",
+   "score": 34.28,
+   "score_display": "34.3",
+   "rank_all": 184,
+   "rank_sector": 23
+  },
+  {
+   "code": "051910",
+   "name": "LG화학",
+   "sector": "에너지/화학",
+   "score": 33.28,
+   "score_display": "33.3",
+   "rank_all": 185,
+   "rank_sector": 24
+  },
+  {
+   "code": "009830",
+   "name": "한화솔루션",
+   "sector": "에너지/화학",
+   "score": 33.25,
+   "score_display": "33.2",
+   "rank_all": 186,
+   "rank_sector": 25
+  },
+  {
+   "code": "034230",
+   "name": "파라다이스",
+   "sector": "경기소비재",
+   "score": 33.0,
+   "score_display": "33.0",
+   "rank_all": 187,
+   "rank_sector": 25
+  },
+  {
+   "code": "001680",
+   "name": "대상",
+   "sector": "생활소비재",
+   "score": 32.6,
+   "score_display": "32.6",
+   "rank_all": 188,
+   "rank_sector": 26
+  },
+  {
+   "code": "066970",
+   "name": "엘앤에프",
+   "sector": "산업재",
+   "score": 31.88,
+   "score_display": "31.9",
+   "rank_all": 189,
+   "rank_sector": 18
+  },
+  {
+   "code": "352820",
+   "name": "하이브",
+   "sector": "커뮤니케이션서비스",
+   "score": 30.0,
+   "score_display": "30.0",
+   "rank_all": 190,
+   "rank_sector": 10
+  },
+  {
+   "code": "361610",
+   "name": "SK아이이테크놀로지",
+   "sector": "산업재",
+   "score": 29.06,
+   "score_display": "29.1",
+   "rank_all": 191,
+   "rank_sector": 19
+  },
+  {
+   "code": "112610",
+   "name": "씨에스윈드",
+   "sector": "중공업",
+   "score": 27.21,
+   "score_display": "27.2",
+   "rank_all": 192,
+   "rank_sector": 16
+  },
+  {
+   "code": "450080",
+   "name": "에코프로머티",
+   "sector": "산업재",
+   "score": 27.19,
+   "score_display": "27.2",
+   "rank_all": 193,
+   "rank_sector": 20
+  },
+  {
+   "code": "004990",
+   "name": "롯데지주",
+   "sector": "생활소비재",
+   "score": 26.32,
+   "score_display": "26.3",
+   "rank_all": 194,
+   "rank_sector": 27
+  },
+  {
+   "code": "0126Z0",
+   "name": "삼성에피스홀딩스",
+   "sector": "헬스케어",
+   "score": 24.5,
+   "score_display": "24.5",
+   "rank_all": 195,
+   "rank_sector": 14
+  },
+  {
+   "code": "457190",
+   "name": "이수스페셜티케미컬",
+   "sector": "에너지/화학",
+   "score": 22.18,
+   "score_display": "22.2",
+   "rank_all": 196,
+   "rank_sector": 26
+  },
+  {
+   "code": "011170",
+   "name": "롯데케미칼",
+   "sector": "에너지/화학",
+   "score": 21.95,
+   "score_display": "21.9",
+   "rank_all": 197,
+   "rank_sector": 27
+  },
+  {
+   "code": "454910",
+   "name": "두산로보틱스",
+   "sector": "중공업",
+   "score": 21.32,
+   "score_display": "21.3",
+   "rank_all": 198,
+   "rank_sector": 17
+  },
+  {
+   "code": "011790",
+   "name": "SKC",
+   "sector": "에너지/화학",
+   "score": 20.76,
+   "score_display": "20.8",
+   "rank_all": 199,
+   "rank_sector": 28
+  },
+  {
+   "code": "139480",
+   "name": "이마트",
+   "sector": "생활소비재",
+   "score": 20.1,
+   "score_display": "20.1",
+   "rank_all": 200,
+   "rank_sector": 28
+  },
+  {
+   "code": "0220W0",
+   "name": "한화머시너리앤서비스홀딩스",
+   "sector": "에너지/화학",
+   "score": null,
+   "score_display": "순위 제외",
+   "rank_all": null,
+   "rank_sector": null
+  }
+ ]
+}

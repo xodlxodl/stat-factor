@@ -1,0 +1,83 @@
+{
+ "code": "000210",
+ "name": "DL",
+ "sector": "건설",
+ "date_display": "2026.11.30",
+ "score": 55.0,
+ "score_display": "55.0",
+ "rank_all": 90,
+ "rank_sector": 5,
+ "rank_all_display": "전체 200종목 중 90위",
+ "rank_sector_display": "섹터 10종목 중 5위",
+ "close_display": "40,150원",
+ "mktcap_display": "8,414억원",
+ "strength_text": "강점: 이익수익률(E/P), 영업현금흐름/총자산, 영업이익 증가율",
+ "weakness_text": "약점: 외국인 순매수(20일), 3개월 수익률, 순차입금/영업이익",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 50.0,
+   "value": 0.063977325870277,
+   "value_display": "6.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 70.0,
+   "value": 0.5905968232536489,
+   "value_display": "전년 대비 +59%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 90.0,
+   "value": 0.3076836423357007,
+   "value_display": "30.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 30.0,
+   "value": 1.0636925403680269,
+   "value_display": "1.1배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 60.0,
+   "value": 0.035740410439929,
+   "value_display": "하루 평균 3.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 30.0,
+   "value": -0.1969999999999999,
+   "value_display": "-19.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 20.0,
+   "value": -0.0063158714749302,
+   "value_display": "시총의 -0.63%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 90.0,
+   "value": 0.0743548060411961,
+   "value_display": "7.4%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/000210.png"
+}

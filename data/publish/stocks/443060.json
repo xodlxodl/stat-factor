@@ -1,0 +1,83 @@
+{
+ "code": "443060",
+ "name": "HD현대마린솔루션",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 66.88,
+ "score_display": "66.9",
+ "rank_all": 34,
+ "rank_sector": 4,
+ "rank_all_display": "전체 200종목 중 34위",
+ "rank_sector_display": "섹터 20종목 중 4위",
+ "close_display": "189,900원",
+ "mktcap_display": "8.5조원",
+ "strength_text": "강점: ROE, 순차입금/영업이익, 영업현금흐름/총자산",
+ "weakness_text": "약점: 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 100.0,
+   "value": 0.3483498440446769,
+   "value_display": "34.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 30.0,
+   "value": 0.0220362785896619,
+   "value_display": "전년 대비 +2%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 55.0,
+   "value": 0.0337388573937201,
+   "value_display": "3.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 100.0,
+   "value": -1.3473325360500812,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 55.0,
+   "value": 0.0372482515435695,
+   "value_display": "하루 평균 3.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 50.0,
+   "value": -0.1407239819004525,
+   "value_display": "-14.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 45.0,
+   "value": -0.0001544367219505,
+   "value_display": "시총의 -0.02%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 100.0,
+   "value": 0.2021313871199606,
+   "value_display": "20.2%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/443060.png"
+}

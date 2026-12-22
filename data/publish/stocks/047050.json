@@ -1,0 +1,83 @@
+{
+ "code": "047050",
+ "name": "포스코인터내셔널",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 69.38,
+ "score_display": "69.4",
+ "rank_all": 24,
+ "rank_sector": 2,
+ "rank_all_display": "전체 200종목 중 24위",
+ "rank_sector_display": "섹터 20종목 중 2위",
+ "close_display": "48,000원",
+ "mktcap_display": "8.4조원",
+ "strength_text": "강점: ROE, 이익수익률(E/P), 60일 변동성",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 85.0,
+   "value": 0.1534615595080987,
+   "value_display": "15.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 65.0,
+   "value": 0.2687366549483168,
+   "value_display": "전년 대비 +27%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 85.0,
+   "value": 0.1207207785809988,
+   "value_display": "12.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 55.0,
+   "value": 2.244897835570268,
+   "value_display": "2.2배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 85.0,
+   "value": 0.0294255984273448,
+   "value_display": "하루 평균 2.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 35.0,
+   "value": -0.0891840607210626,
+   "value_display": "-8.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 70.0,
+   "value": 0.0027408385215374,
+   "value_display": "시총의 +0.27%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 75.0,
+   "value": 0.0822640655024299,
+   "value_display": "8.2%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/047050.png"
+}

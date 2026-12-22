@@ -1,0 +1,83 @@
+{
+ "code": "026960",
+ "name": "동서",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 55.81,
+ "score_display": "55.8",
+ "rank_all": 87,
+ "rank_sector": 13,
+ "rank_all_display": "전체 200종목 중 87위",
+ "rank_sector_display": "섹터 28종목 중 13위",
+ "close_display": "25,600원",
+ "mktcap_display": "2.6조원",
+ "strength_text": "강점: 순차입금/영업이익, 외국인 순매수(20일)",
+ "weakness_text": "약점: 영업이익 증가율, 3개월 수익률",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 60.7,
+   "value": 0.0794059444492629,
+   "value_display": "7.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 17.9,
+   "value": -0.3626179286420605,
+   "value_display": "전년 대비 -36%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 50.0,
+   "value": 0.0529327073364625,
+   "value_display": "5.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 100.0,
+   "value": -18.997250449924792,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 67.9,
+   "value": 0.017997271989646,
+   "value_display": "하루 평균 1.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 28.6,
+   "value": -0.0210325047801147,
+   "value_display": "-2.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 71.4,
+   "value": 0.001584678733466,
+   "value_display": "시총의 +0.16%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 50.0,
+   "value": 0.0711875516131082,
+   "value_display": "7.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/026960.png"
+}

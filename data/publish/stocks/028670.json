@@ -1,0 +1,83 @@
+{
+ "code": "028670",
+ "name": "팬오션",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 66.88,
+ "score_display": "66.9",
+ "rank_all": 34,
+ "rank_sector": 4,
+ "rank_all_display": "전체 200종목 중 34위",
+ "rank_sector_display": "섹터 20종목 중 4위",
+ "close_display": "5,060원",
+ "mktcap_display": "2.7조원",
+ "strength_text": "강점: 이익수익률(E/P), 외국인 순매수(20일), 영업이익 증가율",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 45.0,
+   "value": 0.0820772889912563,
+   "value_display": "8.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 75.0,
+   "value": 0.5768840608650505,
+   "value_display": "전년 대비 +58%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 100.0,
+   "value": 0.1719495225010434,
+   "value_display": "17.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 40.0,
+   "value": 4.958812731900094,
+   "value_display": "5.0배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 65.0,
+   "value": 0.0351975899183154,
+   "value_display": "하루 평균 3.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 40.0,
+   "value": -0.1260794473229706,
+   "value_display": "-12.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 100.0,
+   "value": 0.0181106074710562,
+   "value_display": "시총의 +1.81%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 70.0,
+   "value": 0.0732087096866348,
+   "value_display": "7.3%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/028670.png"
+}

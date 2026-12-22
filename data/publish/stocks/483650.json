@@ -1,0 +1,83 @@
+{
+ "code": "483650",
+ "name": "달바글로벌",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 69.19,
+ "score_display": "69.2",
+ "rank_all": 25,
+ "rank_sector": 3,
+ "rank_all_display": "전체 200종목 중 25위",
+ "rank_sector_display": "섹터 28종목 중 3위",
+ "close_display": "137,600원",
+ "mktcap_display": "1.7조원",
+ "strength_text": "강점: 영업이익 증가율, 3개월 수익률, 영업현금흐름/총자산",
+ "weakness_text": "약점: 외국인 순매수(20일), 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 96.4,
+   "value": 0.4636315578546324,
+   "value_display": "46.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 100.0,
+   "value": 1.0072123346307345,
+   "value_display": "전년 대비 +101%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 67.9,
+   "value": 0.0635655826189617,
+   "value_display": "6.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 75.0,
+   "value": -0.7324123889787114,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 7.1,
+   "value": 0.0425990591971366,
+   "value_display": "하루 평균 4.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 100.0,
+   "value": -0.3991266375545851,
+   "value_display": "-39.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 7.1,
+   "value": -0.0176493383019244,
+   "value_display": "시총의 -1.76%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 100.0,
+   "value": 0.3827647096167677,
+   "value_display": "38.3%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/483650.png"
+}

@@ -1,0 +1,83 @@
+{
+ "code": "002030",
+ "name": "아세아",
+ "sector": "철강/소재",
+ "date_display": "2026.11.30",
+ "score": 63.75,
+ "score_display": "63.8",
+ "rank_all": 44,
+ "rank_sector": 3,
+ "rank_all_display": "전체 200종목 중 44위",
+ "rank_sector_display": "섹터 10종목 중 3위",
+ "close_display": "188,500원",
+ "mktcap_display": "3,881억원",
+ "strength_text": "강점: 영업현금흐름/총자산, 60일 변동성, 이익수익률(E/P)",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 50.0,
+   "value": 0.0214509246372257,
+   "value_display": "2.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 50.0,
+   "value": -0.2293683238680137,
+   "value_display": "전년 대비 -23%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 70.0,
+   "value": 0.0665936641748605,
+   "value_display": "6.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 60.0,
+   "value": 3.000511941903645,
+   "value_display": "3.0배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 80.0,
+   "value": 0.027982677918144,
+   "value_display": "하루 평균 2.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 40.0,
+   "value": -0.1212121212121212,
+   "value_display": "-12.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 70.0,
+   "value": 0.0004988564588601,
+   "value_display": "시총의 +0.05%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 90.0,
+   "value": 0.0535358415496204,
+   "value_display": "5.4%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/002030.png"
+}

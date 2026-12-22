@@ -1,0 +1,83 @@
+{
+ "code": "373220",
+ "name": "LG에너지솔루션",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 38.75,
+ "score_display": "38.8",
+ "rank_all": 170,
+ "rank_sector": 16,
+ "rank_all_display": "전체 200종목 중 170위",
+ "rank_sector_display": "섹터 20종목 중 16위",
+ "close_display": "321,000원",
+ "mktcap_display": "75.1조원",
+ "strength_text": "강점: 60일 변동성",
+ "weakness_text": "약점: 순차입금/영업이익, 이익수익률(E/P), ROE",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 20.0,
+   "value": -0.1225224681507726,
+   "value_display": "-12.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 60.0,
+   "value": 0.2572653993204825,
+   "value_display": "전년 대비 +26%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 20.0,
+   "value": -0.0321081289772878,
+   "value_display": "-3.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 20.0,
+   "value": 26.724405085157294,
+   "value_display": "26.7배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 70.0,
+   "value": 0.034181296166965,
+   "value_display": "하루 평균 3.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 45.0,
+   "value": -0.1324324324324324,
+   "value_display": "-13.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 35.0,
+   "value": -0.0008164960992624,
+   "value_display": "시총의 -0.08%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 40.0,
+   "value": 0.0163699478059687,
+   "value_display": "1.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/373220.png"
+}

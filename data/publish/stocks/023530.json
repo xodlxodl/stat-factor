@@ -1,0 +1,83 @@
+{
+ "code": "023530",
+ "name": "롯데쇼핑",
+ "sector": "경기소비재",
+ "date_display": "2026.11.30",
+ "score": 48.5,
+ "score_display": "48.5",
+ "rank_all": 122,
+ "rank_sector": 13,
+ "rank_all_display": "전체 200종목 중 122위",
+ "rank_sector_display": "섹터 25종목 중 13위",
+ "close_display": "78,200원",
+ "mktcap_display": "2.2조원",
+ "strength_text": "강점: 영업이익 증가율, 이익수익률(E/P), 3개월 수익률",
+ "weakness_text": "약점: 60일 변동성, ROE, 순차입금/영업이익",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 12.0,
+   "value": 0.0243825319899674,
+   "value_display": "2.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 84.0,
+   "value": 0.3451818560619407,
+   "value_display": "전년 대비 +35%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 80.0,
+   "value": 0.1668896063605865,
+   "value_display": "16.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 16.0,
+   "value": 4.9206235827266,
+   "value_display": "4.9배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 12.0,
+   "value": 0.0375270284717824,
+   "value_display": "하루 평균 3.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 80.0,
+   "value": -0.2340842311459353,
+   "value_display": "-23.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 72.0,
+   "value": -0.0002250005902659,
+   "value_display": "시총의 -0.02%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 32.0,
+   "value": 0.0543720595952136,
+   "value_display": "5.4%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/023530.png"
+}

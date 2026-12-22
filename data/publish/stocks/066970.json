@@ -1,0 +1,83 @@
+{
+ "code": "066970",
+ "name": "엘앤에프",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 31.88,
+ "score_display": "31.9",
+ "rank_all": 189,
+ "rank_sector": 18,
+ "rank_all_display": "전체 200종목 중 189위",
+ "rank_sector_display": "섹터 20종목 중 18위",
+ "close_display": "74,900원",
+ "mktcap_display": "3.0조원",
+ "strength_text": "강점: 3개월 수익률",
+ "weakness_text": "약점: 60일 변동성, 영업이익 증가율, 이익수익률(E/P)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 10.0,
+   "value": -0.4279124024775096,
+   "value_display": "-42.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 5.0,
+   "value": -2.197909385264287,
+   "value_display": "전년 대비 -220%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 10.0,
+   "value": -0.0782927418043784,
+   "value_display": "-7.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 60.0,
+   "value": 1.5515797912551013,
+   "value_display": "1.6배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 5.0,
+   "value": 0.0575587726783736,
+   "value_display": "하루 평균 5.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 100.0,
+   "value": -0.4443620178041543,
+   "value_display": "-44.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 20.0,
+   "value": -0.0032944693310638,
+   "value_display": "시총의 -0.33%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 45.0,
+   "value": 0.020048286835833,
+   "value_display": "2.0%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/066970.png"
+}

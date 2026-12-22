@@ -1,0 +1,83 @@
+{
+ "code": "012450",
+ "name": "한화에어로스페이스",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 54.38,
+ "score_display": "54.4",
+ "rank_all": 96,
+ "rank_sector": 11,
+ "rank_all_display": "전체 200종목 중 96위",
+ "rank_sector_display": "섹터 20종목 중 11위",
+ "close_display": "679,000원",
+ "mktcap_display": "35.0조원",
+ "strength_text": "강점: 3개월 수익률, ROE, 순차입금/영업이익",
+ "weakness_text": "약점: 영업이익 증가율, 외국인 순매수(20일)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 75.0,
+   "value": 0.1382900234393352,
+   "value_display": "13.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 10.0,
+   "value": -0.472172264456864,
+   "value_display": "전년 대비 -47%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 65.0,
+   "value": 0.0397734915671167,
+   "value_display": "4.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 75.0,
+   "value": -0.0960885343153141,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 50.0,
+   "value": 0.039522523989155,
+   "value_display": "하루 평균 4.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 90.0,
+   "value": -0.4131374243733794,
+   "value_display": "-41.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 15.0,
+   "value": -0.0033637035471217,
+   "value_display": "시총의 -0.34%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 55.0,
+   "value": 0.0356126499377441,
+   "value_display": "3.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/012450.png"
+}

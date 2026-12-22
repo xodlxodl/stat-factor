@@ -1,0 +1,83 @@
+{
+ "code": "064400",
+ "name": "LG씨엔에스",
+ "sector": "정보기술",
+ "date_display": "2026.11.30",
+ "score": 61.71,
+ "score_display": "61.7",
+ "rank_all": 53,
+ "rank_sector": 3,
+ "rank_all_display": "전체 200종목 중 53위",
+ "rank_sector_display": "섹터 16종목 중 3위",
+ "close_display": "74,700원",
+ "mktcap_display": "7.2조원",
+ "strength_text": "강점: 외국인 순매수(20일), 순차입금/영업이익, 60일 변동성",
+ "weakness_text": "약점: 3개월 수익률",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 68.8,
+   "value": 0.1590400349903508,
+   "value_display": "15.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 56.2,
+   "value": 0.1501999903673639,
+   "value_display": "전년 대비 +15%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 68.8,
+   "value": 0.0634078924954153,
+   "value_display": "6.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 75.0,
+   "value": -1.4099525044356047,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 75.0,
+   "value": 0.0398215679436434,
+   "value_display": "하루 평균 4.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 12.5,
+   "value": -0.0145118733509235,
+   "value_display": "-1.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 81.2,
+   "value": 0.0022164883839837,
+   "value_display": "시총의 +0.22%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 56.2,
+   "value": 0.127730336311404,
+   "value_display": "12.8%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/064400.png"
+}

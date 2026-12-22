@@ -1,0 +1,83 @@
+{
+ "code": "090430",
+ "name": "아모레퍼시픽",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 48.2,
+ "score_display": "48.2",
+ "rank_all": 124,
+ "rank_sector": 19,
+ "rank_all_display": "전체 200종목 중 124위",
+ "rank_sector_display": "섹터 28종목 중 19위",
+ "close_display": "137,600원",
+ "mktcap_display": "8.0조원",
+ "strength_text": "강점: 영업이익 증가율, 순차입금/영업이익",
+ "weakness_text": "약점: 이익수익률(E/P)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 46.4,
+   "value": 0.0504366318930828,
+   "value_display": "5.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 71.4,
+   "value": 0.2541846648791594,
+   "value_display": "전년 대비 +25%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 25.0,
+   "value": 0.0343166423493934,
+   "value_display": "3.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 71.4,
+   "value": -0.6588369188629261,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 32.1,
+   "value": 0.0248932691861485,
+   "value_display": "하루 평균 2.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 39.3,
+   "value": -0.0863213811420983,
+   "value_display": "-8.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 53.6,
+   "value": -0.0026265023660927,
+   "value_display": "시총의 -0.26%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 46.4,
+   "value": 0.0710908088383946,
+   "value_display": "7.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/090430.png"
+}

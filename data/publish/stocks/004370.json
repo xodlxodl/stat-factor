@@ -1,0 +1,83 @@
+{
+ "code": "004370",
+ "name": "농심",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 74.56,
+ "score_display": "74.6",
+ "rank_all": 11,
+ "rank_sector": 1,
+ "rank_all_display": "전체 200종목 중 11위",
+ "rank_sector_display": "섹터 28종목 중 1위",
+ "close_display": "344,500원",
+ "mktcap_display": "2.1조원",
+ "strength_text": "강점: 순차입금/영업이익, 3개월 수익률, 외국인 순매수(20일)",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 53.6,
+   "value": 0.0620432864318301,
+   "value_display": "6.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 35.7,
+   "value": -0.0855054228156397,
+   "value_display": "전년 대비 -9%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 78.6,
+   "value": 0.0839697403676091,
+   "value_display": "8.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 92.9,
+   "value": -4.862397713142303,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 82.1,
+   "value": 0.0167512902046322,
+   "value_display": "하루 평균 1.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 89.3,
+   "value": -0.2352941176470588,
+   "value_display": "-23.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 89.3,
+   "value": 0.0031886397615426,
+   "value_display": "시총의 +0.32%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 75.0,
+   "value": 0.0982011848080641,
+   "value_display": "9.8%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/004370.png"
+}

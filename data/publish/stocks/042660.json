@@ -1,0 +1,83 @@
+{
+ "code": "042660",
+ "name": "한화오션",
+ "sector": "중공업",
+ "date_display": "2026.11.30",
+ "score": 66.92,
+ "score_display": "66.9",
+ "rank_all": 32,
+ "rank_sector": 4,
+ "rank_all_display": "전체 200종목 중 32위",
+ "rank_sector_display": "섹터 17종목 중 4위",
+ "close_display": "46,400원",
+ "mktcap_display": "14.2조원",
+ "strength_text": "강점: 이익수익률(E/P), ROE, 3개월 수익률",
+ "weakness_text": "약점: 순차입금/영업이익",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 82.4,
+   "value": 0.3023490839180284,
+   "value_display": "30.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 76.5,
+   "value": 0.6761838873817084,
+   "value_display": "전년 대비 +68%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 88.2,
+   "value": 0.137157027308807,
+   "value_display": "13.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 29.4,
+   "value": 0.9324913449872656,
+   "value_display": "0.9배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 70.6,
+   "value": 0.0369323149413051,
+   "value_display": "하루 평균 3.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 82.4,
+   "value": -0.4757062146892655,
+   "value_display": "-47.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 58.8,
+   "value": -0.0001300732672004,
+   "value_display": "시총의 -0.01%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 47.1,
+   "value": 0.0760431052368616,
+   "value_display": "7.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/042660.png"
+}

@@ -1,0 +1,83 @@
+name: daily
+
+on:
+  schedule:
+    - cron: "0 9 * * 1-5"      # 평일 18:00 KST (GitHub 사정으로 수십 분 늦게 시작할 수 있음)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily: 증분 수집(월초면 월간 계산 포함) / monthly: 지난달 계산을 강제로 다시"
+        type: choice
+        options: [daily, monthly]
+        default: daily
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  PYTHONUTF8: "1"
+  MODE: ${{ inputs.mode || 'daily' }}
+
+jobs:
+  run:
+    # 해외 러너에서 KRX 등이 막히면: 국내 PC를 self-hosted 러너로 등록하고
+    # Settings > Secrets and variables > Actions > Variables에 RUNNER=self-hosted 를 추가한다.
+    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: python -m pip install -r requirements.txt
+
+      - name: 증분 수집
+        id: collect
+        if: env.MODE == 'daily'
+        continue-on-error: true      # 일부 자료가 실패해도 받은 만큼은 아래에서 커밋한다
+        run: python -m collect.daily
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          KRX_API_KEY: ${{ secrets.KRX_API_KEY }}
+          KRX_ID: ${{ secrets.KRX_ID }}
+          KRX_PW: ${{ secrets.KRX_PW }}
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+
+      - name: 월간 계산 (그 달 첫 실행에서만 실제로 돈다)
+        id: monthly
+        continue-on-error: true
+        run: python factor_model/monthly.py ${{ env.MODE == 'monthly' && '--force' || '' }}
+
+      - name: 결과 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then echo "바뀐 자료 없음"; exit 0; fi
+          git commit -m "data: $(TZ=Asia/Seoul date +%F) 자동 갱신"
+          for i in 1 2 3; do
+            git push && exit 0
+            sleep $((i * 10))
+            git pull --rebase
+          done
+          exit 1
+
+      - name: 실패 알림
+        if: steps.collect.outcome == 'failure' || steps.monthly.outcome == 'failure'
+        run: |
+          echo "::error::수집 또는 월간 계산에 실패한 항목이 있습니다. 위 단계의 로그를 확인하세요. 받은 자료는 커밋됐고, 다음 실행이 이어받습니다."
+          exit 1

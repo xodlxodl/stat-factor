@@ -1,0 +1,83 @@
+{
+ "code": "005850",
+ "name": "에스엘",
+ "sector": "경기소비재",
+ "date_display": "2026.11.30",
+ "score": 63.0,
+ "score_display": "63.0",
+ "rank_all": 48,
+ "rank_sector": 6,
+ "rank_all_display": "전체 200종목 중 48위",
+ "rank_sector_display": "섹터 25종목 중 6위",
+ "close_display": "40,400원",
+ "mktcap_display": "1.9조원",
+ "strength_text": "강점: 영업현금흐름/총자산, 이익수익률(E/P), 순차입금/영업이익",
+ "weakness_text": "약점: 영업이익 증가율, 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 72.0,
+   "value": 0.120875898119273,
+   "value_display": "12.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 16.0,
+   "value": -0.3253106184251542,
+   "value_display": "전년 대비 -33%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 76.0,
+   "value": 0.1635307707280496,
+   "value_display": "16.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 76.0,
+   "value": -1.0859122313738168,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 20.0,
+   "value": 0.0363912887955897,
+   "value_display": "하루 평균 3.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 76.0,
+   "value": -0.2290076335877863,
+   "value_display": "-22.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 76.0,
+   "value": -7.998349783824976e-05,
+   "value_display": "시총의 -0.01%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 92.0,
+   "value": 0.1358087632578238,
+   "value_display": "13.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/005850.png"
+}

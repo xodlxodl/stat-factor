@@ -1,0 +1,83 @@
+{
+ "code": "017670",
+ "name": "SK텔레콤",
+ "sector": "커뮤니케이션서비스",
+ "date_display": "2026.11.30",
+ "score": 68.75,
+ "score_display": "68.8",
+ "rank_all": 28,
+ "rank_sector": 1,
+ "rank_all_display": "전체 200종목 중 28위",
+ "rank_sector_display": "섹터 10종목 중 1위",
+ "close_display": "67,400원",
+ "mktcap_display": "14.5조원",
+ "strength_text": "강점: 3개월 수익률, ROE, 영업이익 증가율",
+ "weakness_text": "약점: 순차입금/영업이익",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 90.0,
+   "value": 0.097175415739563,
+   "value_display": "9.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 90.0,
+   "value": 10.402452619843924,
+   "value_display": "전년 대비 +1,040%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 60.0,
+   "value": 0.0911005528808281,
+   "value_display": "9.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 20.0,
+   "value": 3.5680626045376007,
+   "value_display": "3.6배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 40.0,
+   "value": 0.0304447829529017,
+   "value_display": "하루 평균 3.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 100.0,
+   "value": -0.3164300202839757,
+   "value_display": "-31.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 60.0,
+   "value": -0.0011346884567719,
+   "value_display": "시총의 -0.11%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 90.0,
+   "value": 0.1561967146966033,
+   "value_display": "15.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/017670.png"
+}

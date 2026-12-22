@@ -1,0 +1,83 @@
+{
+ "code": "298040",
+ "name": "효성중공업",
+ "sector": "중공업",
+ "date_display": "2026.11.30",
+ "score": 50.74,
+ "score_display": "50.7",
+ "rank_all": 114,
+ "rank_sector": 10,
+ "rank_all_display": "전체 200종목 중 114위",
+ "rank_sector_display": "섹터 17종목 중 10위",
+ "close_display": "1,895,000원",
+ "mktcap_display": "17.7조원",
+ "strength_text": "강점: 외국인 순매수(20일), 영업현금흐름/총자산",
+ "weakness_text": "약점: 60일 변동성, 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 64.7,
+   "value": 0.2682741624869432,
+   "value_display": "26.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 23.5,
+   "value": 0.1075750224165177,
+   "value_display": "전년 대비 +11%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 35.3,
+   "value": 0.0370377236208048,
+   "value_display": "3.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 47.1,
+   "value": -0.1080143579217411,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 17.6,
+   "value": 0.0564395762813501,
+   "value_display": "하루 평균 5.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 52.9,
+   "value": -0.3989850935616873,
+   "value_display": "-39.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 82.4,
+   "value": 0.003042961704976,
+   "value_display": "시총의 +0.30%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 82.4,
+   "value": 0.1951054927943168,
+   "value_display": "19.5%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/298040.png"
+}

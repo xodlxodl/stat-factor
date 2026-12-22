@@ -1,0 +1,43 @@
+{
+ "t": "20261130",
+ "recorded": false,
+ "report": "reports/shadow_202611.md",
+ "notes": [
+  "그림자 운용 시작(202612) 전이라 가중치는 기록하지 않음"
+ ],
+ "stale_inputs": [],
+ "weights": {
+  "LGB": {
+   "roe": 0.12,
+   "op_growth": 0.1251,
+   "ep": 0.1236,
+   "netdebt_ebitda": 0.1121,
+   "vol60": 0.1118,
+   "ret3m": 0.1332,
+   "foreign20": 0.1418,
+   "ocf_assets": 0.1323
+  },
+  "B3": {
+   "roe": 0.1366,
+   "op_growth": 0.1215,
+   "ep": 0.1468,
+   "netdebt_ebitda": 0.1124,
+   "vol60": 0.1316,
+   "ret3m": 0.1151,
+   "foreign20": 0.1225,
+   "ocf_assets": 0.1134
+  },
+  "B2": {
+   "roe": 0.1066,
+   "op_growth": 0.1237,
+   "ep": 0.1155,
+   "netdebt_ebitda": 0.1124,
+   "vol60": 0.1336,
+   "ret3m": 0.1553,
+   "foreign20": 0.1225,
+   "ocf_assets": 0.1304
+  }
+ },
+ "summary": {},
+ "runtime_sec": 53
+}
