@@ -1,4 +1,5 @@
 """네트워크 없이 도는 검사: 저장소 병합 규칙, 수정종가, 월간 실행 조건, 이어받기, 앱 화면"""
+import re
 import sys
 from pathlib import Path
 
@@ -119,7 +120,6 @@ def test_redact_hides_keys(monkeypatch):
 
 
 def test_no_hardcoded_keys_in_repo():
-    import re
     for p in list(REPO.glob("collect/*.py")) + list(REPO.glob("factor_model/**/*.py")) + list(REPO.glob("app/*.py")):
         found = re.findall(r"[\"']([A-Za-z0-9+/=%]{32,})[\"']", p.read_text(encoding="utf-8"))
         assert not [x for x in found if re.search(r"\d", x)], p
