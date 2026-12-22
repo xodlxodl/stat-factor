@@ -1,0 +1,83 @@
+{
+ "code": "010140",
+ "name": "삼성중공업",
+ "sector": "중공업",
+ "date_display": "2026.11.30",
+ "score": 57.35,
+ "score_display": "57.4",
+ "rank_all": 74,
+ "rank_sector": 8,
+ "rank_all_display": "전체 200종목 중 74위",
+ "rank_sector_display": "섹터 17종목 중 8위",
+ "close_display": "15,100원",
+ "mktcap_display": "13.3조원",
+ "strength_text": "강점: 외국인 순매수(20일), 60일 변동성",
+ "weakness_text": "약점: 3개월 수익률",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 47,
+   "value": 0.2187305934187269,
+   "value_display": "21.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 59,
+   "value": 0.4210323277546287,
+   "value_display": "전년 대비 +42%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 53,
+   "value": 0.0672658278434678,
+   "value_display": "6.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 41,
+   "value": 0.0077387146546916,
+   "value_display": "0.0배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 77,
+   "value": 0.035041506675091,
+   "value_display": "하루 평균 3.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 29,
+   "value": -0.2877358490566037,
+   "value_display": "-28.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 94,
+   "value": 0.0062543150857916,
+   "value_display": "시총의 +0.63%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 59,
+   "value": 0.1312377377596547,
+   "value_display": "13.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/010140.png"
+}

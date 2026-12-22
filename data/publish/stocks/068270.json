@@ -1,0 +1,83 @@
+{
+ "code": "068270",
+ "name": "셀트리온",
+ "sector": "헬스케어",
+ "date_display": "2026.11.30",
+ "score": 58.8,
+ "score_display": "58.8",
+ "rank_all": 68,
+ "rank_sector": 8,
+ "rank_all_display": "전체 200종목 중 68위",
+ "rank_sector_display": "섹터 14종목 중 8위",
+ "close_display": "221,500원",
+ "mktcap_display": "51.4조원",
+ "strength_text": "강점: 60일 변동성, 영업이익 증가율, 순차입금/영업이익",
+ "weakness_text": "약점: 3개월 수익률",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 36,
+   "value": 0.077598730249808,
+   "value_display": "7.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 85,
+   "value": 0.7427419126716913,
+   "value_display": "전년 대비 +74%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 36,
+   "value": 0.0256687093730192,
+   "value_display": "2.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 79,
+   "value": -0.5715237980697843,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 93,
+   "value": 0.0215389111258511,
+   "value_display": "하루 평균 2.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 14,
+   "value": 0.1615102254850551,
+   "value_display": "+16.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 79,
+   "value": 0.0008269808903093,
+   "value_display": "시총의 +0.08%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 50,
+   "value": 0.0458362819158612,
+   "value_display": "4.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/068270.png"
+}

@@ -1,0 +1,83 @@
+{
+ "code": "137310",
+ "name": "에스디바이오센서",
+ "sector": "헬스케어",
+ "date_display": "2026.11.30",
+ "score": 35.64,
+ "score_display": "35.6",
+ "rank_all": 182,
+ "rank_sector": 13,
+ "rank_all_display": "전체 200종목 중 182위",
+ "rank_sector_display": "섹터 14종목 중 13위",
+ "close_display": "6,980원",
+ "mktcap_display": "8,428억원",
+ "strength_text": "강점: 영업이익 증가율",
+ "weakness_text": "약점: 이익수익률(E/P), ROE, 순차입금/영업이익",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 7,
+   "value": -0.3177496588410088,
+   "value_display": "-31.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 92,
+   "value": 1.3358665563914691,
+   "value_display": "전년 대비 +134%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 7,
+   "value": -0.9859309244401,
+   "value_display": "-98.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 14,
+   "value": null,
+   "value_display": "영업적자",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 50,
+   "value": 0.026955079103095,
+   "value_display": "하루 평균 2.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 21,
+   "value": 0.107936507936508,
+   "value_display": "+10.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 50,
+   "value": -0.0006636428123413,
+   "value_display": "시총의 -0.07%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 43,
+   "value": 0.0252197542293899,
+   "value_display": "2.5%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/137310.png"
+}

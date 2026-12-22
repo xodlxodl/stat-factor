@@ -1,0 +1,11 @@
+# 작업용 CSV (Parquet에서 다시 만들 수 있음)
+build/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# 인증키는 절대 올리지 않는다
+api_keys.json
+.env
+.streamlit/secrets.toml

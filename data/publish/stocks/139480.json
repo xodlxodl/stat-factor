@@ -1,0 +1,83 @@
+{
+ "code": "139480",
+ "name": "이마트",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 20.1,
+ "score_display": "20.1",
+ "rank_all": 200,
+ "rank_sector": 28,
+ "rank_all_display": "전체 200종목 중 200위",
+ "rank_sector_display": "섹터 28종목 중 28위",
+ "close_display": "65,000원",
+ "mktcap_display": "1.8조원",
+ "strength_text": "강점: 섹터 상위 30%에 드는 팩터 없음",
+ "weakness_text": "약점: 영업현금흐름/총자산, 순차입금/영업이익, 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 14,
+   "value": -0.0219645267772135,
+   "value_display": "-2.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 11,
+   "value": -0.6959230708930892,
+   "value_display": "전년 대비 -70%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 14,
+   "value": -0.1399595010038716,
+   "value_display": "-14.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 4,
+   "value": 44.18225202923442,
+   "value_display": "44.2배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 36,
+   "value": 0.0239792866860149,
+   "value_display": "하루 평균 2.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 61,
+   "value": -0.1344873501997336,
+   "value_display": "-13.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 18,
+   "value": -0.0108461759618891,
+   "value_display": "시총의 -1.08%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 4,
+   "value": 0.0391866193670521,
+   "value_display": "3.9%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/139480.png"
+}

@@ -1,0 +1,83 @@
+{
+ "code": "000150",
+ "name": "두산",
+ "sector": "중공업",
+ "date_display": "2026.11.30",
+ "score": 38.95,
+ "score_display": "39.0",
+ "rank_all": 169,
+ "rank_sector": 14,
+ "rank_all_display": "전체 200종목 중 169위",
+ "rank_sector_display": "섹터 17종목 중 14위",
+ "close_display": "633,000원",
+ "mktcap_display": "9.0조원",
+ "strength_text": "강점: 3개월 수익률, 영업이익 증가율",
+ "weakness_text": "약점: 60일 변동성, 영업현금흐름/총자산, 순차입금/영업이익",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 35,
+   "value": 0.1557094279018502,
+   "value_display": "15.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 88,
+   "value": 0.9864919206638156,
+   "value_display": "전년 대비 +99%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 29,
+   "value": 0.0360769925082729,
+   "value_display": "3.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 18,
+   "value": 2.5487346822893886,
+   "value_display": "2.5배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 6,
+   "value": 0.0699894184769646,
+   "value_display": "하루 평균 7.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 94,
+   "value": -0.4886914378029079,
+   "value_display": "-48.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 24,
+   "value": -0.0076155841965712,
+   "value_display": "시총의 -0.76%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 18,
+   "value": 0.0245019760595867,
+   "value_display": "2.5%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/000150.png"
+}

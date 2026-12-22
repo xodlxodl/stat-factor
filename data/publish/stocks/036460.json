@@ -1,0 +1,83 @@
+{
+ "code": "036460",
+ "name": "한국가스공사",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 63.38,
+ "score_display": "63.4",
+ "rank_all": 46,
+ "rank_sector": 6,
+ "rank_all_display": "전체 200종목 중 46위",
+ "rank_sector_display": "섹터 28종목 중 6위",
+ "close_display": "35,900원",
+ "mktcap_display": "3.3조원",
+ "strength_text": "강점: 이익수익률(E/P), 영업이익 증가율, 외국인 순매수(20일)",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 57,
+   "value": 0.0654356886462786,
+   "value_display": "6.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 86,
+   "value": 0.5110630673244266,
+   "value_display": "전년 대비 +51%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 89,
+   "value": 0.2255687150356542,
+   "value_display": "22.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 64,
+   "value": -0.5364004130446857,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 57,
+   "value": 0.0182905613604099,
+   "value_display": "하루 평균 1.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 32,
+   "value": -0.0323450134770889,
+   "value_display": "-3.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 82,
+   "value": 0.0027375113256893,
+   "value_display": "시총의 +0.27%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 39,
+   "value": 0.069209741640959,
+   "value_display": "6.9%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/036460.png"
+}

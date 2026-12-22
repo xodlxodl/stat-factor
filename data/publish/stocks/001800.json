@@ -1,0 +1,83 @@
+{
+ "code": "001800",
+ "name": "오리온홀딩스",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 70.54,
+ "score_display": "70.5",
+ "rank_all": 18,
+ "rank_sector": 2,
+ "rank_all_display": "전체 200종목 중 18위",
+ "rank_sector_display": "섹터 28종목 중 2위",
+ "close_display": "22,300원",
+ "mktcap_display": "1.3조원",
+ "strength_text": "강점: 60일 변동성, 이익수익률(E/P), 영업현금흐름/총자산",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 50,
+   "value": 0.0560359843271114,
+   "value_display": "5.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 61,
+   "value": 0.1623724563498282,
+   "value_display": "전년 대비 +16%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 86,
+   "value": 0.1010888767240809,
+   "value_display": "10.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 54,
+   "value": -0.216470719030713,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 96,
+   "value": 0.014317885962003,
+   "value_display": "하루 평균 1.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 71,
+   "value": -0.148854961832061,
+   "value_display": "-14.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 68,
+   "value": 0.0014505219612795,
+   "value_display": "시총의 +0.15%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 79,
+   "value": 0.1138117167472461,
+   "value_display": "11.4%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/001800.png"
+}

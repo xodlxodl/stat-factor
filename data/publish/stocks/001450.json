@@ -1,0 +1,83 @@
+{
+ "code": "001450",
+ "name": "현대해상",
+ "sector": "금융",
+ "date_display": "2026.11.30",
+ "score": 84.68,
+ "score_display": "84.7",
+ "rank_all": 1,
+ "rank_sector": 1,
+ "rank_all_display": "전체 200종목 중 1위",
+ "rank_sector_display": "섹터 22종목 중 1위",
+ "close_display": "35,350원",
+ "mktcap_display": "3.0조원",
+ "strength_text": "강점: 이익수익률(E/P), 외국인 순매수(20일), 3개월 수익률",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 91,
+   "value": 0.2102823911245193,
+   "value_display": "21.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 76,
+   "value": 0.3300031703202336,
+   "value_display": "전년 대비 +33%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 100,
+   "value": 0.3882663224755791,
+   "value_display": "38.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 46,
+   "value": 0.0287836180263403,
+   "value_display": "하루 평균 2.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 96,
+   "value": -0.3253816793893129,
+   "value_display": "-32.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 100,
+   "value": 0.0141296055507674,
+   "value_display": "시총의 +1.41%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/001450.png"
+}

@@ -1,0 +1,83 @@
+{
+ "code": "002840",
+ "name": "미원상사",
+ "sector": "에너지/화학",
+ "date_display": "2026.11.30",
+ "score": 61.39,
+ "score_display": "61.4",
+ "rank_all": 56,
+ "rank_sector": 7,
+ "rank_all_display": "전체 200종목 중 56위",
+ "rank_sector_display": "섹터 28종목 중 7위",
+ "close_display": "135,800원",
+ "mktcap_display": "6,111억원",
+ "strength_text": "강점: 영업현금흐름/총자산, 60일 변동성, ROE",
+ "weakness_text": "약점: 3개월 수익률",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 75,
+   "value": 0.121514296414218,
+   "value_display": "12.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 50,
+   "value": 0.3480774734354476,
+   "value_display": "전년 대비 +35%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 46,
+   "value": 0.0841767282474226,
+   "value_display": "8.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 71,
+   "value": -0.4531200254524648,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 90,
+   "value": 0.0242158688399801,
+   "value_display": "하루 평균 2.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 14,
+   "value": -0.0216138328530259,
+   "value_display": "-2.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 45,
+   "value": -0.0016084259531991,
+   "value_display": "시총의 -0.16%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 100,
+   "value": 0.1659061444802181,
+   "value_display": "16.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/002840.png"
+}

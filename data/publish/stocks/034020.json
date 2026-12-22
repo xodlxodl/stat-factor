@@ -1,0 +1,83 @@
+{
+ "code": "034020",
+ "name": "두산에너빌리티",
+ "sector": "중공업",
+ "date_display": "2026.11.30",
+ "score": 41.92,
+ "score_display": "41.9",
+ "rank_all": 156,
+ "rank_sector": 13,
+ "rank_all_display": "전체 200종목 중 156위",
+ "rank_sector_display": "섹터 17종목 중 13위",
+ "close_display": "46,800원",
+ "mktcap_display": "30.0조원",
+ "strength_text": "강점: 영업이익 증가율, 3개월 수익률",
+ "weakness_text": "약점: 영업현금흐름/총자산, 순차입금/영업이익, ROE",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 18,
+   "value": 0.0287074050408985,
+   "value_display": "2.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 82,
+   "value": 0.9058288766151804,
+   "value_display": "전년 대비 +91%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 24,
+   "value": 0.0072537228029952,
+   "value_display": "0.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 12,
+   "value": 4.343995487029617,
+   "value_display": "4.3배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 47,
+   "value": 0.0439312390773755,
+   "value_display": "하루 평균 4.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 77,
+   "value": -0.4693877551020408,
+   "value_display": "-46.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 65,
+   "value": 0.000897056170381,
+   "value_display": "시총의 +0.09%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 12,
+   "value": 0.0133231786779609,
+   "value_display": "1.3%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/034020.png"
+}

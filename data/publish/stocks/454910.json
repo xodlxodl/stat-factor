@@ -1,0 +1,83 @@
+{
+ "code": "454910",
+ "name": "두산로보틱스",
+ "sector": "중공업",
+ "date_display": "2026.11.30",
+ "score": 21.32,
+ "score_display": "21.3",
+ "rank_all": 198,
+ "rank_sector": 17,
+ "rank_all_display": "전체 200종목 중 198위",
+ "rank_sector_display": "섹터 17종목 중 17위",
+ "close_display": "56,300원",
+ "mktcap_display": "3.6조원",
+ "strength_text": "강점: 섹터 상위 30%에 드는 팩터 없음",
+ "weakness_text": "약점: 영업현금흐름/총자산, 순차입금/영업이익, 이익수익률(E/P)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 6,
+   "value": -0.1700689310696852,
+   "value_display": "-17.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 29,
+   "value": 0.1219128364709951,
+   "value_display": "전년 대비 +12%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 6,
+   "value": -0.0155951179035215,
+   "value_display": "-1.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 6,
+   "value": null,
+   "value_display": "영업적자",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 65,
+   "value": 0.0385886867978772,
+   "value_display": "하루 평균 3.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 18,
+   "value": -0.2136871508379888,
+   "value_display": "-21.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 35,
+   "value": -0.004477741823357,
+   "value_display": "시총의 -0.45%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 6,
+   "value": -0.0921659593748965,
+   "value_display": "-9.2%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/454910.png"
+}

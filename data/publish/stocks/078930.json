@@ -1,0 +1,83 @@
+{
+ "code": "078930",
+ "name": "GS",
+ "sector": "에너지/화학",
+ "date_display": "2026.11.30",
+ "score": 72.32,
+ "score_display": "72.3",
+ "rank_all": 16,
+ "rank_sector": 4,
+ "rank_all_display": "전체 200종목 중 16위",
+ "rank_sector_display": "섹터 28종목 중 4위",
+ "close_display": "71,500원",
+ "mktcap_display": "6.6조원",
+ "strength_text": "강점: 이익수익률(E/P), 3개월 수익률, ROE",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 86,
+   "value": 0.1689418210701066,
+   "value_display": "16.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 54,
+   "value": 0.4642922781448433,
+   "value_display": "전년 대비 +46%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 100,
+   "value": 0.3944604031185194,
+   "value_display": "39.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 61,
+   "value": 0.6777945258461517,
+   "value_display": "0.7배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 72,
+   "value": 0.0310277008632119,
+   "value_display": "하루 평균 3.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 93,
+   "value": -0.4465944272445821,
+   "value_display": "-44.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 31,
+   "value": -0.0035235279464011,
+   "value_display": "시총의 -0.35%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 82,
+   "value": 0.0774360789407845,
+   "value_display": "7.7%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/078930.png"
+}

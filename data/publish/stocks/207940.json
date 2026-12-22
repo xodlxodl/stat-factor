@@ -1,0 +1,83 @@
+{
+ "code": "207940",
+ "name": "삼성바이오로직스",
+ "sector": "헬스케어",
+ "date_display": "2026.11.30",
+ "score": 62.72,
+ "score_display": "62.7",
+ "rank_all": 49,
+ "rank_sector": 5,
+ "rank_all_display": "전체 200종목 중 49위",
+ "rank_sector_display": "섹터 14종목 중 5위",
+ "close_display": "1,340,000원",
+ "mktcap_display": "65.1조원",
+ "strength_text": "강점: 순차입금/영업이익, 영업현금흐름/총자산, ROE",
+ "weakness_text": "약점: 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 86,
+   "value": 0.1725986638780101,
+   "value_display": "17.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 23,
+   "value": -0.1217768837134244,
+   "value_display": "전년 대비 -12%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 43,
+   "value": 0.0276764736729686,
+   "value_display": "2.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 93,
+   "value": -1.0624635786577774,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 36,
+   "value": 0.0307820527979487,
+   "value_display": "하루 평균 3.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 86,
+   "value": -0.0912550992907849,
+   "value_display": "-9.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 43,
+   "value": -0.0020554370831331,
+   "value_display": "시총의 -0.21%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 93,
+   "value": 0.1434121799716905,
+   "value_display": "14.3%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/207940.png"
+}

@@ -1,0 +1,83 @@
+{
+ "code": "003490",
+ "name": "대한항공",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 62.5,
+ "score_display": "62.5",
+ "rank_all": 50,
+ "rank_sector": 7,
+ "rank_all_display": "전체 200종목 중 50위",
+ "rank_sector_display": "섹터 20종목 중 7위",
+ "close_display": "31,300원",
+ "mktcap_display": "11.5조원",
+ "strength_text": "강점: 외국인 순매수(20일), 영업이익 증가율, 영업현금흐름/총자산",
+ "weakness_text": "약점: 3개월 수익률, 순차입금/영업이익",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 55,
+   "value": 0.0863939230488103,
+   "value_display": "8.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 85,
+   "value": 1.2163373576984702,
+   "value_display": "전년 대비 +122%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 70,
+   "value": 0.0835517381161589,
+   "value_display": "8.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 30,
+   "value": 7.244216150574898,
+   "value_display": "7.2배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 75,
+   "value": 0.0330146527009607,
+   "value_display": "하루 평균 3.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 10,
+   "value": 0.0905923344947734,
+   "value_display": "+9.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 95,
+   "value": 0.0113959223701126,
+   "value_display": "시총의 +1.14%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 80,
+   "value": 0.090602225575526,
+   "value_display": "9.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/003490.png"
+}

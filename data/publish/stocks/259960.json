@@ -1,0 +1,83 @@
+{
+ "code": "259960",
+ "name": "크래프톤",
+ "sector": "커뮤니케이션서비스",
+ "date_display": "2026.11.30",
+ "score": 38.75,
+ "score_display": "38.8",
+ "rank_all": 170,
+ "rank_sector": 9,
+ "rank_all_display": "전체 200종목 중 170위",
+ "rank_sector_display": "섹터 10종목 중 9위",
+ "close_display": "209,500원",
+ "mktcap_display": "9.5조원",
+ "strength_text": "강점: 영업현금흐름/총자산",
+ "weakness_text": "약점: 외국인 순매수(20일), 영업이익 증가율, 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 30,
+   "value": 0.0579497431205597,
+   "value_display": "5.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 20,
+   "value": -0.3546236897533183,
+   "value_display": "전년 대비 -35%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 30,
+   "value": 0.042329741036205,
+   "value_display": "4.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 60,
+   "value": -0.7720282500906177,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 30,
+   "value": 0.0324914774476928,
+   "value_display": "하루 평균 3.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 40,
+   "value": -0.0584269662921348,
+   "value_display": "-5.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 20,
+   "value": -0.0076928731470451,
+   "value_display": "시총의 -0.77%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 80,
+   "value": 0.0993412723457408,
+   "value_display": "9.9%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/259960.png"
+}

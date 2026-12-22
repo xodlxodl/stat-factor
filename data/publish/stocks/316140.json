@@ -1,0 +1,83 @@
+{
+ "code": "316140",
+ "name": "우리금융지주",
+ "sector": "금융",
+ "date_display": "2026.11.30",
+ "score": 47.67,
+ "score_display": "47.7",
+ "rank_all": 127,
+ "rank_sector": 14,
+ "rank_all_display": "전체 200종목 중 127위",
+ "rank_sector_display": "섹터 22종목 중 14위",
+ "close_display": "31,200원",
+ "mktcap_display": "23.0조원",
+ "strength_text": "강점: 영업이익 증가율, 60일 변동성",
+ "weakness_text": "약점: 외국인 순매수(20일), 3개월 수익률",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 36,
+   "value": 0.0801323359150454,
+   "value_display": "8.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 91,
+   "value": 0.4361274455229092,
+   "value_display": "전년 대비 +44%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 36,
+   "value": 0.1299170107621063,
+   "value_display": "13.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 77,
+   "value": 0.0214579593651886,
+   "value_display": "하루 평균 2.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 23,
+   "value": -0.079646017699115,
+   "value_display": "-8.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 23,
+   "value": -0.0058203444213086,
+   "value_display": "시총의 -0.58%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/316140.png"
+}

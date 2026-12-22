@@ -1,0 +1,83 @@
+{
+ "code": "180640",
+ "name": "한진칼",
+ "sector": "경기소비재",
+ "date_display": "2026.11.30",
+ "score": 42.0,
+ "score_display": "42.0",
+ "rank_all": 155,
+ "rank_sector": 19,
+ "rank_all_display": "전체 200종목 중 155위",
+ "rank_sector_display": "섹터 25종목 중 19위",
+ "close_display": "275,500원",
+ "mktcap_display": "18.4조원",
+ "strength_text": "강점: 영업이익 증가율, 외국인 순매수(20일)",
+ "weakness_text": "약점: 3개월 수익률, 60일 변동성, 이익수익률(E/P)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 60,
+   "value": 0.0932926137451606,
+   "value_display": "9.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 96,
+   "value": 1.324283095562,
+   "value_display": "전년 대비 +132%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 8,
+   "value": 0.0174664309728299,
+   "value_display": "1.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 60,
+   "value": -0.0156046608506593,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 4,
+   "value": 0.0568065181449332,
+   "value_display": "하루 평균 5.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 4,
+   "value": 1.0982482863670984,
+   "value_display": "+109.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 88,
+   "value": 0.0018583066021422,
+   "value_display": "시총의 +0.19%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 16,
+   "value": 0.0289830770607966,
+   "value_display": "2.9%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/180640.png"
+}

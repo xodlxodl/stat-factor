@@ -1,0 +1,83 @@
+{
+ "code": "003240",
+ "name": "태광산업",
+ "sector": "에너지/화학",
+ "date_display": "2026.11.30",
+ "score": 34.28,
+ "score_display": "34.3",
+ "rank_all": 184,
+ "rank_sector": 23,
+ "rank_all_display": "전체 200종목 중 184위",
+ "rank_sector_display": "섹터 28종목 중 23위",
+ "close_display": "908,000원",
+ "mktcap_display": "1.0조원",
+ "strength_text": "강점: 60일 변동성",
+ "weakness_text": "약점: 영업현금흐름/총자산, 순차입금/영업이익, 3개월 수익률",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 29,
+   "value": 0.0063330325711433,
+   "value_display": "0.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 25,
+   "value": -0.1120605246347218,
+   "value_display": "전년 대비 -11%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 36,
+   "value": 0.0249334692797155,
+   "value_display": "2.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 9,
+   "value": null,
+   "value_display": "영업적자",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 93,
+   "value": 0.023211850273398,
+   "value_display": "하루 평균 2.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 10,
+   "value": -0.0108932461873638,
+   "value_display": "-1.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 66,
+   "value": -0.0002322592661759,
+   "value_display": "시총의 -0.02%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 7,
+   "value": -0.0518055087773062,
+   "value_display": "-5.2%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/003240.png"
+}

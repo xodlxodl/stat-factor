@@ -1,0 +1,83 @@
+{
+ "code": "001430",
+ "name": "세아베스틸지주",
+ "sector": "철강/소재",
+ "date_display": "2026.11.30",
+ "score": 45.0,
+ "score_display": "45.0",
+ "rank_all": 140,
+ "rank_sector": 7,
+ "rank_all_display": "전체 200종목 중 140위",
+ "rank_sector_display": "섹터 10종목 중 7위",
+ "close_display": "36,550원",
+ "mktcap_display": "1.3조원",
+ "strength_text": "강점: 순차입금/영업이익",
+ "weakness_text": "약점: 외국인 순매수(20일), 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 60,
+   "value": 0.0217400982480656,
+   "value_display": "2.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 40,
+   "value": -0.4643329900640013,
+   "value_display": "전년 대비 -46%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 40,
+   "value": 0.0319435654215604,
+   "value_display": "3.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 100,
+   "value": -0.9181840290454922,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 20,
+   "value": 0.0424675089576996,
+   "value_display": "하루 평균 4.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 50,
+   "value": -0.142018779342723,
+   "value_display": "-14.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 10,
+   "value": -0.0079071584776218,
+   "value_display": "시총의 -0.79%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 40,
+   "value": -0.012158355517509,
+   "value_display": "-1.2%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/001430.png"
+}

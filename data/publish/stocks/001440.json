@@ -1,0 +1,83 @@
+{
+ "code": "001440",
+ "name": "대한전선",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 40.0,
+ "score_display": "40.0",
+ "rank_all": 167,
+ "rank_sector": 15,
+ "rank_all_display": "전체 200종목 중 167위",
+ "rank_sector_display": "섹터 20종목 중 15위",
+ "close_display": "18,980원",
+ "mktcap_display": "3.7조원",
+ "strength_text": "강점: 순차입금/영업이익, 3개월 수익률",
+ "weakness_text": "약점: 영업현금흐름/총자산, 이익수익률(E/P), ROE",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 25,
+   "value": -0.0126388028205834,
+   "value_display": "-1.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 35,
+   "value": 0.0454052970919113,
+   "value_display": "전년 대비 +5%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 25,
+   "value": -0.0058997340300079,
+   "value_display": "-0.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 85,
+   "value": -0.3535496962742563,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 35,
+   "value": 0.0479442496225854,
+   "value_display": "하루 평균 4.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 75,
+   "value": -0.3609427609427609,
+   "value_display": "-36.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 30,
+   "value": -0.0008191737480868,
+   "value_display": "시총의 -0.08%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 10,
+   "value": -0.0764981608455573,
+   "value_display": "-7.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/001440.png"
+}

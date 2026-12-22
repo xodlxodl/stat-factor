@@ -1,0 +1,83 @@
+{
+ "code": "073240",
+ "name": "금호타이어",
+ "sector": "경기소비재",
+ "date_display": "2026.11.30",
+ "score": 77.5,
+ "score_display": "77.5",
+ "rank_all": 5,
+ "rank_sector": 1,
+ "rank_all_display": "전체 200종목 중 5위",
+ "rank_sector_display": "섹터 25종목 중 1위",
+ "close_display": "5,020원",
+ "mktcap_display": "1.4조원",
+ "strength_text": "강점: 이익수익률(E/P), ROE, 3개월 수익률",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 96,
+   "value": 0.1997314251609251,
+   "value_display": "20.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 64,
+   "value": 0.2028764191510788,
+   "value_display": "전년 대비 +20%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 100,
+   "value": 0.2772745967972415,
+   "value_display": "27.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 64,
+   "value": -0.465506248814628,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 56,
+   "value": 0.0279426667076417,
+   "value_display": "하루 평균 2.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 96,
+   "value": -0.3179347826086957,
+   "value_display": "-31.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 48,
+   "value": -0.002573516588961,
+   "value_display": "시총의 -0.26%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 96,
+   "value": 0.1507049261261454,
+   "value_display": "15.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/073240.png"
+}

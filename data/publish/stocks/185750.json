@@ -1,0 +1,83 @@
+{
+ "code": "185750",
+ "name": "종근당",
+ "sector": "헬스케어",
+ "date_display": "2026.11.30",
+ "score": 71.71,
+ "score_display": "71.7",
+ "rank_all": 17,
+ "rank_sector": 1,
+ "rank_all_display": "전체 200종목 중 17위",
+ "rank_sector_display": "섹터 14종목 중 1위",
+ "close_display": "60,500원",
+ "mktcap_display": "8,351억원",
+ "strength_text": "강점: 3개월 수익률, 60일 변동성, 외국인 순매수(20일)",
+ "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 43,
+   "value": 0.079330392047818,
+   "value_display": "7.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 31,
+   "value": 0.0505780149467237,
+   "value_display": "전년 대비 +5%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 79,
+   "value": 0.0936580289113874,
+   "value_display": "9.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 71,
+   "value": -0.3672974366622077,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 86,
+   "value": 0.0220297426523211,
+   "value_display": "하루 평균 2.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 93,
+   "value": -0.1167883211678831,
+   "value_display": "-11.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 86,
+   "value": 0.0015057887069078,
+   "value_display": "시총의 +0.15%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 86,
+   "value": 0.1108933144253292,
+   "value_display": "11.1%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/185750.png"
+}

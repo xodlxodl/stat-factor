@@ -1,0 +1,83 @@
+{
+ "code": "069260",
+ "name": "TKG휴켐스",
+ "sector": "에너지/화학",
+ "date_display": "2026.11.30",
+ "score": 53.78,
+ "score_display": "53.8",
+ "rank_all": 100,
+ "rank_sector": 17,
+ "rank_all_display": "전체 200종목 중 100위",
+ "rank_sector_display": "섹터 28종목 중 17위",
+ "close_display": "11,090원",
+ "mktcap_display": "4,533억원",
+ "strength_text": "강점: 외국인 순매수(20일), 60일 변동성, 영업현금흐름/총자산",
+ "weakness_text": "약점: ROE, 이익수익률(E/P), 영업이익 증가율",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 7,
+   "value": -0.1147163906196692,
+   "value_display": "-11.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 18,
+   "value": -0.1996736175458661,
+   "value_display": "전년 대비 -20%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 11,
+   "value": -0.2142599129258153,
+   "value_display": "-21.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 64,
+   "value": -0.2580000402640501,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 86,
+   "value": 0.0246226153569556,
+   "value_display": "하루 평균 2.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 69,
+   "value": -0.3233679072605246,
+   "value_display": "-32.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 100,
+   "value": 0.0127205195938098,
+   "value_display": "시총의 +1.27%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 75,
+   "value": 0.0661652269811321,
+   "value_display": "6.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/069260.png"
+}

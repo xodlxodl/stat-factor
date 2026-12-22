@@ -1,0 +1,83 @@
+{
+ "code": "161890",
+ "name": "한국콜마",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 49.1,
+ "score_display": "49.1",
+ "rank_all": 120,
+ "rank_sector": 17,
+ "rank_all_display": "전체 200종목 중 120위",
+ "rank_sector_display": "섹터 28종목 중 17위",
+ "close_display": "130,000원",
+ "mktcap_display": "3.1조원",
+ "strength_text": "강점: ROE, 3개월 수익률, 영업이익 증가율",
+ "weakness_text": "약점: 외국인 순매수(20일), 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 86,
+   "value": 0.203594758864072,
+   "value_display": "20.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 79,
+   "value": 0.4046092688394513,
+   "value_display": "전년 대비 +40%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 64,
+   "value": 0.0631018029638285,
+   "value_display": "6.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 32,
+   "value": 1.826056889071327,
+   "value_display": "1.8배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 14,
+   "value": 0.0328203435518998,
+   "value_display": "하루 평균 3.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 82,
+   "value": -0.1960420531849103,
+   "value_display": "-19.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 4,
+   "value": -0.0194479656447831,
+   "value_display": "시총의 -1.94%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 32,
+   "value": 0.0649920815220749,
+   "value_display": "6.5%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/161890.png"
+}

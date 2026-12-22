@@ -1,0 +1,83 @@
+{
+ "code": "042700",
+ "name": "한미반도체",
+ "sector": "정보기술",
+ "date_display": "2026.11.30",
+ "score": 60.94,
+ "score_display": "60.9",
+ "rank_all": 60,
+ "rank_sector": 4,
+ "rank_all_display": "전체 200종목 중 60위",
+ "rank_sector_display": "섹터 16종목 중 4위",
+ "close_display": "167,900원",
+ "mktcap_display": "16.0조원",
+ "strength_text": "강점: 외국인 순매수(20일), ROE, 영업현금흐름/총자산",
+ "weakness_text": "약점: 이익수익률(E/P)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 75,
+   "value": 0.265959196640995,
+   "value_display": "26.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 63,
+   "value": 0.3388454949608535,
+   "value_display": "전년 대비 +34%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 19,
+   "value": 0.0119514750641376,
+   "value_display": "1.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 56,
+   "value": -0.5445093768817351,
+   "value_display": "순현금",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 44,
+   "value": 0.0532647866850865,
+   "value_display": "하루 평균 5.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 56,
+   "value": -0.2350797266514807,
+   "value_display": "-23.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 100,
+   "value": 0.0034874346212843,
+   "value_display": "시총의 +0.35%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 75,
+   "value": 0.1441909163487148,
+   "value_display": "14.4%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/042700.png"
+}

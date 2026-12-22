@@ -1,0 +1,83 @@
+{
+ "code": "000810",
+ "name": "삼성화재",
+ "sector": "금융",
+ "date_display": "2026.11.30",
+ "score": 36.55,
+ "score_display": "36.5",
+ "rank_all": 176,
+ "rank_sector": 20,
+ "rank_all_display": "전체 200종목 중 176위",
+ "rank_sector_display": "섹터 22종목 중 20위",
+ "close_display": "555,000원",
+ "mktcap_display": "24.8조원",
+ "strength_text": "강점: 3개월 수익률",
+ "weakness_text": "약점: 이익수익률(E/P), 영업이익 증가율, 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 41,
+   "value": 0.0830609686113259,
+   "value_display": "8.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 24,
+   "value": -0.1304968410633712,
+   "value_display": "전년 대비 -13%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 18,
+   "value": 0.0847571090158303,
+   "value_display": "8.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 27,
+   "value": 0.0306586453348295,
+   "value_display": "하루 평균 3.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 77,
+   "value": -0.1921397379912663,
+   "value_display": "-19.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 32,
+   "value": -0.0040040171735732,
+   "value_display": "시총의 -0.40%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": null,
+   "value": null,
+   "value_display": "금융 섹터는 제외",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/000810.png"
+}

@@ -1,0 +1,83 @@
+{
+ "code": "011170",
+ "name": "롯데케미칼",
+ "sector": "에너지/화학",
+ "date_display": "2026.11.30",
+ "score": 21.95,
+ "score_display": "21.9",
+ "rank_all": 197,
+ "rank_sector": 27,
+ "rank_all_display": "전체 200종목 중 197위",
+ "rank_sector_display": "섹터 28종목 중 27위",
+ "close_display": "45,000원",
+ "mktcap_display": "1.9조원",
+ "strength_text": "강점: 섹터 상위 30%에 드는 팩터 없음",
+ "weakness_text": "약점: 이익수익률(E/P), 순차입금/영업이익, 영업현금흐름/총자산",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 11,
+   "value": -0.103949408229764,
+   "value_display": "-10.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 11,
+   "value": -1.1228190064892996,
+   "value_display": "전년 대비 -112%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 4,
+   "value": -0.6951486012817055,
+   "value_display": "-69.5%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 9,
+   "value": null,
+   "value_display": "영업적자",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 45,
+   "value": 0.0387439994167783,
+   "value_display": "하루 평균 3.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 59,
+   "value": -0.2436974789915966,
+   "value_display": "-24.4%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 28,
+   "value": -0.0037136290172218,
+   "value_display": "시총의 -0.37%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 11,
+   "value": -0.0184493540448451,
+   "value_display": "-1.8%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/011170.png"
+}

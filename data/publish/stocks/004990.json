@@ -1,0 +1,83 @@
+{
+ "code": "004990",
+ "name": "롯데지주",
+ "sector": "생활소비재",
+ "date_display": "2026.11.30",
+ "score": 26.32,
+ "score_display": "26.3",
+ "rank_all": 194,
+ "rank_sector": 27,
+ "rank_all_display": "전체 200종목 중 194위",
+ "rank_sector_display": "섹터 28종목 중 27위",
+ "close_display": "22,550원",
+ "mktcap_display": "2.2조원",
+ "strength_text": "강점: 섹터 상위 30%에 드는 팩터 없음",
+ "weakness_text": "약점: 순차입금/영업이익, 영업현금흐름/총자산, 이익수익률(E/P)",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 11,
+   "value": -0.0610025642877784,
+   "value_display": "-6.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 29,
+   "value": -0.1482330203832661,
+   "value_display": "전년 대비 -15%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 11,
+   "value": -0.1618149100945802,
+   "value_display": "-16.2%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 7,
+   "value": 16.356312739794664,
+   "value_display": "16.4배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 61,
+   "value": 0.0182658977330647,
+   "value_display": "하루 평균 1.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 36,
+   "value": -0.0662525879917184,
+   "value_display": "-6.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 46,
+   "value": -0.0035025858468763,
+   "value_display": "시총의 -0.35%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 11,
+   "value": 0.0537246483533719,
+   "value_display": "5.4%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/004990.png"
+}

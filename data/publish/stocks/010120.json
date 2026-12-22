@@ -1,0 +1,83 @@
+{
+ "code": "010120",
+ "name": "LS ELECTRIC",
+ "sector": "산업재",
+ "date_display": "2026.11.30",
+ "score": 64.38,
+ "score_display": "64.4",
+ "rank_all": 42,
+ "rank_sector": 6,
+ "rank_all_display": "전체 200종목 중 42위",
+ "rank_sector_display": "섹터 20종목 중 6위",
+ "close_display": "131,600원",
+ "mktcap_display": "19.7조원",
+ "strength_text": "강점: ROE, 영업이익 증가율, 3개월 수익률",
+ "weakness_text": "약점: 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 95,
+   "value": 0.2066740367300156,
+   "value_display": "20.7%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 90,
+   "value": 1.3170905412927836,
+   "value_display": "전년 대비 +132%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 50,
+   "value": 0.0234844735740121,
+   "value_display": "2.3%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 70,
+   "value": 1.0549047952969497,
+   "value_display": "1.1배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 25,
+   "value": 0.050892484056084,
+   "value_display": "하루 평균 5.1%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 80,
+   "value": -0.3864801864801864,
+   "value_display": "-38.6%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 55,
+   "value": 0.001529856018237,
+   "value_display": "시총의 +0.15%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 50,
+   "value": 0.0261451405669847,
+   "value_display": "2.6%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/010120.png"
+}

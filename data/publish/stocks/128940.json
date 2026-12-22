@@ -1,0 +1,83 @@
+{
+ "code": "128940",
+ "name": "한미약품",
+ "sector": "헬스케어",
+ "date_display": "2026.11.30",
+ "score": 45.68,
+ "score_display": "45.7",
+ "rank_all": 137,
+ "rank_sector": 9,
+ "rank_all_display": "전체 200종목 중 137위",
+ "rank_sector_display": "섹터 14종목 중 9위",
+ "close_display": "494,000원",
+ "mktcap_display": "6.3조원",
+ "strength_text": "강점: ROE, 영업현금흐름/총자산",
+ "weakness_text": "약점: 외국인 순매수(20일), 영업이익 증가율, 60일 변동성",
+ "factors": [
+  {
+   "key": "roe",
+   "label": "ROE",
+   "score": 79,
+   "value": 0.1481550264142569,
+   "value_display": "14.8%",
+   "weight": 0.125
+  },
+  {
+   "key": "op_growth",
+   "label": "영업이익 증가율",
+   "score": 15,
+   "value": -0.3134200214285031,
+   "value_display": "전년 대비 -31%",
+   "weight": 0.125
+  },
+  {
+   "key": "ep",
+   "label": "이익수익률(E/P)",
+   "score": 50,
+   "value": 0.0300883815101748,
+   "value_display": "3.0%",
+   "weight": 0.125
+  },
+  {
+   "key": "netdebt_ebitda",
+   "label": "순차입금/영업이익",
+   "score": 50,
+   "value": 0.5977001251535025,
+   "value_display": "0.6배",
+   "weight": 0.125
+  },
+  {
+   "key": "vol60",
+   "label": "60일 변동성",
+   "score": 29,
+   "value": 0.0392727755368384,
+   "value_display": "하루 평균 3.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "ret3m",
+   "label": "3개월 수익률",
+   "score": 57,
+   "value": -0.0294695481335952,
+   "value_display": "-2.9%",
+   "weight": 0.125
+  },
+  {
+   "key": "foreign20",
+   "label": "외국인 순매수(20일)",
+   "score": 7,
+   "value": -0.019132894917587,
+   "value_display": "시총의 -1.91%",
+   "weight": 0.125
+  },
+  {
+   "key": "ocf_assets",
+   "label": "영업현금흐름/총자산",
+   "score": 79,
+   "value": 0.1096289475552085,
+   "value_display": "11.0%",
+   "weight": 0.125
+  }
+ ],
+ "card": "cards/128940.png"
+}
