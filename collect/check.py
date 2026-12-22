@@ -10,11 +10,26 @@ from datetime import timedelta
 from collect import sources, store
 
 
+LENGTH = {"DART_API_KEY": 40, "KRX_API_KEY": 40, "ECOS_API_KEY": 20}      # 정상 키의 글자 수
+
+
+def key_shape(name):
+    """값은 보이지 않고, 흔한 등록 실수(다른 키, 따옴표, 공백)만 알려 준다."""
+    v = (os.getenv(name) or "").strip()
+    if not v:
+        return "없음"
+    if name in LENGTH and len(v) != LENGTH[name]:
+        return f"형식이 다름: {len(v)}자 (정상 {LENGTH[name]}자)"
+    if name in LENGTH and not v.isalnum():
+        return "형식이 다름: 영문·숫자가 아닌 글자가 섞임"
+    return "OK 등록됨"
+
+
 def main():
     end = store.now()
     d = lambda n: (end - timedelta(days=n)).strftime("%Y%m%d")
     iso = lambda n: (end - timedelta(days=n)).strftime("%Y-%m-%d")
-    results = [("인증키 " + k, "OK" if (os.getenv(k) or "").strip() else "없음") for k in sources.REQUIRED]
+    results = [("인증키 " + k, key_shape(k)) for k in sources.REQUIRED]
     with tempfile.TemporaryDirectory() as tmp:
         c = sources.collector(tmp)
         tests = {
