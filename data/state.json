@@ -1,6 +1,6 @@
 {
  "dart": {
-  "checked_through": "20261225",
+  "checked_through": "20261226",
   "pending": {}
  },
  "datasets": {
@@ -19,7 +19,7 @@
   "ecos": {
    "last": "2026-12-24",
    "series": {
-    "base_rate": "2026-12-22",
+    "base_rate": "2026-12-23",
     "esi": "2026-11",
     "treasury_10yr": "2026-12-24",
     "treasury_30yr": "2026-12-24",
@@ -66,5 +66,5 @@
   "t": "20261130"
  },
  "prices_complete_through": "20261223",
- "updated_at": "2026-12-25T01:13:13+09:00"
+ "updated_at": "2026-12-26T01:20:04+09:00"
 }
