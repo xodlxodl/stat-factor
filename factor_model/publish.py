@@ -13,6 +13,7 @@ from pathlib import Path
 import pandas as pd
 
 import cards
+import wics
 
 # (열 이름, 화면 이름, 원값 표시, 종목 값 앞에 붙는 말)
 pct = lambda v, n=1: f"{v * 100:,.{n}f}%"
@@ -110,7 +111,7 @@ def level(score):
 
 
 def stock_record(r, date_display, n_rank, n_sector, close, median):
-    fin = r["sector"].endswith("금융")
+    fin = r["sector"] == wics.FIN
     scores = {key: none(r[f"점수_{v[0]}"]) for key, v in LABELS.items()}
     best = max((v for v in scores.values() if v is not None), default=None)
     factors = []
@@ -135,7 +136,7 @@ def stock_record(r, date_display, n_rank, n_sector, close, median):
     bad = [k for k in reversed(ranked) if exact[k] <= 30][:3]
     score = none(r["score"])
     return {
-        "code": r["code"], "name": r["name"], "sector": r["sector"].replace("코스피 200 ", ""), "date_display": date_display,
+        "code": r["code"], "name": r["name"], "sector": r["sector"], "industry": r["industry"], "date_display": date_display,
         "score": score, "score_display": "순위 제외" if score is None else f"{score:.1f}",
         "rank_all": None if score is None else int(r["rank_all"]), "rank_sector": None if score is None else int(r["rank_sector"]),
         "rank_all_display": "팩터 4개 미만" if score is None else f"전체 {n_rank}종목 중 {int(r['rank_all'])}위",
@@ -174,12 +175,13 @@ def publish(date, operating, price_csv, out):
     for r in recs:
         dump(tmp / "stocks" / f"{r['code']}.json", r)
         cards.stock_card(r, tmp / r["card"])
-    sectors = [{"rank": int(r["순위"]), "name": r["sector"].replace("코스피 200 ", ""), "score": float(r["시총가중_점수"]),
-                "n": int(r["종목수"]), "top3": r["상위3종목"]} for r in se.to_dict("records")]
+    sectors = [{"rank": int(r["순위"]), "name": r["sector"], "score": float(r["시총가중_점수"]),
+                "n": int(r["종목수"]), "top3": r["상위3종목"],
+                "industries": [{"name": k, "n": int(v)} for k, v in st[st["sector"] == r["sector"]]["industry"].value_counts().items()]} for r in se.to_dict("records")]
     cards.sector_card(disp, sectors, tmp / "cards" / "sectors.png")
     dump(tmp / "index.json", {
-        "date": date, "date_display": disp, "weights": "8개 팩터 1/8 동일 비중", "sectors": sectors, "sector_card": "cards/sectors.png", "factor_guide": GUIDE,
-        "stocks": [{k: r[k] for k in ("code", "name", "sector", "score", "score_display", "rank_all", "rank_sector")} for r in recs]})
+        "date": date, "date_display": disp, "weights": "8개 팩터 1/8 동일 비중", "sectors": sectors, "sector_order": wics.MAJORS, "sector_card": "cards/sectors.png", "factor_guide": GUIDE,
+        "stocks": [{k: r[k] for k in ("code", "name", "sector", "industry", "score", "score_display", "rank_all", "rank_sector")} for r in recs]})
     shutil.rmtree(out, ignore_errors=True)
     tmp.rename(out)
     print(f"공개 자료: 종목 {len(recs)}개, 카드 {len(recs) + 1}장 → {out}")
