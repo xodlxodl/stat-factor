@@ -2,24 +2,25 @@
  "code": "005830",
  "name": "DB손해보험",
  "sector": "금융",
+ "industry": "보험",
  "date_display": "2026.11.30",
- "score": 69.58,
- "score_display": "69.6",
+ "score": 69.75,
+ "score_display": "69.8",
  "rank_all": 22,
  "rank_sector": 3,
  "rank_all_display": "전체 200종목 중 22위",
- "rank_sector_display": "섹터 22종목 중 3위",
+ "rank_sector_display": "섹터 21종목 중 3위",
  "close_display": "163,600원",
  "mktcap_display": "10.7조원",
- "strength_text": "강점: 외국인 순매수(20일), 영업이익 증가율, ROE",
- "n_sector": 22,
+ "strength_text": "강점: 영업이익 증가율, 외국인 순매수(20일), ROE",
+ "n_sector": 21,
  "n_factors": 6,
  "weakness_text": "약점: 섹터 하위 30%에 드는 팩터 없음",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 73,
+   "score": 71,
    "value": 0.1659336605933927,
    "value_display": "16.6%",
    "weight": 0.125,
@@ -30,39 +31,39 @@
     "text": "양호",
     "hint": "10%↑"
    },
-   "comment": "73점, 섹터 안에서 상위권이에요. 이 종목 16.6%, 섹터 중앙값 9.4%."
+   "comment": "71점, 섹터 안에서 상위권이에요. 이 종목 16.6%, 섹터 중앙값 9.4%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 86,
+   "score": 90,
    "value": 0.401128919323736,
    "value_display": "전년 대비 +40%",
    "weight": 0.125,
-   "median_display": "+4%",
-   "best": false,
+   "median_display": "+2%",
+   "best": true,
    "badge": {
     "good": true,
     "text": "성장 중",
     "hint": "+10%↑"
    },
-   "comment": "86점, 섹터 안에서 상위권이에요. 이 종목 +40%, 섹터 중앙값 +4%."
+   "comment": "90점, 섹터 안에서 상위권이에요. 이 종목 +40%, 섹터 중앙값 +2%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 73,
+   "score": 71,
    "value": 0.1806741719786863,
    "value_display": "18.1%",
    "weight": 0.125,
-   "median_display": "16.7%",
+   "median_display": "17.2%",
    "best": false,
    "badge": {
     "good": false,
     "text": "섹터 평균 수준",
     "hint": "PER 5.5배"
    },
-   "comment": "73점, 섹터 안에서 상위권이에요. 이 종목 18.1%, 섹터 중앙값 16.7%."
+   "comment": "71점, 섹터 안에서 상위권이에요. 이 종목 18.1%, 섹터 중앙값 17.2%."
   },
   {
    "key": "netdebt_ebitda",
@@ -79,26 +80,26 @@
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 59,
+   "score": 57,
    "value": 0.0259495616900783,
    "value_display": "하루 2.6%",
    "weight": 0.125,
-   "median_display": "2.7%",
+   "median_display": "2.6%",
    "best": false,
    "badge": null,
-   "comment": "59점, 섹터 안에서 중간 정도예요. 이 종목 2.6%, 섹터 중앙값 2.7%."
+   "comment": "57점, 섹터 안에서 중간 정도예요. 이 종목 2.6%, 섹터 중앙값 2.6%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 41,
+   "score": 43,
    "value": -0.1270010672358591,
    "value_display": "-12.7%",
    "weight": 0.125,
-   "median_display": "-14.3%",
+   "median_display": "-13.3%",
    "best": false,
    "badge": null,
-   "comment": "41점, 섹터 안에서 중간 정도예요. 이 종목 -12.7%, 섹터 중앙값 -14.3%."
+   "comment": "43점, 섹터 안에서 중간 정도예요. 이 종목 -12.7%, 섹터 중앙값 -13.3%."
   },
   {
    "key": "foreign20",
@@ -107,14 +108,14 @@
    "value": 0.0027305366744606,
    "value_display": "시총의 +0.27%",
    "weight": 0.125,
-   "median_display": "-0.15%",
-   "best": true,
+   "median_display": "-0.16%",
+   "best": false,
    "badge": {
     "good": true,
     "text": "순매수",
     "hint": ""
    },
-   "comment": "86점, 섹터 안에서 상위권이에요. 이 종목 +0.27%, 섹터 중앙값 -0.15%."
+   "comment": "86점, 섹터 안에서 상위권이에요. 이 종목 +0.27%, 섹터 중앙값 -0.16%."
   },
   {
    "key": "ocf_assets",
@@ -130,5 +131,5 @@
   }
  ],
  "card": "cards/005830.png",
- "sector_mean": 52.2
+ "sector_mean": 52.3
 }

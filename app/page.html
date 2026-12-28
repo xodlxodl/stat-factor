@@ -30,6 +30,16 @@ h1{font-size:clamp(30px,4.4vw,48px);line-height:1.1;margin:0;font-weight:900;let
 .chips button:hover{border-color:#8a8d95}
 .chips button.on{background:var(--or);border-color:var(--or);color:#fff}
 
+.sec-item{position:relative}
+.mids{display:none;position:absolute;left:0;top:100%;z-index:4;padding-top:6px}
+.sec-item.right .mids{left:auto;right:0}
+.sec-item.open .mids{display:block}
+.mids ul{list-style:none;margin:0;padding:6px;min-width:220px;background:var(--card);color:var(--ink);border-radius:10px;box-shadow:0 12px 32px #0006}
+.chips .mids button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:40px;padding:6px 12px;border-radius:7px;font-size:14px;white-space:nowrap;cursor:pointer}
+.chips .mids button:hover,.chips .mids button.on{background:var(--orl)}
+.chips .mids button:focus-visible{outline:3px solid var(--or);outline-offset:-3px}
+.mids small{color:var(--mute);font-size:13px}
+
 main .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:start}
 @media(max-width:860px){main .wrap{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 1px 0 #0000000d,0 10px 30px #0000001a}
@@ -88,6 +98,7 @@ details[open] .more::after{content:"접기 ▴"}
 .tabs button[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0003}
 .lb h3{margin:0;font-size:22px;font-weight:900;padding:16px 24px 4px}
 .lb p{margin:0 24px 12px;font-size:14px;color:var(--mute)}
+.lb .clear{border:0;background:var(--orl);color:var(--orink);font-size:13px;font-weight:600;border-radius:99px;padding:5px 12px;margin-left:6px;cursor:pointer}
 .lb ol{list-style:none;margin:0;padding:0 12px 14px}
 .lb ol.long{max-height:1060px;overflow:auto}
 .lb li button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:2.2em minmax(0,8.5em) minmax(0,1fr) 2.8em;gap:10px;align-items:center;padding:8px 12px;border-radius:9px;cursor:pointer;min-height:44px}
@@ -113,7 +124,7 @@ footer p{margin:0 0 6px;max-width:80ch}
 <h1>코스피 200 STAT Factor Model</h1>
 <p class="sub" id="sub"></p>
 <div class="search"><input id="q" type="search" autocomplete="off" placeholder="종목명 또는 코드 검색 (예: 삼성전자, 005930)" aria-label="종목 검색" aria-controls="sug" role="combobox" aria-expanded="false" aria-autocomplete="list"><ul id="sug" role="listbox" aria-label="검색 결과"></ul></div>
-<div class="chips" id="chips" role="group" aria-label="섹터"></div>
+<div class="chips" id="chips" role="group" aria-label="섹터(WICS 대분류)"></div>
 </div></header>
 <main class="band"><div class="wrap">
 <article class="card" id="card" aria-live="polite"></article>
@@ -121,7 +132,7 @@ footer p{margin:0 0 6px;max-width:80ch}
 </div></main>
 <footer class="band"><div class="wrap">
 <p>팩터 점수는 같은 섹터 종목끼리 비교한 백분위(0~100)이고, 종합점수는 값이 있는 팩터 점수의 평균이에요. 변동성, 순차입금/영업이익, 3개월 수익률은 낮을수록 높은 점수예요.</p>
-<p>섹터 점수는 소속 종목 종합점수를 시가총액으로 가중한 평균이에요. 금융 섹터는 순차입금/영업이익과 영업현금흐름/총자산을 적용하지 않아요.</p>
+<p>섹터는 WICS 대분류, 그 아래 업종은 WICS 중분류예요. 점수와 순위는 대분류 안에서 비교해요. 섹터 점수는 소속 종목 종합점수를 시가총액으로 가중한 평균이에요. 금융 섹터는 순차입금/영업이익과 영업현금흐름/총자산을 적용하지 않아요.</p>
 <p>투자 권유가 아닌 연구용 자료예요.</p>
 </div></footer>
 <script type="application/json" id="data">__DATA__</script>
@@ -134,7 +145,7 @@ const byCode = Object.fromEntries(stocks.map(s => [s.code, s]));
 const inSector = name => stocks.filter(s => s.sector === name).sort((a, b) => (a.rank_sector ?? 999) - (b.rank_sector ?? 999));
 const cardUrl = path => 'app/static/' + path.split('/').map(encodeURIComponent).join('/');
 const saveLink = (path, name, label) => `<a class="save" href="${esc(cardUrl(path))}" download="${esc(name)}_${esc(index.date)}.png">${label}</a>`;
-let cur, tab = 'sector', hits = [], sel = 0;
+let cur, tab = 'sector', mid = null, hits = [], sel = 0;
 
 function factor(f) {
   const na = f.score === null, g = index.factor_guide[f.key], b = f.badge;
@@ -147,8 +158,9 @@ function factor(f) {
 
 function show(s) {
   cur = s;
+  if (mid && (mid.sector !== s.sector || mid.name !== s.industry)) mid = null;
   const scored = s.score !== null;
-  $('card').innerHTML = `<div class="top"><div class="sec">${esc(s.sector)} 섹터</div>
+  $('card').innerHTML = `<div class="top"><div class="sec">${esc(s.sector)} · ${esc(s.industry)}</div>
     <div><h2>${esc(s.name)}</h2><div class="code">${esc(s.code)} · 종가 ${esc(s.close_display)} · 시가총액 ${esc(s.mktcap_display)}</div></div>
     ${scored ? `<div class="rank"><b>${s.rank_sector}위</b><span>${s.n_sector}개 종목 중</span></div>` : ''}</div>
   ${scored ? `<div class="score"><div class="big">${esc(s.score_display)}<small>점</small></div><div><div class="gauge"><i style="width:${s.score}%"></i><u style="left:${s.sector_mean}%"></u></div><div class="glab"><span>종합점수</span><span>섹터 평균 ${s.sector_mean.toFixed(1)}</span></div></div></div>`
@@ -157,7 +169,7 @@ function show(s) {
   <ol class="fac">${s.factors.map(factor).join('')}</ol>
   <p class="note">막대는 섹터 안 백분위 점수, 주황색 막대는 이 종목의 가장 강한 팩터예요. 배지는 흔히 쓰는 기준과 비교한 참고 표시로, 점수와 순위에는 넣지 않아요.</p>
   ${saveLink(s.card, s.code, '카드 이미지 내려받기')}`;
-  document.querySelectorAll('#chips button').forEach(b => { const on = b.dataset.sector === s.sector; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  document.querySelectorAll('#chips button').forEach(b => { const on = b.dataset.mid ? mid?.name === b.dataset.mid && mid.sector === b.dataset.sector : b.dataset.sector === s.sector; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
   board();
   // 주소에 종목을 남겨 새로고침하거나 공유해도 같은 카드가 열리게 한다
   try { const u = new URL(parent.location.href); u.searchParams.set('code', s.code); parent.history.replaceState(parent.history.state, '', u); } catch {}
@@ -165,7 +177,7 @@ function show(s) {
 
 const row = (s, rank, sub) => `<li><button data-code="${esc(s.code)}" class="${s === cur ? 'on' : ''}"><span class="k">${rank ?? '–'}</span><span class="n" title="${esc(s.name)}">${esc(s.name)}${sub ? `<small>${esc(sub)}</small>` : ''}</span><span class="bar"><i style="width:${s.score ?? 0}%"></i></span><span class="s">${s.score === null ? '–' : esc(s.score_display)}</span></button></li>`;
 const VIEWS = {
-  sector: ['섹터 안', () => { const L = inSector(cur.sector); return `<h3>${esc(cur.sector)} 섹터 순위</h3><p>${L.length}개 종목 · 이름을 누르면 카드가 바뀌어요</p><ol>${L.map(s => row(s, s.rank_sector)).join('')}</ol>`; }],
+  sector: ['섹터 안', () => { const L = inSector(cur.sector).filter(s => !mid || s.industry === mid.name); return `<h3>${esc(cur.sector)} 섹터 순위</h3><p>${mid ? `${esc(mid.name)} ${L.length}개 종목 · 순위는 섹터 전체 기준 <button class="clear" data-clear="1">섹터 전체 보기</button>` : `${L.length}개 종목 · 이름을 누르면 카드가 바뀌어요`}</p><ol>${L.map(s => row(s, s.rank_sector, s.industry)).join('')}</ol>`; }],
   all: ['전체 종목', () => `<h3>전체 종목 순위</h3><p>${stocks.length}개 종목 · 점수는 각자 자기 섹터 안에서 비교한 값이에요</p><ol class="long">${stocks.map(s => row(s, s.rank_all, s.sector)).join('')}</ol>`],
   sectors: ['섹터 비교', () => `<h3>섹터별 매력도</h3><p>시가총액 가중 평균 · 누르면 그 섹터 순위로 가요</p><ol class="sectors">${index.sectors.map(s => `<li><button data-sector="${esc(s.name)}" class="${s.name === cur.sector ? 'on' : ''}"><span class="k">${s.rank}</span><span class="n">${esc(s.name)}<small>${esc(s.top3)}</small></span><span class="bar"><i style="width:${s.score}%"></i></span><span class="s">${s.score.toFixed(1)}</span></button></li>`).join('')}</ol>${saveLink(index.sector_card, 'sectors', '섹터 카드 이미지 내려받기')}`],
 };
@@ -175,15 +187,40 @@ function board() {
   const list = $('lb').querySelector('ol.long');
   if (list) list.scrollTop = top;
 }
-function openSector(name) { tab = 'sector'; show(inSector(name)[0]); }
+function openSector(name, industry) {
+  tab = 'sector';
+  mid = industry ? {sector: name, name: industry} : null;
+  show(inSector(name).find(s => !industry || s.industry === industry));
+}
 
 $('sub').textContent = `${index.date_display} 기준 · ${index.weights} · 매달 갱신`;
-$('chips').innerHTML = [...new Set(stocks.map(s => s.sector))].sort((a, b) => a.localeCompare(b, 'ko')).map(s => `<button data-sector="${esc(s)}">${esc(s)}</button>`).join('');
-$('chips').addEventListener('click', e => { const b = e.target.closest('button'); if (b) openSector(b.dataset.sector); });
+$('chips').innerHTML = index.sector_order.map(name => index.sectors.find(s => s.name === name)).filter(Boolean).map(s => `<div class="sec-item"><button data-sector="${esc(s.name)}" aria-expanded="false">${esc(s.name)}</button><div class="mids"><ul aria-label="${esc(s.name)} 중분류">${s.industries.map(m => `<li><button data-sector="${esc(s.name)}" data-mid="${esc(m.name)}">${esc(m.name)} <small>${m.n}종목</small></button></li>`).join('')}</ul></div></div>`).join('');
+// 중분류 목록: 마우스는 올리면, 터치와 키보드는 대분류를 누르면 열린다
+const items = [...document.querySelectorAll('.sec-item')];
+function openMids(item) {
+  items.forEach(i => { i.classList.toggle('open', i === item); i.firstElementChild.setAttribute('aria-expanded', i === item); });
+  if (!item) return;
+  item.classList.remove('right');
+  if (item.querySelector('ul').getBoundingClientRect().right > innerWidth - 8) item.classList.add('right');
+}
+items.forEach(i => {
+  i.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') openMids(i); });
+  i.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') openMids(null); });
+});
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  openSector(b.dataset.sector, b.dataset.mid);
+  openMids(b.dataset.mid ? null : b.parentElement);
+});
+document.addEventListener('pointerdown', e => { if (!e.target.closest('.sec-item')) openMids(null); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') openMids(null); });
+$('chips').addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.closest('.sec-item.open')) openMids(null); });
 $('lb').addEventListener('click', e => {
   const b = e.target.closest('button');
   if (!b) return;
   if (b.dataset.tab) { tab = b.dataset.tab; board(); $('lb').querySelector('[aria-selected=true]').focus(); }
+  else if (b.dataset.clear) { mid = null; show(cur); }
   else if (b.dataset.sector) openSector(b.dataset.sector);
   else { show(byCode[b.dataset.code]); if (innerWidth <= 860) $('card').scrollIntoView({behavior: 'smooth', block: 'start'}); }
 });

@@ -2,24 +2,25 @@
  "code": "139130",
  "name": "iM금융지주",
  "sector": "금융",
+ "industry": "은행",
  "date_display": "2026.11.30",
- "score": 60.27,
- "score_display": "60.3",
+ "score": 60.0,
+ "score_display": "60.0",
  "rank_all": 63,
  "rank_sector": 5,
  "rank_all_display": "전체 200종목 중 63위",
- "rank_sector_display": "섹터 22종목 중 5위",
+ "rank_sector_display": "섹터 21종목 중 5위",
  "close_display": "15,710원",
  "mktcap_display": "2.5조원",
  "strength_text": "강점: 외국인 순매수(20일), 60일 변동성",
- "n_sector": 22,
+ "n_sector": 21,
  "n_factors": 6,
  "weakness_text": "약점: ROE",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 23,
+   "score": 19,
    "value": 0.0681197637132516,
    "value_display": "6.8%",
    "weight": 0.125,
@@ -30,39 +31,39 @@
     "text": "기준 미달",
     "hint": "10%↑"
    },
-   "comment": "23점, 섹터 안에서 하위권이에요. 이 종목 6.8%, 섹터 중앙값 9.4%."
+   "comment": "19점, 섹터 안에서 하위권이에요. 이 종목 6.8%, 섹터 중앙값 9.4%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 57,
+   "score": 60,
    "value": 0.0505774078959713,
    "value_display": "전년 대비 +5%",
    "weight": 0.125,
-   "median_display": "+4%",
+   "median_display": "+2%",
    "best": false,
    "badge": {
     "good": false,
     "text": "소폭 증가",
     "hint": "+10%↑"
    },
-   "comment": "57점, 섹터 안에서 중간 정도예요. 이 종목 +5%, 섹터 중앙값 +4%."
+   "comment": "60점, 섹터 안에서 중간 정도예요. 이 종목 +5%, 섹터 중앙값 +2%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 55,
+   "score": 52,
    "value": 0.1722177038861585,
    "value_display": "17.2%",
    "weight": 0.125,
-   "median_display": "16.7%",
+   "median_display": "17.2%",
    "best": false,
    "badge": {
     "good": false,
     "text": "섹터 평균 수준",
     "hint": "PER 5.8배"
    },
-   "comment": "55점, 섹터 안에서 중간 정도예요. 이 종목 17.2%, 섹터 중앙값 16.7%."
+   "comment": "52점, 섹터 안에서 중간 정도예요. 이 종목 17.2%, 섹터 중앙값 17.2%."
   },
   {
    "key": "netdebt_ebitda",
@@ -83,22 +84,22 @@
    "value": 0.0207060577572594,
    "value_display": "하루 2.1%",
    "weight": 0.125,
-   "median_display": "2.7%",
+   "median_display": "2.6%",
    "best": false,
    "badge": null,
-   "comment": "86점, 섹터 안에서 상위권이에요. 이 종목 2.1%, 섹터 중앙값 2.7%."
+   "comment": "86점, 섹터 안에서 상위권이에요. 이 종목 2.1%, 섹터 중앙값 2.6%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 50,
+   "score": 52,
    "value": -0.1330022075055187,
    "value_display": "-13.3%",
    "weight": 0.125,
-   "median_display": "-14.3%",
+   "median_display": "-13.3%",
    "best": false,
    "badge": null,
-   "comment": "50점, 섹터 안에서 중간 정도예요. 이 종목 -13.3%, 섹터 중앙값 -14.3%."
+   "comment": "52점, 섹터 안에서 중간 정도예요. 이 종목 -13.3%, 섹터 중앙값 -13.3%."
   },
   {
    "key": "foreign20",
@@ -107,14 +108,14 @@
    "value": 0.0084196736747258,
    "value_display": "시총의 +0.84%",
    "weight": 0.125,
-   "median_display": "-0.15%",
+   "median_display": "-0.16%",
    "best": true,
    "badge": {
     "good": true,
     "text": "순매수",
     "hint": ""
    },
-   "comment": "91점, 섹터 안에서 상위권이에요. 이 종목 +0.84%, 섹터 중앙값 -0.15%."
+   "comment": "91점, 섹터 안에서 상위권이에요. 이 종목 +0.84%, 섹터 중앙값 -0.16%."
   },
   {
    "key": "ocf_assets",
@@ -130,5 +131,5 @@
   }
  ],
  "card": "cards/139130.png",
- "sector_mean": 52.2
+ "sector_mean": 52.3
 }

@@ -191,6 +191,7 @@ def build_factor_values(cal, adj, cap, fx, uni, f):
         # 금융 섹터는 4·8번 제외
         fin = df["sector"] == FIN_SECTOR
         for c in NONFIN_ONLY:
+            df[f"{c}_all"] = df[c]           # 운영 점수는 WICS 기준으로 금융을 다시 가린다(score_equal_weight.py)
             df.loc[fin, c] = np.nan
         df["date"] = d
         out.append(df.reset_index())

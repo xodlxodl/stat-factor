@@ -151,3 +151,22 @@ def test_badge():
     assert badge("ep", -0.1, 0.05, False)[1] == "적자" and badge("ep", 0.1, -0.01, False) is None
     assert badge("netdebt_ebitda", inf, 1, False)[1] == "영업적자" and badge("netdebt_ebitda", 2, 1, False) is None
     assert badge("vol60", 0.03, 0.02, False) is None and badge("roe", nan, 0.1, False) is None
+
+
+def test_wics_assign():
+    import wics
+    table = wics.load()
+    assert set(table["대분류"]) == set(wics.MAJORS) and not table.index.duplicated().any()
+    assert set(wics.NEAREST.values()) <= set(wics.MAJORS)
+    major, middle, missing = wics.assign(pd.Series(["005930", "999999"]), pd.Series(["코스피 200 정보기술", "코스피 200 건설"]))
+    assert list(major) == ["IT", "산업재"] and list(middle) == ["반도체와반도체장비", wics.UNKNOWN] and missing == ["999999"]
+
+
+def test_published_sectors_match_stocks():
+    import json
+    index = json.loads((REPO / "data" / "publish" / "index.json").read_text(encoding="utf-8"))
+    import wics
+    assert {s["name"] for s in index["sectors"]} <= set(wics.MAJORS)
+    for sec in index["sectors"]:
+        for m in sec["industries"]:
+            assert m["n"] == sum(s["sector"] == sec["name"] and s["industry"] == m["name"] for s in index["stocks"])

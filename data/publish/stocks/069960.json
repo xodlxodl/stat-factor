@@ -1,138 +1,139 @@
 {
  "code": "069960",
  "name": "현대백화점",
- "sector": "경기소비재",
+ "sector": "경기관련소비재",
+ "industry": "소매(유통)",
  "date_display": "2026.11.30",
- "score": 37.5,
- "score_display": "37.5",
- "rank_all": 174,
- "rank_sector": 23,
- "rank_all_display": "전체 200종목 중 174위",
- "rank_sector_display": "섹터 25종목 중 23위",
+ "score": 37.9,
+ "score_display": "37.9",
+ "rank_all": 169,
+ "rank_sector": 30,
+ "rank_all_display": "전체 200종목 중 169위",
+ "rank_sector_display": "섹터 32종목 중 30위",
  "close_display": "85,600원",
  "mktcap_display": "1.8조원",
- "strength_text": "강점: 영업이익 증가율",
- "n_sector": 25,
+ "strength_text": "강점: 섹터 상위 30%에 드는 팩터 없음",
+ "n_sector": 32,
  "n_factors": 8,
- "weakness_text": "약점: 외국인 순매수(20일), 순차입금/영업이익",
+ "weakness_text": "약점: 외국인 순매수(20일), 순차입금/영업이익, 3개월 수익률",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 32,
+   "score": 38,
    "value": 0.0516820664199999,
    "value_display": "5.2%",
    "weight": 0.125,
-   "median_display": "6.8%",
+   "median_display": "6.7%",
    "best": false,
    "badge": {
     "good": false,
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "32점, 섹터 안에서 하위권이에요. 이 종목 5.2%, 섹터 중앙값 6.8%."
+   "comment": "38점, 섹터 안에서 하위권이에요. 이 종목 5.2%, 섹터 중앙값 6.7%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 76,
+   "score": 69,
    "value": 0.3008318760525522,
    "value_display": "전년 대비 +30%",
    "weight": 0.125,
-   "median_display": "+7%",
+   "median_display": "+20%",
    "best": true,
    "badge": {
     "good": true,
     "text": "성장 중",
     "hint": "+10%↑"
    },
-   "comment": "76점, 섹터 안에서 상위권이에요. 이 종목 +30%, 섹터 중앙값 +7%."
+   "comment": "69점, 섹터 안에서 중간 정도예요. 이 종목 +30%, 섹터 중앙값 +20%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 52,
+   "score": 63,
    "value": 0.1284811799271449,
    "value_display": "12.8%",
    "weight": 0.125,
-   "median_display": "12.8%",
+   "median_display": "9.0%",
    "best": false,
    "badge": {
-    "good": false,
-    "text": "섹터 평균 수준",
+    "good": true,
+    "text": "섹터 대비 저평가",
     "hint": "PER 7.8배"
    },
-   "comment": "52점, 섹터 안에서 중간 정도예요. 이 종목 12.8%, 섹터 중앙값 12.8%."
+   "comment": "63점, 섹터 안에서 중간 정도예요. 이 종목 12.8%, 섹터 중앙값 9.0%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 20,
+   "score": 19,
    "value": 4.849705697838246,
    "value_display": "4.8배",
    "weight": 0.125,
-   "median_display": "1.0배",
+   "median_display": "순현금",
    "best": false,
    "badge": null,
-   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 4.8배, 섹터 중앙값 1.0배."
+   "comment": "19점, 섹터 안에서 하위권이에요. 이 종목 4.8배, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 32,
+   "score": 31,
    "value": 0.0334316830916172,
    "value_display": "하루 3.3%",
    "weight": 0.125,
    "median_display": "2.8%",
    "best": false,
    "badge": null,
-   "comment": "32점, 섹터 안에서 하위권이에요. 이 종목 3.3%, 섹터 중앙값 2.8%."
+   "comment": "31점, 섹터 안에서 하위권이에요. 이 종목 3.3%, 섹터 중앙값 2.8%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 32,
+   "score": 25,
    "value": -0.0835117773019271,
    "value_display": "-8.4%",
    "weight": 0.125,
-   "median_display": "-13.8%",
+   "median_display": "-14.8%",
    "best": false,
    "badge": null,
-   "comment": "32점, 섹터 안에서 하위권이에요. 이 종목 -8.4%, 섹터 중앙값 -13.8%."
+   "comment": "25점, 섹터 안에서 하위권이에요. 이 종목 -8.4%, 섹터 중앙값 -14.8%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 12,
+   "score": 19,
    "value": -0.0108775593340276,
    "value_display": "시총의 -1.09%",
    "weight": 0.125,
-   "median_display": "-0.23%",
+   "median_display": "-0.29%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "12점, 섹터 안에서 하위권이에요. 이 종목 -1.09%, 섹터 중앙값 -0.23%."
+   "comment": "19점, 섹터 안에서 하위권이에요. 이 종목 -1.09%, 섹터 중앙값 -0.29%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 44,
+   "score": 41,
    "value": 0.0668133335022544,
    "value_display": "6.7%",
    "weight": 0.125,
-   "median_display": "7.5%",
+   "median_display": "7.3%",
    "best": false,
    "badge": {
     "good": true,
     "text": "현금 유입",
     "hint": ""
    },
-   "comment": "44점, 섹터 안에서 중간 정도예요. 이 종목 6.7%, 섹터 중앙값 7.5%."
+   "comment": "41점, 섹터 안에서 중간 정도예요. 이 종목 6.7%, 섹터 중앙값 7.3%."
   }
  ],
  "card": "cards/069960.png",
- "sector_mean": 52.0
+ "sector_mean": 51.6
 }

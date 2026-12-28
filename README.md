@@ -13,6 +13,8 @@ GitHub Actions(평일 18:00 KST) → data/ 커밋 → Streamlit 앱이 data/publ
 | `app/` | Streamlit 앱. 커밋된 JSON과 PNG만 읽고 계산하지 않는다. 화면은 `page.html`, `static`은 카드 내려받기용 `data/publish` 링크 |
 | `data/` | 연도별 Parquet, `state.json`(자료별 마지막 날짜), `shadow/`(그림자 기록), `publish/`(앱용 최신 자료) |
 
+운영 점수와 앱의 섹터는 **WICS 대분류 10개**이고, 종목별 대분류·중분류는 `data/wics.csv`에 있다. 공식 사이트(wiseindex.com)가 해외 접속을 끊어 자동으로 받지 못하므로, 코스피200에 새 종목이 들어오면(보통 6월·12월) 이 파일에 추가한다. 빠진 종목은 임시로 배정되고 Actions에 경고가 뜬다. 학습과 v3 그림자 기록은 기존 코스피200 섹터를 그대로 쓴다.
+
 운영 가중치는 8개 팩터 **1/8 고정**이다. v3 모델 가중치는 기록만 하고 쓰지 않는다.
 
 ## 1. Secrets 등록

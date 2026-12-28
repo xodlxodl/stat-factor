@@ -2,137 +2,138 @@
  "code": "047810",
  "name": "한국항공우주",
  "sector": "산업재",
+ "industry": "자본재",
  "date_display": "2026.11.30",
- "score": 40.62,
- "score_display": "40.6",
- "rank_all": 163,
- "rank_sector": 14,
- "rank_all_display": "전체 200종목 중 163위",
- "rank_sector_display": "섹터 20종목 중 14위",
+ "score": 29.91,
+ "score_display": "29.9",
+ "rank_all": 189,
+ "rank_sector": 45,
+ "rank_all_display": "전체 200종목 중 189위",
+ "rank_sector_display": "섹터 48종목 중 45위",
  "close_display": "105,000원",
  "mktcap_display": "10.2조원",
- "strength_text": "강점: 영업이익 증가율",
- "n_sector": 20,
+ "strength_text": "강점: 섹터 상위 30%에 드는 팩터 없음",
+ "n_sector": 48,
  "n_factors": 8,
- "weakness_text": "약점: 외국인 순매수(20일), 영업현금흐름/총자산, 순차입금/영업이익",
+ "weakness_text": "약점: 영업현금흐름/총자산, 순차입금/영업이익, 이익수익률(E/P)",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 50,
+   "score": 38,
    "value": 0.0859739119403062,
    "value_display": "8.6%",
    "weight": 0.125,
-   "median_display": "8.6%",
+   "median_display": "10.3%",
    "best": false,
    "badge": {
     "good": false,
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "50점, 섹터 안에서 중간 정도예요. 이 종목 8.6%, 섹터 중앙값 8.6%."
+   "comment": "38점, 섹터 안에서 하위권이에요. 이 종목 8.6%, 섹터 중앙값 10.3%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 70,
+   "score": 54,
    "value": 0.3193801721229451,
    "value_display": "전년 대비 +32%",
    "weight": 0.125,
-   "median_display": "+23%",
+   "median_display": "+24%",
    "best": true,
    "badge": {
     "good": true,
     "text": "성장 중",
     "hint": "+10%↑"
    },
-   "comment": "70점, 섹터 안에서 상위권이에요. 이 종목 +32%, 섹터 중앙값 +23%."
+   "comment": "54점, 섹터 안에서 중간 정도예요. 이 종목 +32%, 섹터 중앙값 +24%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 40,
+   "score": 19,
    "value": 0.0155224332346474,
    "value_display": "1.6%",
    "weight": 0.125,
-   "median_display": "2.9%",
+   "median_display": "6.4%",
    "best": false,
    "badge": {
     "good": false,
     "text": "섹터 대비 고평가",
     "hint": "PER 64.4배"
    },
-   "comment": "40점, 섹터 안에서 중간 정도예요. 이 종목 1.6%, 섹터 중앙값 2.9%."
+   "comment": "19점, 섹터 안에서 하위권이에요. 이 종목 1.6%, 섹터 중앙값 6.4%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 25,
+   "score": 8,
    "value": 9.922230503229674,
    "value_display": "9.9배",
    "weight": 0.125,
-   "median_display": "2.3배",
+   "median_display": "순현금",
    "best": false,
    "badge": null,
-   "comment": "25점, 섹터 안에서 하위권이에요. 이 종목 9.9배, 섹터 중앙값 2.3배."
+   "comment": "8점, 섹터 안에서 하위권이에요. 이 종목 9.9배, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 60,
+   "score": 53,
    "value": 0.0368021156972359,
    "value_display": "하루 3.7%",
    "weight": 0.125,
-   "median_display": "3.8%",
+   "median_display": "3.7%",
    "best": false,
    "badge": null,
-   "comment": "60점, 섹터 안에서 중간 정도예요. 이 종목 3.7%, 섹터 중앙값 3.8%."
+   "comment": "53점, 섹터 안에서 중간 정도예요. 이 종목 3.7%, 섹터 중앙값 3.7%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 55,
+   "score": 37,
    "value": -0.2111194590533434,
    "value_display": "-21.1%",
    "weight": 0.125,
-   "median_display": "-17.6%",
+   "median_display": "-26.4%",
    "best": false,
    "badge": null,
-   "comment": "55점, 섹터 안에서 중간 정도예요. 이 종목 -21.1%, 섹터 중앙값 -17.6%."
+   "comment": "37점, 섹터 안에서 하위권이에요. 이 종목 -21.1%, 섹터 중앙값 -26.4%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 10,
+   "score": 22,
    "value": -0.0039194671028993,
    "value_display": "시총의 -0.39%",
    "weight": 0.125,
-   "median_display": "+0.12%",
+   "median_display": "+0.05%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "10점, 섹터 안에서 하위권이에요. 이 종목 -0.39%, 섹터 중앙값 +0.12%."
+   "comment": "22점, 섹터 안에서 하위권이에요. 이 종목 -0.39%, 섹터 중앙값 +0.05%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 15,
+   "score": 8,
    "value": -0.0612664067805347,
    "value_display": "-6.1%",
    "weight": 0.125,
-   "median_display": "3.1%",
+   "median_display": "5.9%",
    "best": false,
    "badge": {
     "good": false,
     "text": "현금 유출",
     "hint": ""
    },
-   "comment": "15점, 섹터 안에서 하위권이에요. 이 종목 -6.1%, 섹터 중앙값 3.1%."
+   "comment": "8점, 섹터 안에서 하위권이에요. 이 종목 -6.1%, 섹터 중앙값 5.9%."
   }
  ],
  "card": "cards/047810.png",
- "sector_mean": 52.5
+ "sector_mean": 51.3
 }

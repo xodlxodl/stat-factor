@@ -1,5 +1,6 @@
 """운영 단계: 8개 팩터 1/8 가중치로 종목·섹터 매력도 산출
 
+- 섹터 = WICS 대분류 10개(wics.py). 학습·그림자 운용은 코스피200 섹터를 그대로 쓴다
 - 팩터 점수 = 섹터 안 백분위(0~100, 높을수록 좋음). 방향은 build_data.py와 같음
   (3개월 수익률은 data_meta.json의 ret3m_direction: -1이면 반전 = 낮을수록 좋음)
 - 종합 점수 = 점수가 있는 팩터의 가중 평균. 가중치 1/8, 빠진 팩터(금융의 4·8번 등)는 남은 팩터로 다시 나눔
@@ -13,7 +14,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from build_data import CSV, FACTORS, FACTOR_KR, HIGHER_BETTER, OUT
+import wics
+from build_data import CSV, FACTORS, FACTOR_KR, HIGHER_BETTER, NONFIN_ONLY, OUT
 
 WEIGHTS = {f: 1 / len(FACTORS) for f in FACTORS}   # 운영 가중치 (모델 미채택 → 1/8)
 
@@ -27,6 +29,11 @@ def main():
                         encoding="utf-8-sig", dtype={"종목코드": str, "일자": str}, usecols=["일자", "종목코드", "종목명"])
     names = names[names["일자"] <= date].drop_duplicates("종목코드", keep="last").set_index("종목코드")["종목명"]
     g["name"] = g["code"].map(names)
+    g["sector"], g["industry"], missing = wics.assign(g["code"], g["sector"])
+    if missing:
+        print("WICS 분류가 없어 임시로 배정한 종목(data/wics.csv에 추가 필요):", ", ".join(missing), file=sys.stderr)
+    for c in NONFIN_ONLY:                                 # 금융 여부도 WICS로 가린다(예: 카카오페이는 IT)
+        g[c] = g[f"{c}_all"].where(g["sector"] != wics.FIN)
 
     for f in FACTORS:
         higher = HIGHER_BETTER[f]
@@ -45,7 +52,7 @@ def main():
     g["rank_all"] = g["score"].rank(ascending=False, method="min")
     g["rank_sector"] = g.groupby("sector")["score"].rank(ascending=False, method="min")
 
-    cols = ["date", "code", "name", "sector", "score", "rank_all", "rank_sector", "n_factors", "mktcap"] + \
+    cols = ["date", "code", "name", "sector", "industry", "score", "rank_all", "rank_sector", "n_factors", "mktcap"] + \
            [f"s_{f}" for f in FACTORS] + FACTORS
     stocks = g[cols].sort_values("rank_all")
     stocks.rename(columns={f"s_{f}": f"점수_{FACTOR_KR[f]}" for f in FACTORS}).to_csv(

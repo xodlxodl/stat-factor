@@ -2,24 +2,25 @@
  "code": "017670",
  "name": "SK텔레콤",
  "sector": "커뮤니케이션서비스",
+ "industry": "전기통신서비스",
  "date_display": "2026.11.30",
- "score": 68.75,
- "score_display": "68.8",
- "rank_all": 28,
- "rank_sector": 1,
- "rank_all_display": "전체 200종목 중 28위",
- "rank_sector_display": "섹터 10종목 중 1위",
+ "score": 67.04,
+ "score_display": "67.0",
+ "rank_all": 30,
+ "rank_sector": 3,
+ "rank_all_display": "전체 200종목 중 30위",
+ "rank_sector_display": "섹터 11종목 중 3위",
  "close_display": "67,400원",
  "mktcap_display": "14.5조원",
- "strength_text": "강점: 3개월 수익률, ROE, 영업이익 증가율",
- "n_sector": 10,
+ "strength_text": "강점: 3개월 수익률, 영업이익 증가율, 영업현금흐름/총자산",
+ "n_sector": 11,
  "n_factors": 8,
  "weakness_text": "약점: 순차입금/영업이익",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 90,
+   "score": 82,
    "value": 0.097175415739563,
    "value_display": "9.7%",
    "weight": 0.125,
@@ -30,63 +31,63 @@
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "90점, 섹터 안에서 상위권이에요. 이 종목 9.7%, 섹터 중앙값 6.9%."
+   "comment": "82점, 섹터 안에서 상위권이에요. 이 종목 9.7%, 섹터 중앙값 6.9%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 90,
+   "score": 91,
    "value": 10.402452619843924,
    "value_display": "전년 대비 +1,040%",
    "weight": 0.125,
-   "median_display": "+5%",
+   "median_display": "+7%",
    "best": false,
    "badge": {
     "good": true,
     "text": "성장 중",
     "hint": "+10%↑"
    },
-   "comment": "90점, 섹터 안에서 상위권이에요. 이 종목 +1,040%, 섹터 중앙값 +5%."
+   "comment": "91점, 섹터 안에서 상위권이에요. 이 종목 +1,040%, 섹터 중앙값 +7%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 60,
+   "score": 55,
    "value": 0.0911005528808281,
    "value_display": "9.1%",
    "weight": 0.125,
-   "median_display": "8.1%",
+   "median_display": "9.1%",
    "best": false,
    "badge": {
     "good": false,
     "text": "섹터 평균 수준",
     "hint": "PER 11.0배"
    },
-   "comment": "60점, 섹터 안에서 중간 정도예요. 이 종목 9.1%, 섹터 중앙값 8.1%."
+   "comment": "55점, 섹터 안에서 중간 정도예요. 이 종목 9.1%, 섹터 중앙값 9.1%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 20,
+   "score": 18,
    "value": 3.5680626045376007,
    "value_display": "3.6배",
    "weight": 0.125,
    "median_display": "순현금",
    "best": false,
    "badge": null,
-   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 3.6배, 섹터 중앙값 순현금."
+   "comment": "18점, 섹터 안에서 하위권이에요. 이 종목 3.6배, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 40,
+   "score": 36,
    "value": 0.0304447829529017,
    "value_display": "하루 3.0%",
    "weight": 0.125,
-   "median_display": "2.5%",
+   "median_display": "2.4%",
    "best": false,
    "badge": null,
-   "comment": "40점, 섹터 안에서 중간 정도예요. 이 종목 3.0%, 섹터 중앙값 2.5%."
+   "comment": "36점, 섹터 안에서 하위권이에요. 이 종목 3.0%, 섹터 중앙값 2.4%."
   },
   {
    "key": "ret3m",
@@ -95,44 +96,44 @@
    "value": -0.3164300202839757,
    "value_display": "-31.6%",
    "weight": 0.125,
-   "median_display": "-14.4%",
+   "median_display": "-14.3%",
    "best": true,
    "badge": null,
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 -31.6%, 섹터 중앙값 -14.4%."
+   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 -31.6%, 섹터 중앙값 -14.3%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 60,
+   "score": 64,
    "value": -0.0011346884567719,
    "value_display": "시총의 -0.11%",
    "weight": 0.125,
-   "median_display": "-0.15%",
+   "median_display": "-0.19%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "60점, 섹터 안에서 중간 정도예요. 이 종목 -0.11%, 섹터 중앙값 -0.15%."
+   "comment": "64점, 섹터 안에서 중간 정도예요. 이 종목 -0.11%, 섹터 중앙값 -0.19%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 90,
+   "score": 91,
    "value": 0.1561967146966033,
    "value_display": "15.6%",
    "weight": 0.125,
-   "median_display": "8.0%",
+   "median_display": "8.1%",
    "best": false,
    "badge": {
     "good": true,
     "text": "현금 유입",
     "hint": ""
    },
-   "comment": "90점, 섹터 안에서 상위권이에요. 이 종목 15.6%, 섹터 중앙값 8.0%."
+   "comment": "91점, 섹터 안에서 상위권이에요. 이 종목 15.6%, 섹터 중앙값 8.1%."
   }
  ],
  "card": "cards/017670.png",
- "sector_mean": 55.0
+ "sector_mean": 54.5
 }

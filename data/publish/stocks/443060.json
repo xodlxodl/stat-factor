@@ -2,141 +2,142 @@
  "code": "443060",
  "name": "HD현대마린솔루션",
  "sector": "산업재",
+ "industry": "자본재",
  "date_display": "2026.11.30",
- "score": 66.88,
- "score_display": "66.9",
- "rank_all": 34,
- "rank_sector": 4,
- "rank_all_display": "전체 200종목 중 34위",
- "rank_sector_display": "섹터 20종목 중 4위",
+ "score": 56.74,
+ "score_display": "56.7",
+ "rank_all": 79,
+ "rank_sector": 16,
+ "rank_all_display": "전체 200종목 중 79위",
+ "rank_sector_display": "섹터 48종목 중 16위",
  "close_display": "189,900원",
  "mktcap_display": "8.5조원",
- "strength_text": "강점: ROE, 순차입금/영업이익, 영업현금흐름/총자산",
- "n_sector": 20,
+ "strength_text": "강점: ROE, 영업현금흐름/총자산, 순차입금/영업이익",
+ "n_sector": 48,
  "n_factors": 8,
- "weakness_text": "약점: 영업이익 증가율",
+ "weakness_text": "약점: 이익수익률(E/P), 영업이익 증가율",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 100,
+   "score": 94,
    "value": 0.3483498440446769,
    "value_display": "34.8%",
    "weight": 0.125,
-   "median_display": "8.6%",
+   "median_display": "10.3%",
    "best": true,
    "badge": {
     "good": true,
     "text": "양호",
     "hint": "15%↑"
    },
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 34.8%, 섹터 중앙값 8.6%."
+   "comment": "94점, 섹터 안에서 상위권이에요. 이 종목 34.8%, 섹터 중앙값 10.3%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 30,
+   "score": 29,
    "value": 0.0220362785896619,
    "value_display": "전년 대비 +2%",
    "weight": 0.125,
-   "median_display": "+23%",
+   "median_display": "+24%",
    "best": false,
    "badge": {
     "good": false,
     "text": "소폭 증가",
     "hint": "+10%↑"
    },
-   "comment": "30점, 섹터 안에서 하위권이에요. 이 종목 +2%, 섹터 중앙값 +23%."
+   "comment": "29점, 섹터 안에서 하위권이에요. 이 종목 +2%, 섹터 중앙값 +24%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 55,
+   "score": 29,
    "value": 0.0337388573937201,
    "value_display": "3.4%",
    "weight": 0.125,
-   "median_display": "2.9%",
+   "median_display": "6.4%",
    "best": false,
    "badge": {
     "good": false,
-    "text": "섹터 평균 수준",
+    "text": "섹터 대비 고평가",
     "hint": "PER 29.6배"
    },
-   "comment": "55점, 섹터 안에서 중간 정도예요. 이 종목 3.4%, 섹터 중앙값 2.9%."
+   "comment": "29점, 섹터 안에서 하위권이에요. 이 종목 3.4%, 섹터 중앙값 6.4%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 100,
+   "score": 88,
    "value": -1.3473325360500812,
    "value_display": "순현금",
    "weight": 0.125,
-   "median_display": "2.3배",
-   "best": true,
+   "median_display": "순현금",
+   "best": false,
    "badge": {
     "good": true,
     "text": "순현금",
     "hint": ""
    },
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 순현금, 섹터 중앙값 2.3배."
+   "comment": "88점, 섹터 안에서 상위권이에요. 이 종목 순현금, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 55,
+   "score": 47,
    "value": 0.0372482515435695,
    "value_display": "하루 3.7%",
    "weight": 0.125,
-   "median_display": "3.8%",
+   "median_display": "3.7%",
    "best": false,
    "badge": null,
-   "comment": "55점, 섹터 안에서 중간 정도예요. 이 종목 3.7%, 섹터 중앙값 3.8%."
+   "comment": "47점, 섹터 안에서 중간 정도예요. 이 종목 3.7%, 섹터 중앙값 3.7%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 50,
+   "score": 31,
    "value": -0.1407239819004525,
    "value_display": "-14.1%",
    "weight": 0.125,
-   "median_display": "-17.6%",
+   "median_display": "-26.4%",
    "best": false,
    "badge": null,
-   "comment": "50점, 섹터 안에서 중간 정도예요. 이 종목 -14.1%, 섹터 중앙값 -17.6%."
+   "comment": "31점, 섹터 안에서 하위권이에요. 이 종목 -14.1%, 섹터 중앙값 -26.4%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 45,
+   "score": 43,
    "value": -0.0001544367219505,
    "value_display": "시총의 -0.02%",
    "weight": 0.125,
-   "median_display": "+0.12%",
+   "median_display": "+0.05%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "45점, 섹터 안에서 중간 정도예요. 이 종목 -0.02%, 섹터 중앙값 +0.12%."
+   "comment": "43점, 섹터 안에서 중간 정도예요. 이 종목 -0.02%, 섹터 중앙값 +0.05%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 100,
+   "score": 94,
    "value": 0.2021313871199606,
    "value_display": "20.2%",
    "weight": 0.125,
-   "median_display": "3.1%",
+   "median_display": "5.9%",
    "best": true,
    "badge": {
     "good": true,
     "text": "현금 유입",
     "hint": ""
    },
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 20.2%, 섹터 중앙값 3.1%."
+   "comment": "94점, 섹터 안에서 상위권이에요. 이 종목 20.2%, 섹터 중앙값 5.9%."
   }
  ],
  "card": "cards/443060.png",
- "sector_mean": 52.5
+ "sector_mean": 51.3
 }

@@ -56,7 +56,7 @@ def stock_card(s, path):
     d = ImageDraw.Draw(img)
     scored = s["score"] is not None
     # 주황 머리: 섹터, 이름, 섹터 안 순위
-    top_block(d, f"{s['sector']} 섹터", s["date_display"], 292)
+    top_block(d, f"{s['sector']} · {s['industry']}", s["date_display"], 292)
     rank_w = 0
     if scored:
         unit = text(d, (W - M, 206), "위", 48, ON, BLACK, anchor="rs")
