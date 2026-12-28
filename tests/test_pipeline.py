@@ -136,10 +136,10 @@ def test_app_page():
         html = at.get("iframe")[0].proto.srcdoc
         data = json.loads(re.search(r'id="data">(.*?)</script>', html, re.S).group(1))
         assert data["code"] == expected
+        assert html.count("data:font/woff2;base64,") == 3 and "url(fonts/" not in html
     assert len(data["stocks"]) == len(data["index"]["stocks"]) >= 190
     for s in data["stocks"]:
         assert [f["key"] for f in s["factors"]] == list(data["index"]["factor_guide"])
-        assert (REPO / "app" / "static" / s["card"]).exists()              # 내려받기 버튼이 가리키는 파일
 
 
 def test_badge():

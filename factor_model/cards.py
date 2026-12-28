@@ -1,6 +1,6 @@
 """카드뉴스 PNG (1080×1350): 종목 카드와 섹터 카드
 
-publish.py가 만든 JSON 내용만 그리고, 앱 화면(app/page.html)과 같은 모양을 쓴다.
+publish.py가 만든 JSON 내용만 그린다. 앱에서 내려받는 이미지는 app/page.html이 따로 그린다.
 글꼴은 fonts/의 Noto Sans KR과 Geist(OFL)를 쓰므로 실행 환경에 한글 글꼴이 없어도 된다.
 """
 from functools import lru_cache

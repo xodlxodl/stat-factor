@@ -10,7 +10,7 @@ GitHub Actions(평일 18:00 KST) → data/ 커밋 → Streamlit 앱이 data/publ
 | --- | --- |
 | `collect/` | 수집. `daily.py` 증분 수집, `sources.py` 자료원 접속, `store.py` Parquet 저장, `materialize.py` 계산용 CSV 변환, `check.py` 접속 점검, `migrate.py` 최초 변환(1회용), `collect_factor_data_2016.py` 기존 전체 수집기 |
 | `factor_model/` | 계산. `monthly.py` 월간 실행, `score_equal_weight.py` 1/8 점수, `shadow/` v3 그림자 기록, `publish.py`·`cards.py` JSON과 PNG, 나머지는 학습·평가 스크립트([설명](factor_model/README.md)) |
-| `app/` | Streamlit 앱. 커밋된 JSON과 PNG만 읽고 계산하지 않는다. 화면은 `page.html`, `static`은 카드 내려받기용 `data/publish` 링크 |
+| `app/` | Streamlit 앱. 커밋된 JSON만 읽고 계산하지 않는다. 화면과 내려받는 카드 이미지는 `page.html`이 그리고, `fonts/`는 Spoqa Han Sans Neo(OFL) |
 | `data/` | 연도별 Parquet, `state.json`(자료별 마지막 날짜), `shadow/`(그림자 기록), `publish/`(앱용 최신 자료) |
 
 운영 점수와 앱의 섹터는 **WICS 대분류 10개**이고, 종목별 대분류·중분류는 `data/wics.csv`에 있다. 공식 사이트(wiseindex.com)가 해외 접속을 끊어 자동으로 받지 못하므로, 코스피200에 새 종목이 들어오면(보통 6월·12월) 이 파일에 추가한다. 빠진 종목은 임시로 배정되고 Actions에 경고가 뜬다. 학습과 v3 그림자 기록은 기존 코스피200 섹터를 그대로 쓴다.

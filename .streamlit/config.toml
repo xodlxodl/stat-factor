@@ -1,8 +1,5 @@
-[server]
-enableStaticServing = true
-
 [theme]
-primaryColor = "#ff4f00"
+primaryColor = "#1b365d"
 
 [client]
 toolbarMode = "minimal"
