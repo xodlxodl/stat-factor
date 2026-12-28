@@ -1,68 +1,69 @@
 {
  "code": "034220",
  "name": "LG디스플레이",
- "sector": "정보기술",
+ "sector": "IT",
+ "industry": "디스플레이",
  "date_display": "2026.11.30",
- "score": 48.41,
- "score_display": "48.4",
- "rank_all": 123,
- "rank_sector": 9,
- "rank_all_display": "전체 200종목 중 123위",
- "rank_sector_display": "섹터 16종목 중 9위",
+ "score": 50.59,
+ "score_display": "50.6",
+ "rank_all": 114,
+ "rank_sector": 12,
+ "rank_all_display": "전체 200종목 중 114위",
+ "rank_sector_display": "섹터 21종목 중 12위",
  "close_display": "6,950원",
  "mktcap_display": "3.5조원",
- "strength_text": "강점: 60일 변동성, 순차입금/영업이익, 3개월 수익률",
- "n_sector": 16,
+ "strength_text": "강점: 60일 변동성, 순차입금/영업이익, 영업현금흐름/총자산",
+ "n_sector": 21,
  "n_factors": 8,
- "weakness_text": "약점: 이익수익률(E/P), ROE, 영업이익 증가율",
+ "weakness_text": "약점: 이익수익률(E/P), 영업이익 증가율, 외국인 순매수(20일)",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 6,
+   "score": 24,
    "value": -0.0902261509890199,
    "value_display": "-9.0%",
    "weight": 0.125,
-   "median_display": "11.7%",
+   "median_display": "7.0%",
    "best": false,
    "badge": {
     "good": false,
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "6점, 섹터 안에서 하위권이에요. 이 종목 -9.0%, 섹터 중앙값 11.7%."
+   "comment": "24점, 섹터 안에서 하위권이에요. 이 종목 -9.0%, 섹터 중앙값 7.0%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 13,
+   "score": 19,
    "value": -0.4186856348758923,
    "value_display": "전년 대비 -42%",
    "weight": 0.125,
-   "median_display": "+14%",
+   "median_display": "+15%",
    "best": false,
    "badge": {
     "good": false,
     "text": "감소",
     "hint": "+10%↑"
    },
-   "comment": "13점, 섹터 안에서 하위권이에요. 이 종목 -42%, 섹터 중앙값 +14%."
+   "comment": "19점, 섹터 안에서 하위권이에요. 이 종목 -42%, 섹터 중앙값 +15%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 6,
+   "score": 10,
    "value": -0.1682595683453237,
    "value_display": "-16.8%",
    "weight": 0.125,
-   "median_display": "4.3%",
+   "median_display": "2.2%",
    "best": false,
    "badge": {
     "good": false,
     "text": "적자",
     "hint": ""
    },
-   "comment": "6점, 섹터 안에서 하위권이에요. 이 종목 -16.8%, 섹터 중앙값 4.3%."
+   "comment": "10점, 섹터 안에서 하위권이에요. 이 종목 -16.8%, 섹터 중앙값 2.2%."
   },
   {
    "key": "netdebt_ebitda",
@@ -87,56 +88,56 @@
    "value": 0.0236449880153459,
    "value_display": "하루 2.4%",
    "weight": 0.125,
-   "median_display": "5.3%",
+   "median_display": "5.2%",
    "best": true,
    "badge": null,
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 2.4%, 섹터 중앙값 5.3%."
+   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 2.4%, 섹터 중앙값 5.2%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 81,
+   "score": 71,
    "value": -0.2775467775467776,
    "value_display": "-27.8%",
    "weight": 0.125,
-   "median_display": "-23.4%",
+   "median_display": "-25.1%",
    "best": false,
    "badge": null,
-   "comment": "81점, 섹터 안에서 상위권이에요. 이 종목 -27.8%, 섹터 중앙값 -23.4%."
+   "comment": "71점, 섹터 안에서 상위권이에요. 이 종목 -27.8%, 섹터 중앙값 -25.1%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 31,
+   "score": 24,
    "value": -0.0063022076532374,
    "value_display": "시총의 -0.63%",
    "weight": 0.125,
-   "median_display": "-0.14%",
+   "median_display": "-0.13%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "31점, 섹터 안에서 하위권이에요. 이 종목 -0.63%, 섹터 중앙값 -0.14%."
+   "comment": "24점, 섹터 안에서 하위권이에요. 이 종목 -0.63%, 섹터 중앙값 -0.13%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 69,
+   "score": 76,
    "value": 0.1375146355290872,
    "value_display": "13.8%",
    "weight": 0.125,
-   "median_display": "11.0%",
+   "median_display": "6.9%",
    "best": false,
    "badge": {
     "good": true,
     "text": "현금 유입",
     "hint": ""
    },
-   "comment": "69점, 섹터 안에서 중간 정도예요. 이 종목 13.8%, 섹터 중앙값 11.0%."
+   "comment": "76점, 섹터 안에서 상위권이에요. 이 종목 13.8%, 섹터 중앙값 6.9%."
   }
  ],
  "card": "cards/034220.png",
- "sector_mean": 53.1
+ "sector_mean": 52.4
 }

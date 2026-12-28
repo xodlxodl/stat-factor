@@ -32,7 +32,8 @@ def main():
     g["sector"], g["industry"], missing = wics.assign(g["code"], g["sector"])
     if missing:
         print("WICS 분류가 없어 임시로 배정한 종목(data/wics.csv에 추가 필요):", ", ".join(missing), file=sys.stderr)
-    g.loc[g["sector"] == wics.FIN, sorted(NONFIN_ONLY)] = np.nan
+    for c in NONFIN_ONLY:                                 # 금융 여부도 WICS로 가린다(예: 카카오페이는 IT)
+        g[c] = g[f"{c}_all"].where(g["sector"] != wics.FIN)
 
     for f in FACTORS:
         higher = HIGHER_BETTER[f]

@@ -2,24 +2,25 @@
  "code": "323410",
  "name": "카카오뱅크",
  "sector": "금융",
+ "industry": "은행",
  "date_display": "2026.11.30",
- "score": 46.38,
- "score_display": "46.4",
- "rank_all": 134,
+ "score": 44.78,
+ "score_display": "44.8",
+ "rank_all": 142,
  "rank_sector": 16,
- "rank_all_display": "전체 200종목 중 134위",
- "rank_sector_display": "섹터 22종목 중 16위",
+ "rank_all_display": "전체 200종목 중 142위",
+ "rank_sector_display": "섹터 21종목 중 16위",
  "close_display": "22,600원",
  "mktcap_display": "10.8조원",
  "strength_text": "강점: 60일 변동성, 외국인 순매수(20일)",
- "n_sector": 22,
+ "n_sector": 21,
  "n_factors": 5,
- "weakness_text": "약점: 3개월 수익률, 이익수익률(E/P)",
+ "weakness_text": "약점: 이익수익률(E/P), 3개월 수익률",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 46,
+   "score": 43,
    "value": 0.085377172008967,
    "value_display": "8.5%",
    "weight": 0.125,
@@ -30,7 +31,7 @@
     "text": "기준 미달",
     "hint": "10%↑"
    },
-   "comment": "46점, 섹터 안에서 중간 정도예요. 이 종목 8.5%, 섹터 중앙값 9.4%."
+   "comment": "43점, 섹터 안에서 중간 정도예요. 이 종목 8.5%, 섹터 중앙값 9.4%."
   },
   {
    "key": "op_growth",
@@ -47,18 +48,18 @@
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 9,
+   "score": 5,
    "value": 0.0533240439466701,
    "value_display": "5.3%",
    "weight": 0.125,
-   "median_display": "16.7%",
+   "median_display": "17.2%",
    "best": false,
    "badge": {
     "good": false,
     "text": "섹터 대비 고평가",
     "hint": "PER 18.8배"
    },
-   "comment": "9점, 섹터 안에서 하위권이에요. 이 종목 5.3%, 섹터 중앙값 16.7%."
+   "comment": "5점, 섹터 안에서 하위권이에요. 이 종목 5.3%, 섹터 중앙값 17.2%."
   },
   {
    "key": "netdebt_ebitda",
@@ -79,38 +80,38 @@
    "value": 0.0169283550639302,
    "value_display": "하루 1.7%",
    "weight": 0.125,
-   "median_display": "2.7%",
+   "median_display": "2.6%",
    "best": true,
    "badge": null,
-   "comment": "91점, 섹터 안에서 상위권이에요. 이 종목 1.7%, 섹터 중앙값 2.7%."
+   "comment": "91점, 섹터 안에서 상위권이에요. 이 종목 1.7%, 섹터 중앙값 2.6%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 9,
+   "score": 10,
    "value": 0.034324942791762,
    "value_display": "+3.4%",
    "weight": 0.125,
-   "median_display": "-14.3%",
+   "median_display": "-13.3%",
    "best": false,
    "badge": null,
-   "comment": "9점, 섹터 안에서 하위권이에요. 이 종목 +3.4%, 섹터 중앙값 -14.3%."
+   "comment": "10점, 섹터 안에서 하위권이에요. 이 종목 +3.4%, 섹터 중앙값 -13.3%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 77,
+   "score": 76,
    "value": 0.0013467464117543,
    "value_display": "시총의 +0.13%",
    "weight": 0.125,
-   "median_display": "-0.15%",
+   "median_display": "-0.16%",
    "best": false,
    "badge": {
     "good": true,
     "text": "순매수",
     "hint": ""
    },
-   "comment": "77점, 섹터 안에서 상위권이에요. 이 종목 +0.13%, 섹터 중앙값 -0.15%."
+   "comment": "76점, 섹터 안에서 상위권이에요. 이 종목 +0.13%, 섹터 중앙값 -0.16%."
   },
   {
    "key": "ocf_assets",
@@ -126,5 +127,5 @@
   }
  ],
  "card": "cards/323410.png",
- "sector_mean": 52.2
+ "sector_mean": 52.3
 }

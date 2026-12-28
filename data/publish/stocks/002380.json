@@ -1,52 +1,53 @@
 {
  "code": "002380",
  "name": "KCC",
- "sector": "건설",
+ "sector": "산업재",
+ "industry": "자본재",
  "date_display": "2026.11.30",
- "score": 65.0,
- "score_display": "65.0",
- "rank_all": 38,
- "rank_sector": 2,
- "rank_all_display": "전체 200종목 중 38위",
- "rank_sector_display": "섹터 10종목 중 2위",
+ "score": 58.66,
+ "score_display": "58.7",
+ "rank_all": 68,
+ "rank_sector": 13,
+ "rank_all_display": "전체 200종목 중 68위",
+ "rank_sector_display": "섹터 48종목 중 13위",
  "close_display": "367,500원",
  "mktcap_display": "3.2조원",
- "strength_text": "강점: ROE, 이익수익률(E/P), 60일 변동성",
- "n_sector": 10,
+ "strength_text": "강점: 이익수익률(E/P), 순차입금/영업이익, 60일 변동성",
+ "n_sector": 48,
  "n_factors": 8,
  "weakness_text": "약점: 영업이익 증가율",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 100,
+   "score": 73,
    "value": 0.2018283952814127,
    "value_display": "20.2%",
    "weight": 0.125,
-   "median_display": "6.7%",
-   "best": true,
+   "median_display": "10.3%",
+   "best": false,
    "badge": {
     "good": true,
     "text": "양호",
     "hint": "15%↑"
    },
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 20.2%, 섹터 중앙값 6.7%."
+   "comment": "73점, 섹터 안에서 상위권이에요. 이 종목 20.2%, 섹터 중앙값 10.3%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 30,
+   "score": 10,
    "value": -0.2737987803825485,
    "value_display": "전년 대비 -27%",
    "weight": 0.125,
-   "median_display": "+3%",
+   "median_display": "+24%",
    "best": false,
    "badge": {
     "good": false,
     "text": "감소",
     "hint": "+10%↑"
    },
-   "comment": "30점, 섹터 안에서 하위권이에요. 이 종목 -27%, 섹터 중앙값 +3%."
+   "comment": "10점, 섹터 안에서 하위권이에요. 이 종목 -27%, 섹터 중앙값 +24%."
   },
   {
    "key": "ep",
@@ -55,19 +56,19 @@
    "value": 0.5253888116729666,
    "value_display": "52.5%",
    "weight": 0.125,
-   "median_display": "6.2%",
+   "median_display": "6.4%",
    "best": true,
    "badge": {
     "good": true,
     "text": "섹터 대비 저평가",
     "hint": "PER 1.9배"
    },
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 52.5%, 섹터 중앙값 6.2%."
+   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 52.5%, 섹터 중앙값 6.4%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 70,
+   "score": 81,
    "value": -1.112672308551801,
    "value_display": "순현금",
    "weight": 0.125,
@@ -78,36 +79,36 @@
     "text": "순현금",
     "hint": ""
    },
-   "comment": "70점, 섹터 안에서 상위권이에요. 이 종목 순현금, 섹터 중앙값 순현금."
+   "comment": "81점, 섹터 안에서 상위권이에요. 이 종목 순현금, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 80,
+   "score": 78,
    "value": 0.0281121382258655,
    "value_display": "하루 2.8%",
    "weight": 0.125,
-   "median_display": "3.6%",
+   "median_display": "3.7%",
    "best": false,
    "badge": null,
-   "comment": "80점, 섹터 안에서 상위권이에요. 이 종목 2.8%, 섹터 중앙값 3.6%."
+   "comment": "78점, 섹터 안에서 상위권이에요. 이 종목 2.8%, 섹터 중앙값 3.7%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 40,
+   "score": 45,
    "value": -0.2238648363252375,
    "value_display": "-22.4%",
    "weight": 0.125,
-   "median_display": "-26.0%",
+   "median_display": "-26.4%",
    "best": false,
    "badge": null,
-   "comment": "40점, 섹터 안에서 중간 정도예요. 이 종목 -22.4%, 섹터 중앙값 -26.0%."
+   "comment": "45점, 섹터 안에서 중간 정도예요. 이 종목 -22.4%, 섹터 중앙값 -26.4%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 50,
+   "score": 47,
    "value": -5.8465001027521774e-05,
    "value_display": "시총의 -0.01%",
    "weight": 0.125,
@@ -118,25 +119,25 @@
     "text": "순매도",
     "hint": ""
    },
-   "comment": "50점, 섹터 안에서 중간 정도예요. 이 종목 -0.01%, 섹터 중앙값 +0.05%."
+   "comment": "47점, 섹터 안에서 중간 정도예요. 이 종목 -0.01%, 섹터 중앙값 +0.05%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 50,
+   "score": 35,
    "value": 0.0373095659505649,
    "value_display": "3.7%",
    "weight": 0.125,
-   "median_display": "3.7%",
+   "median_display": "5.9%",
    "best": false,
    "badge": {
     "good": true,
     "text": "현금 유입",
     "hint": ""
    },
-   "comment": "50점, 섹터 안에서 중간 정도예요. 이 종목 3.7%, 섹터 중앙값 3.7%."
+   "comment": "35점, 섹터 안에서 하위권이에요. 이 종목 3.7%, 섹터 중앙값 5.9%."
   }
  ],
  "card": "cards/002380.png",
- "sector_mean": 55.0
+ "sector_mean": 51.3
 }

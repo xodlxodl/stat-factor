@@ -1,84 +1,85 @@
 {
  "code": "035250",
  "name": "강원랜드",
- "sector": "경기소비재",
+ "sector": "경기관련소비재",
+ "industry": "호텔, 레스토랑, 레저등",
  "date_display": "2026.11.30",
- "score": 46.5,
+ "score": 46.51,
  "score_display": "46.5",
- "rank_all": 132,
- "rank_sector": 15,
- "rank_all_display": "전체 200종목 중 132위",
- "rank_sector_display": "섹터 25종목 중 15위",
+ "rank_all": 133,
+ "rank_sector": 22,
+ "rank_all_display": "전체 200종목 중 133위",
+ "rank_sector_display": "섹터 32종목 중 22위",
  "close_display": "13,760원",
  "mktcap_display": "2.9조원",
  "strength_text": "강점: 60일 변동성",
- "n_sector": 25,
+ "n_sector": 32,
  "n_factors": 8,
  "weakness_text": "약점: 영업이익 증가율, 영업현금흐름/총자산, 3개월 수익률",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 40,
+   "score": 44,
    "value": 0.0551247303026734,
    "value_display": "5.5%",
    "weight": 0.125,
-   "median_display": "6.8%",
+   "median_display": "6.7%",
    "best": false,
    "badge": {
     "good": false,
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "40점, 섹터 안에서 중간 정도예요. 이 종목 5.5%, 섹터 중앙값 6.8%."
+   "comment": "44점, 섹터 안에서 중간 정도예요. 이 종목 5.5%, 섹터 중앙값 6.7%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 20,
+   "score": 16,
    "value": -0.1793115191849064,
    "value_display": "전년 대비 -18%",
    "weight": 0.125,
-   "median_display": "+7%",
+   "median_display": "+20%",
    "best": false,
    "badge": {
     "good": false,
     "text": "감소",
     "hint": "+10%↑"
    },
-   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 -18%, 섹터 중앙값 +7%."
+   "comment": "16점, 섹터 안에서 하위권이에요. 이 종목 -18%, 섹터 중앙값 +20%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 28,
+   "score": 44,
    "value": 0.0730947281381837,
    "value_display": "7.3%",
    "weight": 0.125,
-   "median_display": "12.8%",
+   "median_display": "9.0%",
    "best": false,
    "badge": {
     "good": false,
-    "text": "섹터 대비 고평가",
+    "text": "섹터 평균 수준",
     "hint": "PER 13.7배"
    },
-   "comment": "28점, 섹터 안에서 하위권이에요. 이 종목 7.3%, 섹터 중앙값 12.8%."
+   "comment": "44점, 섹터 안에서 중간 정도예요. 이 종목 7.3%, 섹터 중앙값 9.0%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 68,
+   "score": 59,
    "value": -0.517224906299716,
    "value_display": "순현금",
    "weight": 0.125,
-   "median_display": "1.0배",
+   "median_display": "순현금",
    "best": false,
    "badge": {
     "good": true,
     "text": "순현금",
     "hint": ""
    },
-   "comment": "68점, 섹터 안에서 중간 정도예요. 이 종목 순현금, 섹터 중앙값 1.0배."
+   "comment": "59점, 섹터 안에서 중간 정도예요. 이 종목 순현금, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
@@ -95,48 +96,48 @@
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 28,
+   "score": 22,
    "value": -0.0696416497633536,
    "value_display": "-7.0%",
    "weight": 0.125,
-   "median_display": "-13.8%",
+   "median_display": "-14.8%",
    "best": false,
    "badge": null,
-   "comment": "28점, 섹터 안에서 하위권이에요. 이 종목 -7.0%, 섹터 중앙값 -13.8%."
+   "comment": "22점, 섹터 안에서 하위권이에요. 이 종목 -7.0%, 섹터 중앙값 -14.8%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 64,
+   "score": 69,
    "value": -0.0018905983229389,
    "value_display": "시총의 -0.19%",
    "weight": 0.125,
-   "median_display": "-0.23%",
+   "median_display": "-0.29%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "64점, 섹터 안에서 중간 정도예요. 이 종목 -0.19%, 섹터 중앙값 -0.23%."
+   "comment": "69점, 섹터 안에서 중간 정도예요. 이 종목 -0.19%, 섹터 중앙값 -0.29%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 24,
+   "score": 19,
    "value": 0.0453686620386945,
    "value_display": "4.5%",
    "weight": 0.125,
-   "median_display": "7.5%",
+   "median_display": "7.3%",
    "best": false,
    "badge": {
     "good": true,
     "text": "현금 유입",
     "hint": ""
    },
-   "comment": "24점, 섹터 안에서 하위권이에요. 이 종목 4.5%, 섹터 중앙값 7.5%."
+   "comment": "19점, 섹터 안에서 하위권이에요. 이 종목 4.5%, 섹터 중앙값 7.3%."
   }
  ],
  "card": "cards/035250.png",
- "sector_mean": 52.0
+ "sector_mean": 51.6
 }

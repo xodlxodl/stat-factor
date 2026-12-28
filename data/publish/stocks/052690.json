@@ -1,18 +1,19 @@
 {
  "code": "052690",
  "name": "한전기술",
- "sector": "건설",
+ "sector": "유틸리티",
+ "industry": "유틸리티",
  "date_display": "2026.11.30",
- "score": 41.25,
- "score_display": "41.2",
- "rank_all": 158,
- "rank_sector": 10,
- "rank_all_display": "전체 200종목 중 158위",
- "rank_sector_display": "섹터 10종목 중 10위",
+ "score": 52.5,
+ "score_display": "52.5",
+ "rank_all": 98,
+ "rank_sector": 5,
+ "rank_all_display": "전체 200종목 중 98위",
+ "rank_sector_display": "섹터 5종목 중 5위",
  "close_display": "68,700원",
  "mktcap_display": "2.6조원",
- "strength_text": "강점: 3개월 수익률, 외국인 순매수(20일)",
- "n_sector": 10,
+ "strength_text": "강점: 3개월 수익률, 외국인 순매수(20일), 영업이익 증가율",
+ "n_sector": 5,
  "n_factors": 8,
  "weakness_text": "약점: 영업현금흐름/총자산, 60일 변동성, 이익수익률(E/P)",
  "factors": [
@@ -23,30 +24,30 @@
    "value": 0.0391987614192193,
    "value_display": "3.9%",
    "weight": 0.125,
-   "median_display": "6.7%",
+   "median_display": "6.9%",
    "best": false,
    "badge": {
     "good": false,
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 3.9%, 섹터 중앙값 6.7%."
+   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 3.9%, 섹터 중앙값 6.9%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 40,
+   "score": 80,
    "value": -0.1149394006712963,
    "value_display": "전년 대비 -11%",
    "weight": 0.125,
-   "median_display": "+3%",
+   "median_display": "-71%",
    "best": false,
    "badge": {
     "good": false,
     "text": "감소",
     "hint": "+10%↑"
    },
-   "comment": "40점, 섹터 안에서 중간 정도예요. 이 종목 -11%, 섹터 중앙값 +3%."
+   "comment": "80점, 섹터 안에서 상위권이에요. 이 종목 -11%, 섹터 중앙값 -71%."
   },
   {
    "key": "ep",
@@ -55,19 +56,19 @@
    "value": 0.0090170591001152,
    "value_display": "0.9%",
    "weight": 0.125,
-   "median_display": "6.2%",
+   "median_display": "22.6%",
    "best": false,
    "badge": {
     "good": false,
     "text": "섹터 대비 고평가",
     "hint": "PER 110.9배"
    },
-   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 0.9%, 섹터 중앙값 6.2%."
+   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 0.9%, 섹터 중앙값 22.6%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 40,
+   "score": 60,
    "value": -0.4296592991936932,
    "value_display": "순현금",
    "weight": 0.125,
@@ -78,7 +79,7 @@
     "text": "순현금",
     "hint": ""
    },
-   "comment": "40점, 섹터 안에서 중간 정도예요. 이 종목 순현금, 섹터 중앙값 순현금."
+   "comment": "60점, 섹터 안에서 중간 정도예요. 이 종목 순현금, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
@@ -87,10 +88,10 @@
    "value": 0.048953828710864,
    "value_display": "하루 4.9%",
    "weight": 0.125,
-   "median_display": "3.6%",
+   "median_display": "2.1%",
    "best": false,
    "badge": null,
-   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 4.9%, 섹터 중앙값 3.6%."
+   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 4.9%, 섹터 중앙값 2.1%."
   },
   {
    "key": "ret3m",
@@ -99,44 +100,44 @@
    "value": -0.4387254901960784,
    "value_display": "-43.9%",
    "weight": 0.125,
-   "median_display": "-26.0%",
+   "median_display": "-18.1%",
    "best": true,
    "badge": null,
-   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 -43.9%, 섹터 중앙값 -26.0%."
+   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 -43.9%, 섹터 중앙값 -18.1%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 80,
+   "score": 100,
    "value": 0.004733081287604,
    "value_display": "시총의 +0.47%",
    "weight": 0.125,
-   "median_display": "+0.05%",
-   "best": false,
+   "median_display": "-0.09%",
+   "best": true,
    "badge": {
     "good": true,
     "text": "순매수",
     "hint": ""
    },
-   "comment": "80점, 섹터 안에서 상위권이에요. 이 종목 +0.47%, 섹터 중앙값 +0.05%."
+   "comment": "100점, 섹터 안에서 상위권이에요. 이 종목 +0.47%, 섹터 중앙값 -0.09%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 10,
+   "score": 20,
    "value": -0.0569957631973392,
    "value_display": "-5.7%",
    "weight": 0.125,
-   "median_display": "3.7%",
+   "median_display": "6.9%",
    "best": false,
    "badge": {
     "good": false,
     "text": "현금 유출",
     "hint": ""
    },
-   "comment": "10점, 섹터 안에서 하위권이에요. 이 종목 -5.7%, 섹터 중앙값 3.7%."
+   "comment": "20점, 섹터 안에서 하위권이에요. 이 종목 -5.7%, 섹터 중앙값 6.9%."
   }
  ],
  "card": "cards/052690.png",
- "sector_mean": 55.0
+ "sector_mean": 60.0
 }

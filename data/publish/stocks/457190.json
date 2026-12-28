@@ -1,80 +1,81 @@
 {
  "code": "457190",
  "name": "이수스페셜티케미컬",
- "sector": "에너지/화학",
+ "sector": "소재",
+ "industry": "소재",
  "date_display": "2026.11.30",
- "score": 22.18,
- "score_display": "22.2",
- "rank_all": 196,
- "rank_sector": 26,
- "rank_all_display": "전체 200종목 중 196위",
- "rank_sector_display": "섹터 28종목 중 26위",
+ "score": 25.85,
+ "score_display": "25.9",
+ "rank_all": 195,
+ "rank_sector": 27,
+ "rank_all_display": "전체 200종목 중 195위",
+ "rank_sector_display": "섹터 29종목 중 27위",
  "close_display": "89,700원",
  "mktcap_display": "2.7조원",
  "strength_text": "강점: 섹터 상위 30%에 드는 팩터 없음",
- "n_sector": 28,
+ "n_sector": 29,
  "n_factors": 8,
  "weakness_text": "약점: 3개월 수익률, 60일 변동성, 영업이익 증가율",
  "factors": [
   {
    "key": "roe",
    "label": "ROE",
-   "score": 43,
+   "score": 59,
    "value": 0.0343962109647059,
    "value_display": "3.4%",
    "weight": 0.125,
-   "median_display": "5.9%",
+   "median_display": "3.3%",
    "best": false,
    "badge": {
     "good": false,
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "43점, 섹터 안에서 중간 정도예요. 이 종목 3.4%, 섹터 중앙값 5.9%."
+   "comment": "59점, 섹터 안에서 중간 정도예요. 이 종목 3.4%, 섹터 중앙값 3.3%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 4,
+   "score": 3,
    "value": -2.073396118328748,
    "value_display": "전년 대비 -207%",
    "weight": 0.125,
-   "median_display": "+41%",
+   "median_display": "+5%",
    "best": false,
    "badge": {
     "good": false,
     "text": "감소",
     "hint": "+10%↑"
    },
-   "comment": "4점, 섹터 안에서 하위권이에요. 이 종목 -207%, 섹터 중앙값 +41%."
+   "comment": "3점, 섹터 안에서 하위권이에요. 이 종목 -207%, 섹터 중앙값 +5%."
   },
   {
    "key": "ep",
    "label": "이익수익률(E/P)",
-   "score": 25,
+   "score": 28,
    "value": 0.0016751496868839,
    "value_display": "0.2%",
    "weight": 0.125,
-   "median_display": "9.1%",
+   "median_display": "3.5%",
    "best": false,
    "badge": {
     "good": false,
     "text": "섹터 대비 고평가",
     "hint": "PER 597.0배"
    },
-   "comment": "25점, 섹터 안에서 하위권이에요. 이 종목 0.2%, 섹터 중앙값 9.1%."
+   "comment": "28점, 섹터 안에서 하위권이에요. 이 종목 0.2%, 섹터 중앙값 3.5%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 57,
+   "score": 62,
    "value": 0.8244189693210733,
    "value_display": "0.8배",
    "weight": 0.125,
-   "median_display": "0.9배",
+   "median_display": "1.1배",
    "best": true,
    "badge": null,
-   "comment": "57점, 섹터 안에서 중간 정도예요. 이 종목 0.8배, 섹터 중앙값 0.9배."
+   "comment": "62점, 섹터 안에서 중간 정도예요. 이 종목 0.8배, 섹터 중앙값 1.1배."
   },
   {
    "key": "vol60",
@@ -83,10 +84,10 @@
    "value": 0.0590099255470148,
    "value_display": "하루 5.9%",
    "weight": 0.125,
-   "median_display": "3.8%",
+   "median_display": "3.3%",
    "best": false,
    "badge": null,
-   "comment": "3점, 섹터 안에서 하위권이에요. 이 종목 5.9%, 섹터 중앙값 3.8%."
+   "comment": "3점, 섹터 안에서 하위권이에요. 이 종목 5.9%, 섹터 중앙값 3.3%."
   },
   {
    "key": "ret3m",
@@ -95,44 +96,44 @@
    "value": 0.3570347957639939,
    "value_display": "+35.7%",
    "weight": 0.125,
-   "median_display": "-22.9%",
+   "median_display": "-21.5%",
    "best": false,
    "badge": null,
-   "comment": "3점, 섹터 안에서 하위권이에요. 이 종목 +35.7%, 섹터 중앙값 -22.9%."
+   "comment": "3점, 섹터 안에서 하위권이에요. 이 종목 +35.7%, 섹터 중앙값 -21.5%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 24,
+   "score": 21,
    "value": -0.0045608786317644,
    "value_display": "시총의 -0.46%",
    "weight": 0.125,
-   "median_display": "-0.10%",
+   "median_display": "-0.07%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "24점, 섹터 안에서 하위권이에요. 이 종목 -0.46%, 섹터 중앙값 -0.10%."
+   "comment": "21점, 섹터 안에서 하위권이에요. 이 종목 -0.46%, 섹터 중앙값 -0.07%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 18,
+   "score": 28,
    "value": -0.011478239540625,
    "value_display": "-1.1%",
    "weight": 0.125,
-   "median_display": "4.4%",
+   "median_display": "3.5%",
    "best": false,
    "badge": {
     "good": false,
     "text": "현금 유출",
     "hint": ""
    },
-   "comment": "18점, 섹터 안에서 하위권이에요. 이 종목 -1.1%, 섹터 중앙값 4.4%."
+   "comment": "28점, 섹터 안에서 하위권이에요. 이 종목 -1.1%, 섹터 중앙값 3.5%."
   }
  ],
  "card": "cards/457190.png",
- "sector_mean": 52.2
+ "sector_mean": 51.7
 }

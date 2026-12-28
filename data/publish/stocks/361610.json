@@ -1,20 +1,21 @@
 {
  "code": "361610",
  "name": "SK아이이테크놀로지",
- "sector": "산업재",
+ "sector": "IT",
+ "industry": "전자와 전기제품",
  "date_display": "2026.11.30",
- "score": 29.06,
- "score_display": "29.1",
- "rank_all": 191,
- "rank_sector": 19,
- "rank_all_display": "전체 200종목 중 191위",
- "rank_sector_display": "섹터 20종목 중 19위",
+ "score": 32.14,
+ "score_display": "32.1",
+ "rank_all": 188,
+ "rank_sector": 20,
+ "rank_all_display": "전체 200종목 중 188위",
+ "rank_sector_display": "섹터 21종목 중 20위",
  "close_display": "11,320원",
  "mktcap_display": "9,258억원",
  "strength_text": "강점: 3개월 수익률",
- "n_sector": 20,
+ "n_sector": 21,
  "n_factors": 8,
- "weakness_text": "약점: 이익수익률(E/P), ROE, 순차입금/영업이익",
+ "weakness_text": "약점: 이익수익률(E/P), ROE, 영업현금흐름/총자산",
  "factors": [
   {
    "key": "roe",
@@ -23,30 +24,30 @@
    "value": -0.9441367604828188,
    "value_display": "-94.4%",
    "weight": 0.125,
-   "median_display": "8.6%",
+   "median_display": "7.0%",
    "best": false,
    "badge": {
     "good": false,
     "text": "기준 미달",
     "hint": "15%↑"
    },
-   "comment": "5점, 섹터 안에서 하위권이에요. 이 종목 -94.4%, 섹터 중앙값 8.6%."
+   "comment": "5점, 섹터 안에서 하위권이에요. 이 종목 -94.4%, 섹터 중앙값 7.0%."
   },
   {
    "key": "op_growth",
    "label": "영업이익 증가율",
-   "score": 50,
+   "score": 57,
    "value": 0.2207336833973125,
    "value_display": "전년 대비 +22%",
    "weight": 0.125,
-   "median_display": "+23%",
+   "median_display": "+15%",
    "best": false,
    "badge": {
     "good": true,
     "text": "성장 중",
     "hint": "+10%↑"
    },
-   "comment": "50점, 섹터 안에서 중간 정도예요. 이 종목 +22%, 섹터 중앙값 +23%."
+   "comment": "57점, 섹터 안에서 중간 정도예요. 이 종목 +22%, 섹터 중앙값 +15%."
   },
   {
    "key": "ep",
@@ -55,88 +56,88 @@
    "value": -1.7819872329646291,
    "value_display": "-178.2%",
    "weight": 0.125,
-   "median_display": "2.9%",
+   "median_display": "2.2%",
    "best": false,
    "badge": {
     "good": false,
     "text": "적자",
     "hint": ""
    },
-   "comment": "5점, 섹터 안에서 하위권이에요. 이 종목 -178.2%, 섹터 중앙값 2.9%."
+   "comment": "5점, 섹터 안에서 하위권이에요. 이 종목 -178.2%, 섹터 중앙값 2.2%."
   },
   {
    "key": "netdebt_ebitda",
    "label": "순차입금/영업이익",
-   "score": 8,
+   "score": 10,
    "value": null,
    "value_display": "영업적자",
    "weight": 0.125,
-   "median_display": "2.3배",
+   "median_display": "순현금",
    "best": false,
    "badge": {
     "good": false,
     "text": "영업적자",
     "hint": ""
    },
-   "comment": "8점, 섹터 안에서 하위권이에요. 이 종목 영업적자, 섹터 중앙값 2.3배."
+   "comment": "10점, 섹터 안에서 하위권이에요. 이 종목 영업적자, 섹터 중앙값 순현금."
   },
   {
    "key": "vol60",
    "label": "60일 변동성",
-   "score": 45,
+   "score": 62,
    "value": 0.0445786687395389,
    "value_display": "하루 4.5%",
    "weight": 0.125,
-   "median_display": "3.8%",
+   "median_display": "5.2%",
    "best": false,
    "badge": null,
-   "comment": "45점, 섹터 안에서 중간 정도예요. 이 종목 4.5%, 섹터 중앙값 3.8%."
+   "comment": "62점, 섹터 안에서 중간 정도예요. 이 종목 4.5%, 섹터 중앙값 5.2%."
   },
   {
    "key": "ret3m",
    "label": "3개월 수익률",
-   "score": 70,
+   "score": 76,
    "value": -0.3213429256594724,
    "value_display": "-32.1%",
    "weight": 0.125,
-   "median_display": "-17.6%",
+   "median_display": "-25.1%",
    "best": true,
    "badge": null,
-   "comment": "70점, 섹터 안에서 상위권이에요. 이 종목 -32.1%, 섹터 중앙값 -17.6%."
+   "comment": "76점, 섹터 안에서 상위권이에요. 이 종목 -32.1%, 섹터 중앙값 -25.1%."
   },
   {
    "key": "foreign20",
    "label": "외국인 순매수(20일)",
-   "score": 25,
+   "score": 33,
    "value": -0.002811640434773,
    "value_display": "시총의 -0.28%",
    "weight": 0.125,
-   "median_display": "+0.12%",
+   "median_display": "-0.13%",
    "best": false,
    "badge": {
     "good": false,
     "text": "순매도",
     "hint": ""
    },
-   "comment": "25점, 섹터 안에서 하위권이에요. 이 종목 -0.28%, 섹터 중앙값 +0.12%."
+   "comment": "33점, 섹터 안에서 하위권이에요. 이 종목 -0.28%, 섹터 중앙값 -0.13%."
   },
   {
    "key": "ocf_assets",
    "label": "영업현금흐름/총자산",
-   "score": 25,
+   "score": 10,
    "value": -0.0482124318355753,
    "value_display": "-4.8%",
    "weight": 0.125,
-   "median_display": "3.1%",
+   "median_display": "6.9%",
    "best": false,
    "badge": {
     "good": false,
     "text": "현금 유출",
     "hint": ""
    },
-   "comment": "25점, 섹터 안에서 하위권이에요. 이 종목 -4.8%, 섹터 중앙값 3.1%."
+   "comment": "10점, 섹터 안에서 하위권이에요. 이 종목 -4.8%, 섹터 중앙값 6.9%."
   }
  ],
  "card": "cards/361610.png",
- "sector_mean": 52.5
+ "sector_mean": 52.4
 }

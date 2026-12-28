@@ -184,4 +184,7 @@ def publish(date, operating, price_csv, out):
         "stocks": [{k: r[k] for k in ("code", "name", "sector", "industry", "score", "score_display", "rank_all", "rank_sector")} for r in recs]})
     shutil.rmtree(out, ignore_errors=True)
     tmp.rename(out)
+    todo = st.loc[st["industry"] == wics.UNKNOWN, "name"]
+    if len(todo):          # GitHub Actions 화면에 노란 경고로 뜬다
+        print("::warning::WICS 분류가 없어 임시로 배정한 종목이 있습니다. data/wics.csv에 추가하세요: " + ", ".join(todo))
     print(f"공개 자료: 종목 {len(recs)}개, 카드 {len(recs) + 1}장 → {out}")
