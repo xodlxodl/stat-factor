@@ -109,6 +109,35 @@ def sector_indexes(day):
     return SECTOR_INDEX
 
 
+# ------------------------------------------------------------------ WICS 업종 분류 (와이즈에프앤)
+WICS_URL = "http://www.wiseindex.com/Index/GetIndexComponets"      # 사이트가 https를 지원하지 않는다. 키는 쓰지 않는다
+WICS_MAJOR = {"G10": "에너지", "G15": "소재", "G20": "산업재", "G25": "경기관련소비재", "G30": "필수소비재",
+              "G35": "건강관리", "G40": "금융", "G45": "IT", "G50": "커뮤니케이션서비스", "G55": "유틸리티"}
+WICS_MIDDLE = ["G1010", "G1510", "G2010", "G2020", "G2030", "G2510", "G2520", "G2530", "G2550", "G2560", "G3010", "G3020",
+               "G3030", "G3510", "G3520", "G4010", "G4020", "G4030", "G4040", "G4050", "G4510", "G4520", "G4530", "G4535",
+               "G4540", "G5010", "G5020", "G5510"]
+
+
+def wics_members(code, day):
+    """분류 하나의 구성종목 행. 해당 종목이 없으면 빈 목록이다."""
+    def get():
+        r = requests.get(WICS_URL, params={"ceil_yn": 0, "dt": day, "sec_cd": code}, timeout=30)
+        r.raise_for_status()
+        return r.json().get("list") or []
+    time.sleep(0.5)
+    return retry(get)
+
+
+def wics(day):
+    """종목별 WICS 대분류·중분류."""
+    rows = [{"기준일": day, "종목코드": cfd.code6(r["CMP_CD"]), "대분류": WICS_MAJOR[mid[:3]],
+             "중분류코드": mid, "중분류": r["IDX_NM_KOR"].replace("WICS", "").strip()}
+            for mid in WICS_MIDDLE for r in wics_members(mid, day)]
+    if not rows:
+        raise RuntimeError(f"WICS 구성종목이 비어 있음({day})")
+    return pd.DataFrame(rows)
+
+
 def flows_by_day(day, codes):
     """하루치 전 종목 투자자별 순매수(원). 종목별로 부르지 않아 하루 5번 호출로 끝난다."""
     parts = {}
