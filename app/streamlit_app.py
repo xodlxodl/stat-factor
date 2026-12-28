@@ -18,7 +18,7 @@ FRAME = """<style>
 iframe{display:block}
 </style>"""
 
-st.set_page_config(page_title="코스피200 섹터별 종목 카드", page_icon="📊", layout="wide")
+st.set_page_config(page_title="코스피 200 STAT Factor Model", page_icon="📊", layout="wide")
 
 
 @st.cache_data
@@ -40,7 +40,7 @@ def main():
         st.info("아직 만들어진 자료가 없습니다. GitHub Actions의 daily 워크플로가 월간 계산을 끝내면 여기에 나타납니다.")
         return
     st.html(FRAME)
-    st.iframe(page(st.query_params.get("code", "")), height="content", alt="코스피200 섹터별 종목 카드")
+    st.iframe(page(st.query_params.get("code", "")), height="content", alt="코스피 200 STAT Factor Model")
 
 
 main()
