@@ -1,6 +1,6 @@
 {
  "dart": {
-  "checked_through": "20261226",
+  "checked_through": "20261229",
   "pending": {}
  },
  "datasets": {
@@ -11,30 +11,30 @@
    "last": "20261221"
   },
   "bonds": {
-   "last": "2026-12-24"
+   "last": "2026-12-28"
   },
   "constituents": {
    "last": "20261130"
   },
   "ecos": {
-   "last": "2026-12-24",
+   "last": "2026-12-28",
    "series": {
-    "base_rate": "2026-12-23",
+    "base_rate": "2026-12-26",
     "esi": "2026-11",
-    "treasury_10yr": "2026-12-24",
-    "treasury_30yr": "2026-12-24",
-    "treasury_3yr": "2026-12-24",
-    "usdkrw": "2026-12-24"
+    "treasury_10yr": "2026-12-28",
+    "treasury_30yr": "2026-12-28",
+    "treasury_3yr": "2026-12-28",
+    "usdkrw": "2026-12-28"
    }
   },
   "financials": {
    "last": "20261124"
   },
   "flows": {
-   "last": "20261223"
+   "last": "20261224"
   },
   "fred": {
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "series": {
     "CPIAUCSL": "2026-11-01",
     "DCOILWTICO": "2026-12-22",
@@ -46,14 +46,14 @@
     "DGS3": "2026-12-22",
     "DGS30": "2026-12-22",
     "INDPRO": "2026-11-01",
-    "VIXCLS": "2026-12-23"
+    "VIXCLS": "2026-12-24"
    }
   },
   "index_daily": {
-   "last": "20261223"
+   "last": "20261224"
   },
   "prices": {
-   "last": "20261223"
+   "last": "20261224"
   },
   "sectors": {
    "last": "20261130"
@@ -65,6 +65,6 @@
   "last_month": "202611",
   "t": "20261130"
  },
- "prices_complete_through": "20261223",
- "updated_at": "2026-12-28T20:19:31+09:00"
+ "prices_complete_through": "20261227",
+ "updated_at": "2026-12-29T04:52:06+09:00"
 }
